@@ -95,13 +95,20 @@ h2 { font-size: var(--text-h2); }
 .play-texto .lead { color: var(--color-muted); font-size: var(--text-lead); max-width: 34ch; }
 .play-movil { width: clamp(150px, 16vw, 200px); aspect-ratio: 9 / 19; padding: 6px; border-radius: 30px; background: #000; border: 1px solid var(--color-border-2); box-shadow: 0 40px 80px -20px rgb(0 0 0 / 0.9), 0 0 80px rgb(var(--violeta) / 0.35); transform: rotate(6deg); animation: levita 6s ease-in-out infinite; }
 @keyframes levita { 50% { transform: rotate(4deg) translateY(-12px); } }
-.play-pantalla { display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 12px; height: 100%; border-radius: 24px; background: linear-gradient(160deg, #1a1530, #0b0b12); }
-.play-icono { width: 38%; aspect-ratio: 1; border-radius: 24%; background: conic-gradient(from 200deg, rgb(var(--violeta)), rgb(var(--cian)), #ff7ac6, rgb(var(--violeta))); box-shadow: 0 0 30px rgb(var(--violeta) / 0.6); }
-.play-linea { width: 50%; height: 6px; border-radius: 3px; background: rgb(255 255 255 / 0.18); }
-.play-linea--corta { width: 32%; background: rgb(255 255 255 / 0.1); }
-.play-carga { width: 56%; height: 4px; margin-top: 10px; border-radius: 2px; background: rgb(255 255 255 / 0.08); overflow: hidden; }
-.play-carga i { display: block; width: 40%; height: 100%; border-radius: inherit; background: linear-gradient(90deg, rgb(var(--violeta)), rgb(var(--cian))); animation: carga 2.4s var(--ease-out) infinite; }
-@keyframes carga { from { transform: translateX(-100%); } to { transform: translateX(250%); } }
+.play-movil img { width: 100%; height: 100%; object-fit: cover; object-position: top; border-radius: 24px; }
+
+/* QR Pro: brillo verde a juego con el icono de la app */
+.play-tarjeta--app { --app: 0 230 118; background: radial-gradient(ellipse 60% 80% at 85% 50%, rgb(var(--app) / 0.22), transparent 70%), radial-gradient(ellipse 50% 60% at 10% 0%, rgb(var(--violeta) / 0.18), transparent 70%), var(--color-bg-2); }
+.play-tarjeta--app .play-movil { box-shadow: 0 40px 80px -20px rgb(0 0 0 / 0.9), 0 0 80px rgb(var(--app) / 0.3); }
+.app-cabeza { display: flex; align-items: center; gap: clamp(14px, 2vw, 22px); margin-bottom: 18px; }
+.app-cabeza h2 { margin-bottom: 0; }
+.app-icono { flex: none; width: clamp(56px, 6vw, 84px); height: auto; border-radius: 24%; box-shadow: 0 10px 30px -6px rgb(var(--app) / 0.55); }
+.app-rasgos { display: flex; flex-wrap: wrap; gap: 8px; margin: 24px 0 28px; padding: 0; list-style: none; max-width: 46ch; }
+.app-rasgos li { padding: 6px 14px; border: 1px solid var(--color-border-2); border-radius: var(--radius-pill); background: var(--color-surface); color: #d6d3e6; font-size: var(--text-sm); }
+.play-tarjeta--app .acciones { display: flex; flex-wrap: wrap; align-items: center; gap: 12px; }
+.app-pronto { display: inline-flex; align-items: center; gap: 10px; min-height: 48px; padding: 0 20px; border-radius: 12px; background: rgb(var(--app) / 0.12); border: 1px solid rgb(var(--app) / 0.4); color: #8ff0c4; font-weight: 600; white-space: nowrap; }
+.app-pronto-punto { width: 8px; height: 8px; border-radius: 50%; background: rgb(var(--app)); box-shadow: 0 0 0 0 rgb(var(--app) / 0.6); animation: pulso 2s ease-out infinite; }
+@keyframes pulso { 70% { box-shadow: 0 0 0 10px rgb(var(--app) / 0); } 100% { box-shadow: 0 0 0 0 rgb(var(--app) / 0); } }
 
 /* ── Contacto ── */
 .contacto { padding-block: 0 clamp(80px, 10vw, 140px); }
