@@ -20,6 +20,7 @@
       <nav class="nav-enlaces" aria-label="Principal">
         <a href="#proyectos"><span lang="es">Proyectos</span><span lang="en">Projects</span></a>
         <a href="#google-play">Google Play</a>
+        <a href="#contacto"><span lang="es">Contacto</span><span lang="en">Contact</span></a>
       </nav>
       <div class="idioma" role="group" aria-label="Idioma / Language">
         <button type="button" data-set-lang="es" aria-pressed="true">ES</button>
@@ -125,6 +126,24 @@
         </div>
       </div>
     </section>
+
+    <section class="contacto" id="contacto" aria-labelledby="contacto-h">
+      <div class="container">
+        <div class="contacto-tarjeta revelar">
+          <p class="antetitulo"><span lang="es">Contacto</span><span lang="en">Contact</span></p>
+          <h2 id="contacto-h"><span lang="es">¿Tienes una idea?</span><span lang="en">Got an idea?</span></h2>
+          <p class="lead"><span lang="es">Cuéntanosla y la convertimos en algo que se instala.</span><span lang="en">Tell us and we'll turn it into something you can install.</span></p>
+          <!-- El email no está escrito en la página: se descifra solo al pulsar el botón (antispam) -->
+          <button type="button" class="btn btn--claro" id="mostrar-email"><span lang="es">Mostrar email</span><span lang="en">Show email</span></button>
+          <div class="contacto-email" id="contacto-email" hidden>
+            <a class="contacto-direccion" id="email-enlace" href="#contacto"></a>
+            <button type="button" class="btn btn--borde" id="copiar-email"><span lang="es">Copiar</span><span lang="en">Copy</span></button>
+          </div>
+          <p class="contacto-estado" id="email-estado" role="status" aria-live="polite"></p>
+          <noscript><p class="contacto-estado">Activa JavaScript para ver el email. / Enable JavaScript to see the email.</p></noscript>
+        </div>
+      </div>
+    </section>
   </main>
 
   <footer class="pie">
@@ -157,6 +176,31 @@
         apply(b.dataset.setLang);
         try { localStorage.setItem('feithapps-lang', b.dataset.setLang); } catch (e) {}
       }));
+    })();
+
+    // Contacto antispam: la dirección va cifrada y solo se monta tras un clic real
+    (() => {
+      const c = [65,74,125,57,124,96,99,150,147,173,149,175,168,176,228,162,223,220,218,206,210,236,240,165,235,9,4,10,10,13,59];
+      const decode = () => c.slice().reverse().map((v, i) => String.fromCharCode(v ^ ((0x5A + i * 7) & 0xFF))).join('');
+      const show = document.getElementById('mostrar-email');
+      const box = document.getElementById('contacto-email');
+      const link = document.getElementById('email-enlace');
+      const copy = document.getElementById('copiar-email');
+      const status = document.getElementById('email-estado');
+      const msg = (es, en) => { status.textContent = document.documentElement.dataset.lang === 'en' ? en : es; };
+      show.addEventListener('click', (ev) => {
+        if (!ev.isTrusted) return;
+        const e = decode();
+        link.textContent = e;
+        link.href = 'mailto:' + e;
+        box.hidden = false;
+        show.hidden = true;
+        link.focus();
+      });
+      copy.addEventListener('click', async () => {
+        try { await navigator.clipboard.writeText(link.textContent); msg('Email copiado ✓', 'Email copied ✓'); }
+        catch (e) { msg('No se pudo copiar: selecciónalo a mano', 'Could not copy: select it manually'); }
+      });
     })();
 
     (() => {
