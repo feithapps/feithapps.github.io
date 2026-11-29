@@ -5,10 +5,10 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Feith Apps: diseño y creación de software</title>
   <meta name="description" content="Feith Apps: diseño y creación de software y plataformas digitales. Ellas Crecen, la Acadèmia de Català, Extrajuicio y una primera app en camino a Google Play.">
-  <meta name="theme-color" content="#D3C8B6">
+  <meta name="theme-color" content="#07070b">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Jost:wght@700&family=Karla:wght@400;600&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600;800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
@@ -16,7 +16,11 @@
 
   <header class="nav">
     <div class="container nav-in">
-      <a class="marca" href="./">Feith Apps</a>
+      <a class="marca" href="./"><span class="marca-icono" aria-hidden="true"></span>Feith Apps</a>
+      <nav class="nav-enlaces" aria-label="Principal">
+        <a href="#proyectos"><span lang="es">Proyectos</span><span lang="en">Projects</span></a>
+        <a href="#google-play">Google Play</a>
+      </nav>
       <div class="idioma" role="group" aria-label="Idioma / Language">
         <button type="button" data-set-lang="es" aria-pressed="true">ES</button>
         <button type="button" data-set-lang="en" aria-pressed="false">EN</button>
@@ -25,78 +29,98 @@
   </header>
 
   <main id="contenido">
-    <!-- Hero: la marca. Bajo la foto, las dos categorías en sus primarios -->
     <section class="hero" aria-labelledby="hero-h">
-      <div class="container hero-grid">
-        <div class="hero-texto">
-          <h1 id="hero-h">
-            <span class="h1-marca">Feith Apps</span>
-            <span class="h1-frase"><span lang="es">Ideas que se instalan.</span><span lang="en">Ideas you can install.</span></span>
-          </h1>
-          <p class="lead"><span lang="es">Diseño y creación de software y plataformas digitales</span><span lang="en">Software design and digital platforms</span></p>
-          <div class="acciones">
-            <a class="btn btn--primary" href="#proyectos"><span lang="es">Ver proyectos</span><span lang="en">See projects</span></a>
-          </div>
+      <div class="brillo" aria-hidden="true"></div>
+      <div class="container hero-in">
+        <p class="pastilla revelar"><span class="chispa" aria-hidden="true">✦</span> Feith Apps · <span lang="es">estudio de software</span><span lang="en">software studio</span></p>
+        <h1 id="hero-h" class="revelar">
+          <span lang="es">Ideas que<br>se instalan.</span>
+          <span lang="en">Ideas you<br>can install.</span>
+        </h1>
+        <p class="lead revelar"><span lang="es">Diseño y creación de software y plataformas digitales</span><span lang="en">Software design and digital platforms</span></p>
+        <div class="acciones revelar">
+          <a class="btn btn--claro" href="#proyectos"><span lang="es">Ver proyectos</span><span lang="en">See projects</span></a>
+          <a class="btn btn--borde" href="#google-play">Google Play <span aria-hidden="true">→</span></a>
         </div>
-        <div class="hero-pieza">
-          <!-- Imagen de portada: images/hero.jpg (cuadrada, en blanco y negro). -->
-          <figure class="foto" data-slot="hero" data-kind="photo" data-alt="Feith Apps">
-            <img src="images/hero.jpg" width="1200" height="1200" alt="Mesa de trabajo con un portátil, un móvil y bocetos de pantallas" fetchpriority="high">
-          </figure>
-          <ul class="codigo" aria-label="Categorías / Categories">
-            <li><a class="celda celda--web" href="#plataformas"><span lang="es">Plataformas</span><span lang="en">Platforms</span></a></li>
-            <li><a class="celda celda--play" href="#google-play">Google Play</a></li>
-          </ul>
-        </div>
+      </div>
+      <div class="abanico" aria-hidden="true">
+        <img src="images/screens/ellas-desktop.webp" width="1600" height="1000" alt="">
+        <img src="images/screens/extrajuicio-desktop.webp" width="1600" height="1000" alt="" fetchpriority="high">
+        <img src="images/screens/catala-desktop.webp" width="1600" height="1000" alt="">
       </div>
     </section>
 
-    <!-- Proyectos: el cuerpo. Amarillo, plataformas digitales; rojo, apps de Google Play -->
     <section class="proyectos" id="proyectos" aria-labelledby="proyectos-h">
       <div class="container">
-        <h2 id="proyectos-h"><span lang="es">Proyectos</span><span lang="en">Projects</span></h2>
+        <header class="seccion-cabeza revelar">
+          <p class="antetitulo"><span lang="es">Plataformas digitales</span><span lang="en">Digital platforms</span></p>
+          <h2 id="proyectos-h"><span lang="es">Proyectos en línea</span><span lang="en">Live projects</span></h2>
+        </header>
 
-        <div class="grupo" id="plataformas">
-          <h3 class="grupo-cabeza relleno--web"><span lang="es">Plataformas digitales</span><span lang="en">Digital platforms</span></h3>
-          <div class="grupo-piezas">
-            <article class="pieza">
-              <figure class="captura" data-slot="ellas" data-kind="product">
-                <img src="images/screens/ellas-desktop.webp" width="1600" height="1000" alt="Portada de Ellas Crecen: una artesana teje una mochila" loading="lazy">
-              </figure>
-              <div class="pieza-texto">
-                <h4>Ellas Crecen</h4>
-                <p><span lang="es">Una plataforma para mujeres emprendedoras: catálogo, formación y finanzas.</span><span lang="en">A platform for women entrepreneurs: catalogue, training and finances.</span></p>
-                <a class="enlace" href="https://ellascrecen.pages.dev" rel="noopener">ellascrecen.pages.dev</a>
-              </div>
-            </article>
-            <article class="pieza">
-              <figure class="captura" data-slot="catala" data-kind="product">
-                <img src="images/screens/catala-desktop.webp" width="1600" height="1000" alt="Portada de la Acadèmia de Català con un ejercicio de ejemplo" loading="lazy">
-              </figure>
-              <div class="pieza-texto">
-                <h4>Acadèmia de Català</h4>
-                <p><span lang="es">Un curso de catalán en línea, con ejercicios que se corrigen al momento.</span><span lang="en">An online Catalan course, with exercises corrected on the spot.</span></p>
-                <a class="enlace" href="https://catala-platform.alberto-buritica-apps.workers.dev" rel="noopener"><span lang="es">Abrir el curso</span><span lang="en">Open the course</span></a>
-              </div>
-            </article>
-            <article class="pieza">
-              <figure class="captura" data-slot="extrajuicio" data-kind="product">
-                <img src="images/screens/extrajuicio-desktop.webp" width="1600" height="1000" alt="Portada de Extrajuicio: un puño con la palabra Rabi.a atraviesa un papel rosa" loading="lazy">
-              </figure>
-              <div class="pieza-texto">
-                <h4>Extrajuicio</h4>
-                <p><span lang="es">La web de una banda punk de Cali: discos completos, gira con flyers y un panel para que la banda la actualice.</span><span lang="en">The website of a punk band from Cali: full albums, a tour with flyers and a panel so the band can update it.</span></p>
-                <a class="enlace" href="https://extrajuicio.com" rel="noopener">extrajuicio.com</a>
-              </div>
-            </article>
+        <article class="proyecto revelar" style="--tono: 155 92 255">
+          <div class="proyecto-texto">
+            <p class="etiqueta">01 · <span lang="es">Plataforma</span><span lang="en">Platform</span></p>
+            <h3>Ellas Crecen</h3>
+            <p><span lang="es">Una plataforma para mujeres emprendedoras: catálogo, formación y finanzas.</span><span lang="en">A platform for women entrepreneurs: catalogue, training and finances.</span></p>
+            <a class="btn btn--borde" href="https://ellascrecen.pages.dev" rel="noopener">ellascrecen.pages.dev <span aria-hidden="true">↗</span></a>
           </div>
-        </div>
+          <div class="proyecto-visual">
+            <figure class="ventana">
+              <div class="ventana-barra" aria-hidden="true"><i></i><i></i><i></i><span>ellascrecen.pages.dev</span></div>
+              <img src="images/screens/ellas-desktop.webp" width="1600" height="1000" alt="Portada de Ellas Crecen: una artesana teje una mochila" loading="lazy">
+            </figure>
+            <figure class="telefono"><img src="images/screens/ellas-phone.webp" width="600" height="1298" alt="" loading="lazy"></figure>
+          </div>
+        </article>
 
-        <div class="grupo" id="google-play">
-          <h3 class="grupo-cabeza relleno--play"><span lang="es">Apps de Google Play</span><span lang="en">Google Play apps</span></h3>
-          <div class="pronto">
-            <p class="pronto-grande"><span lang="es">Muy pronto</span><span lang="en">Coming soon</span></p>
-            <p class="pronto-linea"><span lang="es">Nuestra primera app para Android está en el taller.</span><span lang="en">Our first Android app is in the workshop.</span></p>
+        <article class="proyecto proyecto--inverso revelar" style="--tono: 94 230 168">
+          <div class="proyecto-texto">
+            <p class="etiqueta">02 · <span lang="es">Plataforma</span><span lang="en">Platform</span></p>
+            <h3>Acadèmia de Català</h3>
+            <p><span lang="es">Un curso de catalán en línea, con ejercicios que se corrigen al momento.</span><span lang="en">An online Catalan course, with exercises corrected on the spot.</span></p>
+            <a class="btn btn--borde" href="https://catala-platform.alberto-buritica-apps.workers.dev" rel="noopener"><span lang="es">Abrir el curso</span><span lang="en">Open the course</span> <span aria-hidden="true">↗</span></a>
+          </div>
+          <div class="proyecto-visual">
+            <figure class="ventana">
+              <div class="ventana-barra" aria-hidden="true"><i></i><i></i><i></i><span>acadèmia de català</span></div>
+              <img src="images/screens/catala-desktop.webp" width="1600" height="1000" alt="Portada de la Acadèmia de Català con un ejercicio de ejemplo" loading="lazy">
+            </figure>
+            <figure class="telefono"><img src="images/screens/catala-phone.webp" width="600" height="1298" alt="" loading="lazy"></figure>
+          </div>
+        </article>
+
+        <article class="proyecto revelar" style="--tono: 255 79 139">
+          <div class="proyecto-texto">
+            <p class="etiqueta">03 · Web</p>
+            <h3>Extrajuicio</h3>
+            <p><span lang="es">La web de una banda punk de Cali: discos completos, gira con flyers y un panel para que la banda la actualice.</span><span lang="en">The website of a punk band from Cali: full albums, a tour with flyers and a panel so the band can update it.</span></p>
+            <a class="btn btn--borde" href="https://extrajuicio.com" rel="noopener">extrajuicio.com <span aria-hidden="true">↗</span></a>
+          </div>
+          <div class="proyecto-visual">
+            <figure class="ventana">
+              <div class="ventana-barra" aria-hidden="true"><i></i><i></i><i></i><span>extrajuicio.com</span></div>
+              <img src="images/screens/extrajuicio-desktop.webp" width="1600" height="1000" alt="Portada de Extrajuicio: un puño con la palabra Rabi.a atraviesa un papel rosa" loading="lazy">
+            </figure>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="play" id="google-play" aria-labelledby="play-h">
+      <div class="container">
+        <div class="play-tarjeta revelar">
+          <div class="play-texto">
+            <p class="antetitulo"><span lang="es">Apps de Google Play</span><span lang="en">Google Play apps</span></p>
+            <h2 id="play-h"><span lang="es">Muy pronto</span><span lang="en">Coming soon</span></h2>
+            <p class="lead"><span lang="es">Nuestra primera app para Android está en el taller.</span><span lang="en">Our first Android app is in the workshop.</span></p>
+          </div>
+          <div class="play-movil" aria-hidden="true">
+            <div class="play-pantalla">
+              <span class="play-icono"></span>
+              <span class="play-linea"></span>
+              <span class="play-linea play-linea--corta"></span>
+              <span class="play-carga"><i></i></span>
+            </div>
           </div>
         </div>
       </div>
@@ -104,10 +128,13 @@
   </main>
 
   <footer class="pie">
-    <div class="container pie-in">
-      <p class="pie-marca">Feith Apps</p>
-      <p class="pie-datos"><span class="num">2026</span><a href="https://github.com/feithapps" rel="noopener">github.com/feithapps</a></p>
-      <p class="pie-colofon"><span lang="es">Las capturas son de los sitios en línea.</span><span lang="en">Screens captured from the live sites.</span></p>
+    <div class="container">
+      <p class="pie-marca" aria-hidden="true">Feith Apps</p>
+      <div class="pie-fila">
+        <p><span class="num">© 2026</span> Feith Apps</p>
+        <a href="https://github.com/feithapps" rel="noopener">github.com/feithapps ↗</a>
+        <p class="pie-colofon"><span lang="es">Las capturas son de los sitios en línea.</span><span lang="en">Screens captured from the live sites.</span></p>
+      </div>
     </div>
   </footer>
 
@@ -131,8 +158,29 @@
         try { localStorage.setItem('feithapps-lang', b.dataset.setLang); } catch (e) {}
       }));
     })();
+
+    (() => {
+      if (matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+      const root = document.documentElement;
+      root.classList.add('con-movimiento');
+
+      // Aparecer al hacer scroll
+      const io = new IntersectionObserver((entries) => entries.forEach((e) => {
+        if (e.isIntersecting) { e.target.classList.add('visto'); io.unobserve(e.target); }
+      }), { threshold: 0.15, rootMargin: '0px 0px -40px 0px' });
+      document.querySelectorAll('.revelar').forEach((el) => io.observe(el));
+
+      // El abanico del hero se endereza al bajar
+      const abanico = document.querySelector('.abanico');
+      let ticking = false;
+      const update = () => {
+        const p = Math.min(Math.max(window.scrollY / 500, 0), 1);
+        abanico.style.setProperty('--p', p.toFixed(3));
+        ticking = false;
+      };
+      addEventListener('scroll', () => { if (!ticking) { ticking = true; requestAnimationFrame(update); } }, { passive: true });
+      update();
+    })();
   </script>
-  <script>window.hallmarkSlots = (m) => { for (const [k, v] of Object.entries(m)) { const s = document.querySelector(`[data-slot="${k}"]`); if (!s) continue; const im = new Image(); im.src = typeof v === 'string' ? v : v.src; im.alt = (typeof v === 'object' && v.alt) || s.dataset.alt || ''; s.querySelectorAll(':scope > img').forEach((o) => o.remove()); s.prepend(im); } };
-  document.querySelectorAll('[data-slot] img').forEach((i) => { if (i.complete && !i.naturalWidth) i.remove(); else i.addEventListener('error', () => i.remove(), { once: true }); });</script>
 </body>
 </html>
