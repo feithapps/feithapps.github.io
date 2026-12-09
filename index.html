@@ -269,7 +269,7 @@
 
     // Contacto antispam: la dirección va cifrada y solo se monta tras un clic real
     (() => {
-      const c = [65,74,125,57,124,96,99,150,147,173,149,175,168,176,228,162,223,220,218,206,210,236,240,165,235,9,4,10,10,13,59];
+      const c = [128,137,188,246,186,165,172,208,193,219,200,224,234,226,251,229,83,30,27,1,4,60];
       const decode = () => c.slice().reverse().map((v, i) => String.fromCharCode(v ^ ((0x5A + i * 7) & 0xFF))).join('');
       const show = document.getElementById('mostrar-email');
       const box = document.getElementById('contacto-email');
