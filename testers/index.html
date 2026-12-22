@@ -36,6 +36,8 @@
     .t-steps { display: grid; gap: 12px; margin: 26px 0 0; padding: 0; list-style: none; }
     .t-step { display: flex; align-items: center; gap: 14px; }
     .t-num { flex: none; display: grid; place-items: center; width: 34px; height: 34px; border-radius: 50%; border: 1px solid rgb(var(--app) / 0.6); background: rgb(var(--app) / 0.14); color: rgb(var(--app)); font-weight: 800; }
+    .t-step-body { flex: 1; display: grid; gap: 6px; }
+    .t-hint { margin: 0; color: var(--color-muted); font-size: var(--text-sm, 0.875rem); text-align: center; }
     .t-step .btn { flex: 1; min-height: 58px; font-size: var(--text-lg); white-space: normal; text-align: center; line-height: 1.2; padding-block: 10px; }
     .t-qr { display: none; text-align: center; }
     .t-qr img { width: 200px; height: 200px; padding: 10px; border-radius: 18px; background: #fff; margin-inline: auto; image-rendering: pixelated; }
@@ -199,7 +201,9 @@
                 el('div', { class: 't-bar', role: 'progressbar', 'aria-valuemin': '0', 'aria-valuemax': String(app.needed), 'aria-valuenow': String(app.testers), 'aria-label': 'Testers' }, bar)),
               el('ol', { class: 't-steps' },
                 el('li', { class: 't-step' }, el('span', { class: 't-num', 'aria-hidden': 'true' }, '1'),
-                  el('a', Object.assign({ class: 'btn btn--borde', href: group }, ext), bi('Únete al grupo', 'Join the group'))),
+                  el('div', { class: 't-step-body' },
+                    el('a', Object.assign({ class: 'btn btn--borde', href: group }, ext), bi('Únete al grupo', 'Join the group')),
+                    el('p', { class: 't-hint' }, bi('Pulsa «Unirse al grupo» (inicia sesión con tu cuenta de Google si te lo pide)', 'Tap “Join group” (sign in with your Google account if asked)')))),
                 el('li', { class: 't-step' }, el('span', { class: 't-num', 'aria-hidden': 'true' }, '2'),
                   el('a', Object.assign({ class: 'btn btn--claro', href: optIn(app.pkg) }, ext), bi('Hazte tester e instala', 'Become a tester and install'))))),
             el('figure', { class: 't-qr' },
