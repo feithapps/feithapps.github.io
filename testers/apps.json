@@ -2,23 +2,13 @@
  "group": "https://groups.google.com/g/feith-apps-testers",
  "apps": [
   {
-   "name": "Levelo",
-   "pkg": "feith.apps.levelo",
-   "rgb": "139 195 74",
-   "icon": "../images/apps/levelo-icon.webp",
-   "es": "Nivel de burbuja, regla y medidor de ángulos en tu móvil.",
-   "en": "Bubble level, ruler and angle finder on your phone.",
-   "testers": 4,
-   "needed": 12
-  },
-  {
    "name": "Metrono",
    "pkg": "feith.apps.metrono",
    "rgb": "255 215 181",
    "icon": "../images/apps/metrono-icon.webp",
    "es": "Metrónomo preciso para practicar, con tempo por toque y compases.",
    "en": "A precise metronome for practice, with tap tempo and time signatures.",
-   "testers": 2,
+   "testers": 5,
    "needed": 12
   },
   {
@@ -28,7 +18,7 @@
    "icon": "../images/apps/speedly-icon.webp",
    "es": "Velocímetro GPS con modo HUD para el parabrisas.",
    "en": "GPS speedometer with a windshield HUD mode.",
-   "testers": 2,
+   "testers": 4,
    "needed": 12
   },
   {
@@ -38,7 +28,7 @@
    "icon": "../images/apps/splitty-icon.webp",
    "es": "Calcula la propina y divide la cuenta en segundos, con impuestos y redondeo.",
    "en": "Work out the tip and split the bill in seconds, with tax and rounding.",
-   "testers": 1,
+   "testers": 3,
    "needed": 12
   },
   {
@@ -48,7 +38,47 @@
    "icon": "../images/apps/tunely-icon.webp",
    "es": "Afinador cromático para guitarra, bajo, ukelele y violín.",
    "en": "Chromatic tuner for guitar, bass, ukulele and violin.",
-   "testers": 1,
+   "testers": 3,
+   "needed": 12
+  },
+  {
+   "name": "Breathly",
+   "pkg": "feith.apps.breathly",
+   "rgb": "189 235 255",
+   "icon": "../images/apps/breathly-icon.webp",
+   "es": "Ejercicios de respiración guiada para relajarte en pocos minutos.",
+   "en": "Guided breathing exercises to relax in a few minutes.",
+   "testers": 0,
+   "needed": 12
+  },
+  {
+   "name": "Decibo",
+   "pkg": "feith.apps.decibo",
+   "rgb": "255 224 178",
+   "icon": "../images/apps/decibo-icon.webp",
+   "es": "Mide el ruido a tu alrededor en decibelios, con mínimo, media y máximo.",
+   "en": "Measure the noise around you in decibels, with min, average and max.",
+   "testers": 0,
+   "needed": 12
+  },
+  {
+   "name": "Doughly",
+   "pkg": "feith.apps.doughly",
+   "rgb": "255 243 224",
+   "icon": "../images/apps/doughly-icon.webp",
+   "es": "Calculadora de porcentajes panaderos para pan y pizza.",
+   "en": "Baker's percentage calculator for bread and pizza.",
+   "testers": 0,
+   "needed": 12
+  },
+  {
+   "name": "Markly",
+   "pkg": "feith.apps.markly",
+   "rgb": "255 213 79",
+   "icon": "../images/apps/markly-icon.webp",
+   "es": "Añade tu marca de agua a las fotos sin tocar el original.",
+   "en": "Add your watermark to photos without touching the original.",
+   "testers": 0,
    "needed": 12
   }
  ]
