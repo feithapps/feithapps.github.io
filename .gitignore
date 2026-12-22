@@ -2,3 +2,4 @@
 *.txt
 .hallmark/
 node_modules/
+!app-ads.txt
