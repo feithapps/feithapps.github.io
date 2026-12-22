@@ -34,18 +34,17 @@
     .t-bar { height: 10px; margin-top: 8px; border-radius: var(--radius-pill); background: rgb(255 255 255 / 0.08); overflow: hidden; }
     .t-bar i { display: block; height: 100%; width: 0; border-radius: inherit; background: linear-gradient(90deg, rgb(var(--app) / 0.7), rgb(var(--app))); box-shadow: 0 0 18px rgb(var(--app) / 0.6); transition: width 1s var(--ease-out); }
     .t-steps { display: grid; gap: 12px; margin: 26px 0 0; padding: 0; list-style: none; }
-    .t-step { display: flex; align-items: center; gap: 14px; }
+    .t-step { display: flex; align-items: flex-start; gap: 14px; }
+    .t-step > .t-num { margin-top: 12px; }
     .t-num { flex: none; display: grid; place-items: center; width: 34px; height: 34px; border-radius: 50%; border: 1px solid rgb(var(--app) / 0.6); background: rgb(var(--app) / 0.14); color: rgb(var(--app)); font-weight: 800; }
     .t-step-body { flex: 1; display: grid; gap: 6px; }
     .t-hint { margin: 0; color: var(--color-muted); font-size: var(--text-sm, 0.875rem); text-align: center; }
     .t-step .btn { flex: 1; min-height: 58px; font-size: var(--text-lg); white-space: normal; text-align: center; line-height: 1.2; padding-block: 10px; }
-    .t-qr { display: none; text-align: center; }
-    .t-qr img { width: 200px; height: 200px; padding: 10px; border-radius: 18px; background: #fff; margin-inline: auto; image-rendering: pixelated; }
-    .t-qr p { margin-top: 10px; color: var(--color-muted); font-size: var(--text-sm); }
-    @media (min-width: 56rem) {
-      .t-grid--qr { grid-template-columns: minmax(0, 1fr) auto; }
-      .t-qr { display: block; }
-    }
+    .t-qr { display: none; margin: 4px 0 0; text-align: center; }
+    @media (min-width: 900px) and (pointer: fine) { .t-qr { display: block; } }
+    .t-qr-label { display: flex; align-items: center; gap: 12px; margin: 6px 0 12px; color: var(--color-muted); font-size: var(--text-sm, 0.875rem); }
+    .t-qr-label::before, .t-qr-label::after { content: ''; flex: 1; height: 1px; background: currentColor; opacity: 0.35; }
+    .t-qr img { width: 150px; height: 150px; padding: 8px; border-radius: 14px; background: #fff; margin-inline: auto; image-rendering: pixelated; }
 
     .t-tips { display: grid; gap: 10px; margin: clamp(24px, 4vw, 36px) 0 0; padding: 0; list-style: none; }
     .t-tips li { display: flex; gap: 12px; padding: 14px 16px; border: 1px solid var(--color-border); border-radius: var(--radius); background: var(--color-surface); color: #d6d3e6; font-size: var(--text-md); }
@@ -187,7 +186,7 @@
         const left = Math.max(app.needed - app.testers, 0);
         const bar = el('i');
         const card = el('article', { class: 't-card', style: '--app: ' + safeRgb(app.rgb), 'aria-labelledby': 'app-h' },
-          el('div', { class: 't-grid t-grid--qr' },
+          el('div', { class: 't-grid' },
             el('div', {},
               el('div', { class: 't-head' },
                 el('img', { class: 't-icon', src: app.icon, width: '96', height: '96', alt: '' }),
@@ -205,10 +204,11 @@
                     el('a', Object.assign({ class: 'btn btn--borde', href: group }, ext), bi('Únete al grupo', 'Join the group')),
                     el('p', { class: 't-hint' }, bi('Pulsa «Unirse al grupo» (inicia sesión con tu cuenta de Google si te lo pide)', 'Tap “Join group” (sign in with your Google account if asked)')))),
                 el('li', { class: 't-step' }, el('span', { class: 't-num', 'aria-hidden': 'true' }, '2'),
-                  el('a', Object.assign({ class: 'btn btn--claro', href: optIn(app.pkg) }, ext), bi('Hazte tester e instala', 'Become a tester and install'))))),
-            el('figure', { class: 't-qr' },
-              el('img', { src: 'qr/' + slug(app.name) + '.png', width: '200', height: '200', alt: 'QR ' + app.name, loading: 'lazy' }),
-              el('figcaption', {}, el('p', {}, bi('Escanéalo con tu móvil', 'Scan it with your phone'))))));
+                  el('div', { class: 't-step-body' },
+                    el('a', Object.assign({ class: 'btn btn--claro', href: optIn(app.pkg) }, ext), bi('Hazte tester e instala', 'Become a tester and install')),
+                    el('figure', { class: 't-qr' },
+                      el('figcaption', { class: 't-qr-label' }, bi('o escanea este código con tu móvil Android', 'or scan this code with your Android phone')),
+                      el('img', { src: 'qr/' + slug(app.name) + '.png', width: '150', height: '150', alt: 'QR ' + app.name, loading: 'lazy' }))))))));
         requestAnimationFrame(() => requestAnimationFrame(() => { bar.style.width = pct + '%'; }));
         return card;
       };
