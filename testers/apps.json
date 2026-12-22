@@ -1,0 +1,55 @@
+{
+ "group": "https://groups.google.com/g/feith-apps-testers",
+ "apps": [
+  {
+   "name": "Levelo",
+   "pkg": "feith.apps.levelo",
+   "rgb": "139 195 74",
+   "icon": "../images/apps/levelo-icon.webp",
+   "es": "Nivel de burbuja, regla y medidor de ángulos en tu móvil.",
+   "en": "Bubble level, ruler and angle finder on your phone.",
+   "testers": 4,
+   "needed": 12
+  },
+  {
+   "name": "Metrono",
+   "pkg": "feith.apps.metrono",
+   "rgb": "255 215 181",
+   "icon": "../images/apps/metrono-icon.webp",
+   "es": "Metrónomo preciso para practicar, con tempo por toque y compases.",
+   "en": "A precise metronome for practice, with tap tempo and time signatures.",
+   "testers": 2,
+   "needed": 12
+  },
+  {
+   "name": "Speedly",
+   "pkg": "feith.apps.speedly",
+   "rgb": "77 255 225",
+   "icon": "../images/apps/speedly-icon.webp",
+   "es": "Velocímetro GPS con modo HUD para el parabrisas.",
+   "en": "GPS speedometer with a windshield HUD mode.",
+   "testers": 2,
+   "needed": 12
+  },
+  {
+   "name": "Splitty",
+   "pkg": "feith.apps.splitty",
+   "rgb": "255 209 128",
+   "icon": "../images/apps/splitty-icon.webp",
+   "es": "Calcula la propina y divide la cuenta en segundos, con impuestos y redondeo.",
+   "en": "Work out the tip and split the bill in seconds, with tax and rounding.",
+   "testers": 1,
+   "needed": 12
+  },
+  {
+   "name": "Tunely",
+   "pkg": "feith.apps.tunely",
+   "rgb": "124 224 163",
+   "icon": "../images/apps/tunely-icon.webp",
+   "es": "Afinador cromático para guitarra, bajo, ukelele y violín.",
+   "en": "Chromatic tuner for guitar, bass, ukulele and violin.",
+   "testers": 1,
+   "needed": 12
+  }
+ ]
+}
