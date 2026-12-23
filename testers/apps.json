@@ -2,23 +2,13 @@
  "group": "https://groups.google.com/g/feith-apps-web-testers/about",
  "apps": [
   {
-   "name": "Speedly",
-   "pkg": "feith.apps.speedly",
-   "rgb": "77 255 225",
-   "icon": "../images/apps/speedly-icon.webp",
-   "es": "Velocímetro GPS con modo HUD para el parabrisas.",
-   "en": "GPS speedometer with a windshield HUD mode.",
-   "testers": 10,
-   "needed": 12
-  },
-  {
    "name": "Splitty",
    "pkg": "feith.apps.splitty",
    "rgb": "255 209 128",
    "icon": "../images/apps/splitty-icon.webp",
    "es": "Calcula la propina y divide la cuenta en segundos, con impuestos y redondeo.",
    "en": "Work out the tip and split the bill in seconds, with tax and rounding.",
-   "testers": 6,
+   "testers": 7,
    "needed": 12
   },
   {
@@ -28,7 +18,7 @@
    "icon": "../images/apps/tunely-icon.webp",
    "es": "Afinador cromático para guitarra, bajo, ukelele y violín.",
    "en": "Chromatic tuner for guitar, bass, ukulele and violin.",
-   "testers": 4,
+   "testers": 5,
    "needed": 12
   },
   {
