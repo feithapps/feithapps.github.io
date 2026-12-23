@@ -2,23 +2,13 @@
  "group": "https://groups.google.com/g/feith-apps-web-testers/about",
  "apps": [
   {
-   "name": "Splitty",
-   "pkg": "feith.apps.splitty",
-   "rgb": "255 209 128",
-   "icon": "../images/apps/splitty-icon.webp",
-   "es": "Calcula la propina y divide la cuenta en segundos, con impuestos y redondeo.",
-   "en": "Work out the tip and split the bill in seconds, with tax and rounding.",
-   "testers": 7,
-   "needed": 12
-  },
-  {
    "name": "Tunely",
    "pkg": "feith.apps.tunely",
    "rgb": "124 224 163",
    "icon": "../images/apps/tunely-icon.webp",
    "es": "Afinador cromático para guitarra, bajo, ukelele y violín.",
    "en": "Chromatic tuner for guitar, bass, ukulele and violin.",
-   "testers": 5,
+   "testers": 6,
    "needed": 12
   },
   {
