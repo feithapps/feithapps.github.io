@@ -2,16 +2,6 @@
  "group": "https://groups.google.com/g/feith-apps-web-testers/about",
  "apps": [
   {
-   "name": "Decibo",
-   "pkg": "feith.apps.decibo",
-   "rgb": "255 224 178",
-   "icon": "../images/apps/decibo-icon.webp",
-   "es": "Mide el ruido a tu alrededor en decibelios, con mínimo, media y máximo.",
-   "en": "Measure the noise around you in decibels, with min, average and max.",
-   "testers": 11,
-   "needed": 12
-  },
-  {
    "name": "Doughly",
    "pkg": "feith.apps.doughly",
    "rgb": "255 243 224",
