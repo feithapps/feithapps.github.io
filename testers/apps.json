@@ -8,7 +8,7 @@
    "icon": "../images/apps/decibo-icon.webp",
    "es": "Mide el ruido a tu alrededor en decibelios, con mínimo, media y máximo.",
    "en": "Measure the noise around you in decibels, with min, average and max.",
-   "testers": 8,
+   "testers": 9,
    "needed": 12
   },
   {
@@ -38,7 +38,7 @@
    "icon": "../images/apps/milely-icon.webp",
    "es": "Registro de kilómetros y millas para impuestos y reembolsos.",
    "en": "Mileage log for taxes and reimbursements.",
-   "testers": 0,
+   "testers": 1,
    "needed": 12
   }
  ]
