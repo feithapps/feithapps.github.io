@@ -2,16 +2,6 @@
  "group": "https://groups.google.com/g/feith-apps-web-testers/about",
  "apps": [
   {
-   "name": "Breathly",
-   "pkg": "feith.apps.breathly",
-   "rgb": "189 235 255",
-   "icon": "../images/apps/breathly-icon.webp",
-   "es": "Ejercicios de respiración guiada para relajarte en pocos minutos.",
-   "en": "Guided breathing exercises to relax in a few minutes.",
-   "testers": 10,
-   "needed": 12
-  },
-  {
    "name": "Decibo",
    "pkg": "feith.apps.decibo",
    "rgb": "255 224 178",
