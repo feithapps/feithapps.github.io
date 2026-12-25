@@ -2,16 +2,6 @@
  "group": "https://groups.google.com/g/feith-apps-web-testers/about",
  "apps": [
   {
-   "name": "Doughly",
-   "pkg": "feith.apps.doughly",
-   "rgb": "255 243 224",
-   "icon": "../images/apps/doughly-icon.webp",
-   "es": "Calculadora de porcentajes panaderos para pan y pizza.",
-   "en": "Baker's percentage calculator for bread and pizza.",
-   "testers": 11,
-   "needed": 12
-  },
-  {
    "name": "Markly",
    "pkg": "feith.apps.markly",
    "rgb": "255 213 79",
