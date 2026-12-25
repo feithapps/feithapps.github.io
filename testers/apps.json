@@ -8,7 +8,7 @@
    "icon": "../images/apps/markly-icon.webp",
    "es": "Añade tu marca de agua a las fotos sin tocar el original.",
    "en": "Add your watermark to photos without touching the original.",
-   "testers": 1,
+   "testers": 2,
    "needed": 12
   },
   {
@@ -18,7 +18,7 @@
    "icon": "../images/apps/milely-icon.webp",
    "es": "Registro de kilómetros y millas para impuestos y reembolsos.",
    "en": "Mileage log for taxes and reimbursements.",
-   "testers": 1,
+   "testers": 2,
    "needed": 12
   }
  ]
