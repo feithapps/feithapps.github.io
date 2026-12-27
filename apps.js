@@ -1892,5 +1892,2133 @@ window.FEITH_APPS = [
   },
   "live": false,
   "category": "home"
+ },
+ {
+  "slug": "acordo",
+  "name": "Acordo",
+  "pkg": "feith.apps.acordo",
+  "icon": "images/apps/acordo-icon.webp",
+  "color": "136 52 58",
+  "tagline": {
+   "es": "Tu cancionero con acordes: transportar, cejilla, autoscroll y repertorios.",
+   "en": "Your own chord songbook: transpose, capo, auto-scroll and setlists. Offline."
+  },
+  "features": [
+   {
+    "es": "Transporta y capo",
+    "en": "Transpose & capo"
+   },
+   {
+    "es": "Desplazamiento automático",
+    "en": "Auto-scroll"
+   },
+   {
+    "es": "Repertorios, sin internet",
+    "en": "Setlists, offline"
+   }
+  ],
+  "privacy": "acordo/privacy/",
+  "shots": {
+   "es": {
+    "src": "images/apps/acordo-es.webp",
+    "alt": "Acordo: Tu cancionero con acordes: transportar, cejilla, autoscroll y repertorios."
+   },
+   "en": {
+    "src": "images/apps/acordo-es.webp",
+    "alt": "Acordo: Your own chord songbook: transpose, capo, auto-scroll and setlists. Offline."
+   }
+  },
+  "live": false,
+  "category": "music"
+ },
+ {
+  "slug": "adivio",
+  "name": "Adivio",
+  "pkg": "feith.apps.adivio",
+  "icon": "images/apps/adivio-icon.webp",
+  "color": "254 209 63",
+  "tagline": {
+   "es": "Teléfono en la frente: ¡adivina la palabra! Barajas en español latino e inglés",
+   "en": "Phone on your forehead, guess the word! Free decks in English and Spanish"
+  },
+  "features": [
+   {
+    "es": "Teléfono en la frente",
+    "en": "Phone-on-forehead game"
+   },
+   {
+    "es": "Mazos en inglés y español",
+    "en": "English & Spanish decks"
+   },
+   {
+    "es": "Inclina para responder",
+    "en": "Tilt to answer"
+   }
+  ],
+  "privacy": "adivio/privacy/",
+  "shots": {
+   "es": {
+    "src": "images/apps/adivio-es.webp",
+    "alt": "Adivio: Teléfono en la frente: ¡adivina la palabra! Barajas en español latino e inglés"
+   },
+   "en": {
+    "src": "images/apps/adivio-es.webp",
+    "alt": "Adivio: Phone on your forehead, guess the word! Free decks in English and Spanish"
+   }
+  },
+  "live": false,
+  "category": "home"
+ },
+ {
+  "slug": "alcanzo",
+  "name": "Alcanzo",
+  "pkg": "feith.apps.alcanzo",
+  "icon": "images/apps/alcanzo-icon.webp",
+  "color": "91 120 43",
+  "tagline": {
+   "es": "Reto de ahorro de 52 semanas, 100 sobres y 365 días. Sin internet, tu moneda.",
+   "en": "52 week money challenge, 100 envelopes and 365 days. Offline, any currency."
+  },
+  "features": [
+   {
+    "es": "Reto de 52 semanas",
+    "en": "52-week challenge"
+   },
+   {
+    "es": "100 sobres y 365 días",
+    "en": "100 envelopes & 365 days"
+   },
+   {
+    "es": "Cualquier moneda",
+    "en": "Any currency"
+   }
+  ],
+  "privacy": "alcanzo/privacy/",
+  "shots": {
+   "es": {
+    "src": "images/apps/alcanzo-es.webp",
+    "alt": "Alcanzo: Reto de ahorro de 52 semanas, 100 sobres y 365 días. Sin internet, tu moneda."
+   },
+   "en": {
+    "src": "images/apps/alcanzo-es.webp",
+    "alt": "Alcanzo: 52 week money challenge, 100 envelopes and 365 days. Offline, any currency."
+   }
+  },
+  "live": false,
+  "category": "money"
+ },
+ {
+  "slug": "alineo",
+  "name": "Alineo",
+  "pkg": "feith.apps.alineo",
+  "icon": "images/apps/alineo-icon.webp",
+  "color": "38 109 51",
+  "tagline": {
+   "es": "Alineaciones de fútbol 11, 9, 7 y sala. Arrastra jugadores y exporta la imagen.",
+   "en": "Football lineups for 11, 9, 7 and futsal. Drag players, export a clean image."
+  },
+  "features": [
+   {
+    "es": "Fútbol 11, 9, 7 y sala",
+    "en": "11, 9, 7-a-side & futsal"
+   },
+   {
+    "es": "Arrastra a tus jugadores",
+    "en": "Drag your players"
+   },
+   {
+    "es": "Exporta una imagen limpia",
+    "en": "Export a clean image"
+   }
+  ],
+  "privacy": "alineo/privacy/",
+  "shots": {
+   "es": {
+    "src": "images/apps/alineo-es.webp",
+    "alt": "Alineo: Alineaciones de fútbol 11, 9, 7 y sala. Arrastra jugadores y exporta la imagen."
+   },
+   "en": {
+    "src": "images/apps/alineo-es.webp",
+    "alt": "Alineo: Football lineups for 11, 9, 7 and futsal. Drag players, export a clean image."
+   }
+  },
+  "live": false,
+  "category": "home"
+ },
+ {
+  "slug": "aulify",
+  "name": "Aulify",
+  "pkg": "feith.apps.aulify",
+  "icon": "images/apps/aulify-icon.webp",
+  "color": "117 115 69",
+  "tagline": {
+   "es": "Lista de asistencia, notas ponderadas y promedios. Sin cuenta y sin internet.",
+   "en": "Teacher gradebook: roll call, weighted grades and averages. No account, offline."
+  },
+  "features": [
+   {
+    "es": "Pase de lista por fecha",
+    "en": "Roll call by date"
+   },
+   {
+    "es": "Calificaciones ponderadas",
+    "en": "Weighted grades"
+   },
+   {
+    "es": "Sin cuenta, sin internet",
+    "en": "No account, offline"
+   }
+  ],
+  "privacy": "aulify/privacy/",
+  "shots": {
+   "es": {
+    "src": "images/apps/aulify-es.webp",
+    "alt": "Aulify: Lista de asistencia, notas ponderadas y promedios. Sin cuenta y sin internet."
+   },
+   "en": {
+    "src": "images/apps/aulify-es.webp",
+    "alt": "Aulify: Teacher gradebook: roll call, weighted grades and averages. No account, offline."
+   }
+  },
+  "live": false,
+  "category": "business"
+ },
+ {
+  "slug": "ayunly",
+  "name": "Ayunly",
+  "pkg": "feith.apps.ayunly",
+  "icon": "images/apps/ayunly-icon.webp",
+  "color": "125 101 114",
+  "tagline": {
+   "es": "Temporizador de ayuno intermitente sin internet: 16:8, 18:6, OMAD. Sin cuenta.",
+   "en": "Intermittent fasting timer that works offline: 16:8, 18:6, OMAD. No sign-up."
+  },
+  "features": [
+   {
+    "es": "16:8, 18:6 y OMAD",
+    "en": "16:8, 18:6 & OMAD"
+   },
+   {
+    "es": "Sigue contando cerrada",
+    "en": "Keeps counting when closed"
+   },
+   {
+    "es": "Historial y rachas",
+    "en": "History & streaks"
+   }
+  ],
+  "privacy": "ayunly/privacy/",
+  "shots": {
+   "es": {
+    "src": "images/apps/ayunly-es.webp",
+    "alt": "Ayunly: Temporizador de ayuno intermitente sin internet: 16:8, 18:6, OMAD. Sin cuenta."
+   },
+   "en": {
+    "src": "images/apps/ayunly-es.webp",
+    "alt": "Ayunly: Intermittent fasting timer that works offline: 16:8, 18:6, OMAD. No sign-up."
+   }
+  },
+  "live": false,
+  "category": "health"
+ },
+ {
+  "slug": "brackly",
+  "name": "Brackly",
+  "pkg": "feith.apps.brackly",
+  "icon": "images/apps/brackly-icon.webp",
+  "color": "128 62 48",
+  "tagline": {
+   "es": "Organiza torneos: fixture, eliminatorias y ligas. Sin tope de equipos ni cuenta",
+   "en": "Tournament brackets and league tables of any size. No account, no team limit."
+  },
+  "features": [
+   {
+    "es": "Llaves de cualquier tamaño",
+    "en": "Brackets of any size"
+   },
+   {
+    "es": "Eliminación simple y doble",
+    "en": "Single & double elimination"
+   },
+   {
+    "es": "Tablas de liga",
+    "en": "League tables"
+   }
+  ],
+  "privacy": "brackly/privacy/",
+  "shots": {
+   "es": {
+    "src": "images/apps/brackly-es.webp",
+    "alt": "Brackly: Organiza torneos: fixture, eliminatorias y ligas. Sin tope de equipos ni cuenta"
+   },
+   "en": {
+    "src": "images/apps/brackly-es.webp",
+    "alt": "Brackly: Tournament brackets and league tables of any size. No account, no team limit."
+   }
+  },
+  "live": false,
+  "category": "home"
+ },
+ {
+  "slug": "cabinly",
+  "name": "Cabinly",
+  "pkg": "feith.apps.cabinly",
+  "icon": "images/apps/cabinly-icon.webp",
+  "color": "226 115 96",
+  "tagline": {
+   "es": "Tiras de fotos con cuenta regresiva, marcos, texto y fecha. Sin internet.",
+   "en": "Photo booth strips with countdown, frames, text and date. Works offline."
+  },
+  "features": [
+   {
+    "es": "Tiras de 2 a 4 fotos",
+    "en": "2–4 photo strips"
+   },
+   {
+    "es": "Marcos, texto y fecha",
+    "en": "Frames, text & date"
+   },
+   {
+    "es": "Funciona sin internet",
+    "en": "Works offline"
+   }
+  ],
+  "privacy": "cabinly/privacy/",
+  "shots": {
+   "es": {
+    "src": "images/apps/cabinly-es.webp",
+    "alt": "Cabinly: Tiras de fotos con cuenta regresiva, marcos, texto y fecha. Sin internet."
+   },
+   "en": {
+    "src": "images/apps/cabinly-es.webp",
+    "alt": "Cabinly: Photo booth strips with countdown, frames, text and date. Works offline."
+   }
+  },
+  "live": false,
+  "category": "photo"
+ },
+ {
+  "slug": "calqueo",
+  "name": "Calqueo",
+  "pkg": "feith.apps.calqueo",
+  "icon": "images/apps/calqueo-icon.webp",
+  "color": "225 132 46",
+  "tagline": {
+   "es": "Calca dibujos con la cámara, una caja de luz o cuadrícula. Con tus fotos.",
+   "en": "Trace drawings with your camera, a light box or a drawing grid. Your own photos."
+  },
+  "features": [
+   {
+    "es": "Calca con la cámara",
+    "en": "Trace with your camera"
+   },
+   {
+    "es": "Caja de luz y cuadrícula",
+    "en": "Light box & grid"
+   },
+   {
+    "es": "Opacidad y espejo",
+    "en": "Opacity & mirror"
+   }
+  ],
+  "privacy": "calqueo/privacy/",
+  "shots": {
+   "es": {
+    "src": "images/apps/calqueo-es.webp",
+    "alt": "Calqueo: Calca dibujos con la cámara, una caja de luz o cuadrícula. Con tus fotos."
+   },
+   "en": {
+    "src": "images/apps/calqueo-es.webp",
+    "alt": "Calqueo: Trace drawings with your camera, a light box or a drawing grid. Your own photos."
+   }
+  },
+  "live": false,
+  "category": "photo"
+ },
+ {
+  "slug": "carnety",
+  "name": "Carnety",
+  "pkg": "feith.apps.carnety",
+  "icon": "images/apps/carnety-icon.webp",
+  "color": "42 58 92",
+  "tagline": {
+   "es": "Fotos para pasaporte, visa y tamaño infantil con fondo blanco y hoja 10x15 cm.",
+   "en": "Passport, visa and ID photos with a white background and a 4x6 print sheet."
+  },
+  "features": [
+   {
+    "es": "Pasaporte, visa e infantil",
+    "en": "Passport, visa & ID sizes"
+   },
+   {
+    "es": "Fondo blanco",
+    "en": "White background"
+   },
+   {
+    "es": "Hoja para imprimir 4×6",
+    "en": "4×6 print sheet"
+   }
+  ],
+  "privacy": "carnety/privacy/",
+  "shots": {
+   "es": {
+    "src": "images/apps/carnety-es.webp",
+    "alt": "Carnety: Fotos para pasaporte, visa y tamaño infantil con fondo blanco y hoja 10x15 cm."
+   },
+   "en": {
+    "src": "images/apps/carnety-es.webp",
+    "alt": "Carnety: Passport, visa and ID photos with a white background and a 4x6 print sheet."
+   }
+  },
+  "live": false,
+  "category": "photo"
+ },
+ {
+  "slug": "cercaly",
+  "name": "Cercaly",
+  "pkg": "feith.apps.cercaly",
+  "icon": "images/apps/cercaly-icon.webp",
+  "color": "244 188 80",
+  "tagline": {
+   "es": "Encuentra audífonos, relojes y bocinas Bluetooth perdidos con frío/caliente.",
+   "en": "Bluetooth finder for lost earbuds, watches and speakers. Hot/cold signal meter."
+  },
+  "features": [
+   {
+    "es": "Encuentra tus audífonos",
+    "en": "Find lost earbuds"
+   },
+   {
+    "es": "Medidor frío/caliente",
+    "en": "Hot/cold meter"
+   },
+   {
+    "es": "También relojes y bocinas",
+    "en": "Watches & speakers too"
+   }
+  ],
+  "privacy": "cercaly/privacy/",
+  "shots": {
+   "es": {
+    "src": "images/apps/cercaly-es.webp",
+    "alt": "Cercaly: Encuentra audífonos, relojes y bocinas Bluetooth perdidos con frío/caliente."
+   },
+   "en": {
+    "src": "images/apps/cercaly-es.webp",
+    "alt": "Cercaly: Bluetooth finder for lost earbuds, watches and speakers. Hot/cold signal meter."
+   }
+  },
+  "live": false,
+  "category": "tools"
+ },
+ {
+  "slug": "clasely",
+  "name": "Clasely",
+  "pkg": "feith.apps.clasely",
+  "icon": "images/apps/clasely-icon.webp",
+  "color": "168 94 57",
+  "tagline": {
+   "es": "Horario de clases, tareas, exámenes y notas. Sin internet, sin cuenta, sin tope.",
+   "en": "Class schedule, homework, exams & grades. Offline, no account, no item limits."
+  },
+  "features": [
+   {
+    "es": "Horario semanal",
+    "en": "Weekly timetable"
+   },
+   {
+    "es": "Tareas y exámenes",
+    "en": "Homework & exams"
+   },
+   {
+    "es": "Notas, sin internet",
+    "en": "Grades, offline"
+   }
+  ],
+  "privacy": "clasely/privacy/",
+  "shots": {
+   "es": {
+    "src": "images/apps/clasely-es.webp",
+    "alt": "Clasely: Horario de clases, tareas, exámenes y notas. Sin internet, sin cuenta, sin tope."
+   },
+   "en": {
+    "src": "images/apps/clasely-es.webp",
+    "alt": "Clasely: Class schedule, homework, exams & grades. Offline, no account, no item limits."
+   }
+  },
+  "live": false,
+  "category": "business"
+ },
+ {
+  "slug": "copito",
+  "name": "Copito",
+  "pkg": "feith.apps.copito",
+  "icon": "images/apps/copito-icon.webp",
+  "color": "55 85 225",
+  "tagline": {
+   "es": "Copia texto de imágenes, capturas y páginas impresas sin internet. Escáner OCR.",
+   "en": "Offline text scanner: copy text from photos, screenshots and printed pages."
+  },
+  "features": [
+   {
+    "es": "Copia texto de fotos",
+    "en": "Copy text from photos"
+   },
+   {
+    "es": "Funciona sin internet",
+    "en": "Works offline"
+   },
+   {
+    "es": "Capturas y páginas",
+    "en": "Screenshots & pages"
+   }
+  ],
+  "privacy": "copito/privacy/",
+  "shots": {
+   "es": {
+    "src": "images/apps/copito-es.webp",
+    "alt": "Copito: Copia texto de imágenes, capturas y páginas impresas sin internet. Escáner OCR."
+   },
+   "en": {
+    "src": "images/apps/copito-es.webp",
+    "alt": "Copito: Offline text scanner: copy text from photos, screenshots and printed pages."
+   }
+  },
+  "live": false,
+  "category": "tools"
+ },
+ {
+  "slug": "cortaly",
+  "name": "Cortaly",
+  "pkg": "feith.apps.cortaly",
+  "icon": "images/apps/cortaly-icon.webp",
+  "color": "202 161 30",
+  "tagline": {
+   "es": "Optimizador de cortes lineales con grosor de sierra: barras, tubos y perfiles.",
+   "en": "Linear cut list optimizer with saw kerf: bars, tubes, profiles. Metric or inch."
+  },
+  "features": [
+   {
+    "es": "Cuenta el grosor del corte",
+    "en": "Saw kerf counted"
+   },
+   {
+    "es": "Barras, tubos y perfiles",
+    "en": "Bars, tubes & profiles"
+   },
+   {
+    "es": "Métrico o pulgadas",
+    "en": "Metric or inch"
+   }
+  ],
+  "privacy": "cortaly/privacy/",
+  "shots": {
+   "es": {
+    "src": "images/apps/cortaly-es.webp",
+    "alt": "Cortaly: Optimizador de cortes lineales con grosor de sierra: barras, tubos y perfiles."
+   },
+   "en": {
+    "src": "images/apps/cortaly-es.webp",
+    "alt": "Cortaly: Linear cut list optimizer with saw kerf: bars, tubes, profiles. Metric or inch."
+   }
+  },
+  "live": false,
+  "category": "business"
+ },
+ {
+  "slug": "cuadrly",
+  "name": "Cuadrly",
+  "pkg": "feith.apps.cuadrly",
+  "icon": "images/apps/cuadrly-icon.webp",
+  "color": "16 160 78",
+  "tagline": {
+   "es": "Divide fotos en cuadrícula o carrusel, encaja sin recortar e imprime en grande.",
+   "en": "Split photos into grids and seamless carousels, fit without cropping, print big."
+  },
+  "features": [
+   {
+    "es": "Cuadrículas y carruseles",
+    "en": "Grid & carousel splits"
+   },
+   {
+    "es": "Ajusta sin recortar",
+    "en": "Fit without cropping"
+   },
+   {
+    "es": "Imprime en grande",
+    "en": "Print big"
+   }
+  ],
+  "privacy": "cuadrly/privacy/",
+  "shots": {
+   "es": {
+    "src": "images/apps/cuadrly-es.webp",
+    "alt": "Cuadrly: Divide fotos en cuadrícula o carrusel, encaja sin recortar e imprime en grande."
+   },
+   "en": {
+    "src": "images/apps/cuadrly-es.webp",
+    "alt": "Cuadrly: Split photos into grids and seamless carousels, fit without cropping, print big."
+   }
+  },
+  "live": false,
+  "category": "photo"
+ },
+ {
+  "slug": "cueby",
+  "name": "Cueby",
+  "pkg": "feith.apps.cueby",
+  "icon": "images/apps/cueby-icon.webp",
+  "color": "189 50 60",
+  "tagline": {
+   "es": "Teleprompter limpio: scroll suave, espejo y control remoto. Sin cuenta.",
+   "en": "Clean teleprompter: smooth scroll, mirror mode, remote keys. No account."
+  },
+  "features": [
+   {
+    "es": "Desplazamiento suave",
+    "en": "Smooth scrolling"
+   },
+   {
+    "es": "Modo espejo",
+    "en": "Mirror mode"
+   },
+   {
+    "es": "Control remoto",
+    "en": "Remote keys"
+   }
+  ],
+  "privacy": "cueby/privacy/",
+  "shots": {
+   "es": {
+    "src": "images/apps/cueby-es.webp",
+    "alt": "Cueby: Teleprompter limpio: scroll suave, espejo y control remoto. Sin cuenta."
+   },
+   "en": {
+    "src": "images/apps/cueby-es.webp",
+    "alt": "Cueby: Clean teleprompter: smooth scroll, mirror mode, remote keys. No account."
+   }
+  },
+  "live": false,
+  "category": "tools"
+ },
+ {
+  "slug": "cuentalo",
+  "name": "Cuentalo",
+  "pkg": "feith.apps.cuentalo",
+  "icon": "images/apps/cuentalo-icon.webp",
+  "color": "114 120 57",
+  "tagline": {
+   "es": "Cuenta billetes y monedas y ve el sobrante o faltante del arqueo de caja.",
+   "en": "Count bills and coins fast, see over/short at closing. USD, CAD, MXN and more."
+  },
+  "features": [
+   {
+    "es": "Cuenta billetes y monedas",
+    "en": "Bills & coins counter"
+   },
+   {
+    "es": "Sobrante o faltante al cierre",
+    "en": "Over/short at closing"
+   },
+   {
+    "es": "USD, CAD, MXN y más",
+    "en": "USD, CAD, MXN & more"
+   }
+  ],
+  "privacy": "cuentalo/privacy/",
+  "shots": {
+   "es": {
+    "src": "images/apps/cuentalo-es.webp",
+    "alt": "Cuentalo: Cuenta billetes y monedas y ve el sobrante o faltante del arqueo de caja."
+   },
+   "en": {
+    "src": "images/apps/cuentalo-es.webp",
+    "alt": "Cuentalo: Count bills and coins fast, see over/short at closing. USD, CAD, MXN and more."
+   }
+  },
+  "live": false,
+  "category": "business"
+ },
+ {
+  "slug": "difumo",
+  "name": "Difumo",
+  "pkg": "feith.apps.difumo",
+  "icon": "images/apps/difumo-icon.webp",
+  "color": "61 221 177",
+  "tagline": {
+   "es": "Difumina caras y texto, y quita la ubicación (EXIF) de tus fotos. Sin internet.",
+   "en": "Blur faces and text, and remove photo location (EXIF) before you share. Offline."
+  },
+  "features": [
+   {
+    "es": "Difumina caras solo",
+    "en": "Auto face blur"
+   },
+   {
+    "es": "Quita la ubicación (EXIF)",
+    "en": "Remove photo location"
+   },
+   {
+    "es": "Funciona sin internet",
+    "en": "Works offline"
+   }
+  ],
+  "privacy": "difumo/privacy/",
+  "shots": {
+   "es": {
+    "src": "images/apps/difumo-es.webp",
+    "alt": "Difumo: Difumina caras y texto, y quita la ubicación (EXIF) de tus fotos. Sin internet."
+   },
+   "en": {
+    "src": "images/apps/difumo-es.webp",
+    "alt": "Difumo: Blur faces and text, and remove photo location (EXIF) before you share. Offline."
+   }
+  },
+  "live": false,
+  "category": "photo"
+ },
+ {
+  "slug": "enceso",
+  "name": "Enceso",
+  "pkg": "feith.apps.enceso",
+  "icon": "images/apps/enceso-icon.webp",
+  "color": "246 108 28",
+  "tagline": {
+   "es": "Estadísticas de baloncesto en vivo para entrenadores y padres, con acta.",
+   "en": "Basketball stat tracker for coaches and parents: live stats and box score."
+  },
+  "features": [
+   {
+    "es": "Estadísticas en vivo",
+    "en": "Live basketball stats"
+   },
+   {
+    "es": "Box score",
+    "en": "Box score"
+   },
+   {
+    "es": "Deshacer en un toque",
+    "en": "One-tap undo"
+   }
+  ],
+  "privacy": "enceso/privacy/",
+  "shots": {
+   "es": {
+    "src": "images/apps/enceso-es.webp",
+    "alt": "Enceso: Estadísticas de baloncesto en vivo para entrenadores y padres, con acta."
+   },
+   "en": {
+    "src": "images/apps/enceso-es.webp",
+    "alt": "Enceso: Basketball stat tracker for coaches and parents: live stats and box score."
+   }
+  },
+  "live": false,
+  "category": "home"
+ },
+ {
+  "slug": "enletra",
+  "name": "Enletra",
+  "pkg": "feith.apps.enletra",
+  "icon": "images/apps/enletra-icon.webp",
+  "color": "38 49 103",
+  "tagline": {
+   "es": "Escribe cantidades con letra para cheques y facturas: pesos 50/100 M.N. y más.",
+   "en": "Write any amount in words for checks and invoices, in English and Spanish."
+  },
+  "features": [
+   {
+    "es": "Cantidades con letra",
+    "en": "Amounts in words"
+   },
+   {
+    "es": "Para cheques y facturas",
+    "en": "For checks & invoices"
+   },
+   {
+    "es": "Inglés y español",
+    "en": "English & Spanish"
+   }
+  ],
+  "privacy": "enletra/privacy/",
+  "shots": {
+   "es": {
+    "src": "images/apps/enletra-es.webp",
+    "alt": "Enletra: Escribe cantidades con letra para cheques y facturas: pesos 50/100 M.N. y más."
+   },
+   "en": {
+    "src": "images/apps/enletra-es.webp",
+    "alt": "Enletra: Write any amount in words for checks and invoices, in English and Spanish."
+   }
+  },
+  "live": false,
+  "category": "money"
+ },
+ {
+  "slug": "firmo",
+  "name": "Firmo",
+  "pkg": "feith.apps.firmo",
+  "icon": "images/apps/firmo-icon.webp",
+  "color": "102 32 78",
+  "tagline": {
+   "es": "Dibuja tu firma real y guárdala en PNG transparente, sin fondo. Sin registro.",
+   "en": "Draw your real signature and save it as a clean transparent PNG. No sign-up."
+  },
+  "features": [
+   {
+    "es": "Dibuja tu firma",
+    "en": "Draw your signature"
+   },
+   {
+    "es": "PNG transparente",
+    "en": "Transparent PNG"
+   },
+   {
+    "es": "Sin registro",
+    "en": "No sign-up"
+   }
+  ],
+  "privacy": "firmo/privacy/",
+  "shots": {
+   "es": {
+    "src": "images/apps/firmo-es.webp",
+    "alt": "Firmo: Dibuja tu firma real y guárdala en PNG transparente, sin fondo. Sin registro."
+   },
+   "en": {
+    "src": "images/apps/firmo-es.webp",
+    "alt": "Firmo: Draw your real signature and save it as a clean transparent PNG. No sign-up."
+   }
+  },
+  "live": false,
+  "category": "tools"
+ },
+ {
+  "slug": "flautly",
+  "name": "Flautly",
+  "pkg": "feith.apps.flautly",
+  "icon": "images/apps/flautly-icon.webp",
+  "color": "105 120 88",
+  "tagline": {
+   "es": "Digitaciones de flauta dulce con sonido, canciones nota por nota y práctica.",
+   "en": "Recorder fingering chart with sound, songs note by note and a practice mode."
+  },
+  "features": [
+   {
+    "es": "Digitación con sonido",
+    "en": "Fingering chart with sound"
+   },
+   {
+    "es": "Canciones nota por nota",
+    "en": "Songs note by note"
+   },
+   {
+    "es": "Modo práctica",
+    "en": "Practice mode"
+   }
+  ],
+  "privacy": "flautly/privacy/",
+  "shots": {
+   "es": {
+    "src": "images/apps/flautly-es.webp",
+    "alt": "Flautly: Digitaciones de flauta dulce con sonido, canciones nota por nota y práctica."
+   },
+   "en": {
+    "src": "images/apps/flautly-es.webp",
+    "alt": "Flautly: Recorder fingering chart with sound, songs note by note and a practice mode."
+   }
+  },
+  "live": false,
+  "category": "music"
+ },
+ {
+  "slug": "flipeo",
+  "name": "Flipeo",
+  "pkg": "feith.apps.flipeo",
+  "icon": "images/apps/flipeo-icon.webp",
+  "color": "245 106 57",
+  "tagline": {
+   "es": "Animación cuadro por cuadro con papel cebolla y capas. Exporta a GIF y MP4.",
+   "en": "Draw frame by frame with onion skin and layers. Unlimited frames, GIF and MP4."
+  },
+  "features": [
+   {
+    "es": "Papel cebolla y capas",
+    "en": "Onion skin & layers"
+   },
+   {
+    "es": "Cuadros ilimitados",
+    "en": "Unlimited frames"
+   },
+   {
+    "es": "Exporta GIF y MP4",
+    "en": "GIF & MP4 export"
+   }
+  ],
+  "privacy": "flipeo/privacy/",
+  "shots": {
+   "es": {
+    "src": "images/apps/flipeo-es.webp",
+    "alt": "Flipeo: Animación cuadro por cuadro con papel cebolla y capas. Exporta a GIF y MP4."
+   },
+   "en": {
+    "src": "images/apps/flipeo-es.webp",
+    "alt": "Flipeo: Draw frame by frame with onion skin and layers. Unlimited frames, GIF and MP4."
+   }
+  },
+  "live": false,
+  "category": "photo"
+ },
+ {
+  "slug": "geomly",
+  "name": "Geomly",
+  "pkg": "feith.apps.geomly",
+  "icon": "images/apps/geomly-icon.webp",
+  "color": "60 45 126",
+  "tagline": {
+   "es": "Resuelve triángulos y figuras con dibujo a escala y fórmulas paso a paso.",
+   "en": "Solve any triangle and shape with a scaled drawing and step-by-step formulas."
+  },
+  "features": [
+   {
+    "es": "Resuelve cualquier triángulo",
+    "en": "Solve any triangle"
+   },
+   {
+    "es": "Dibujo a escala",
+    "en": "Scaled drawing"
+   },
+   {
+    "es": "Fórmulas paso a paso",
+    "en": "Step-by-step formulas"
+   }
+  ],
+  "privacy": "geomly/privacy/",
+  "shots": {
+   "es": {
+    "src": "images/apps/geomly-es.webp",
+    "alt": "Geomly: Resuelve triángulos y figuras con dibujo a escala y fórmulas paso a paso."
+   },
+   "en": {
+    "src": "images/apps/geomly-es.webp",
+    "alt": "Geomly: Solve any triangle and shape with a scaled drawing and step-by-step formulas."
+   }
+  },
+  "live": false,
+  "category": "tools"
+ },
+ {
+  "slug": "hilvano",
+  "name": "Hilvano",
+  "pkg": "feith.apps.hilvano",
+  "icon": "images/apps/hilvano-icon.webp",
+  "color": "76 66 83",
+  "tagline": {
+   "es": "Une capturas de pantalla en una sola imagen larga, sin marca de agua.",
+   "en": "Join screenshots into one long image. Finds the overlap for you. No watermark."
+  },
+  "features": [
+   {
+    "es": "Une capturas",
+    "en": "Join screenshots"
+   },
+   {
+    "es": "Detecta el traslape solo",
+    "en": "Auto overlap detection"
+   },
+   {
+    "es": "Sin marca de agua",
+    "en": "No watermark"
+   }
+  ],
+  "privacy": "hilvano/privacy/",
+  "shots": {
+   "es": {
+    "src": "images/apps/hilvano-es.webp",
+    "alt": "Hilvano: Une capturas de pantalla en una sola imagen larga, sin marca de agua."
+   },
+   "en": {
+    "src": "images/apps/hilvano-es.webp",
+    "alt": "Hilvano: Join screenshots into one long image. Finds the overlap for you. No watermark."
+   }
+  },
+  "live": false,
+  "category": "photo"
+ },
+ {
+  "slug": "horito",
+  "name": "Horito",
+  "pkg": "feith.apps.horito",
+  "icon": "images/apps/horito-icon.webp",
+  "color": "195 69 9",
+  "tagline": {
+   "es": "Suma horas y minutos, tiempo entre horas, horas decimales y hoja de horas.",
+   "en": "Add hours and minutes, time between times, decimal hours and a weekly time card."
+  },
+  "features": [
+   {
+    "es": "Suma horas y minutos",
+    "en": "Add hours & minutes"
+   },
+   {
+    "es": "Horas decimales",
+    "en": "Decimal hours"
+   },
+   {
+    "es": "Tarjeta semanal",
+    "en": "Weekly time card"
+   }
+  ],
+  "privacy": "horito/privacy/",
+  "shots": {
+   "es": {
+    "src": "images/apps/horito-es.webp",
+    "alt": "Horito: Suma horas y minutos, tiempo entre horas, horas decimales y hoja de horas."
+   },
+   "en": {
+    "src": "images/apps/horito-es.webp",
+    "alt": "Horito: Add hours and minutes, time between times, decimal hours and a weekly time card."
+   }
+  },
+  "live": false,
+  "category": "business"
+ },
+ {
+  "slug": "huello",
+  "name": "Huello",
+  "pkg": "feith.apps.huello",
+  "icon": "images/apps/huello-icon.webp",
+  "color": "89 131 113",
+  "tagline": {
+   "es": "Marca tus países visitados en un mapa sin internet. Y EE. UU., Canadá y México.",
+   "en": "Mark the countries you visited on a smooth offline map. US, Canada, Mexico too."
+  },
+  "features": [
+   {
+    "es": "Mapa de países visitados",
+    "en": "Countries visited map"
+   },
+   {
+    "es": "Funciona sin internet",
+    "en": "Works offline"
+   },
+   {
+    "es": "También EE. UU., Canadá y México",
+    "en": "US, Canada & Mexico too"
+   }
+  ],
+  "privacy": "huello/privacy/",
+  "shots": {
+   "es": {
+    "src": "images/apps/huello-es.webp",
+    "alt": "Huello: Marca tus países visitados en un mapa sin internet. Y EE. UU., Canadá y México."
+   },
+   "en": {
+    "src": "images/apps/huello-es.webp",
+    "alt": "Huello: Mark the countries you visited on a smooth offline map. US, Canada, Mexico too."
+   }
+  },
+  "live": false,
+  "category": "home"
+ },
+ {
+  "slug": "hueto",
+  "name": "Hueto",
+  "pkg": "feith.apps.hueto",
+  "icon": "images/apps/hueto-icon.webp",
+  "color": "51 128 112",
+  "tagline": {
+   "es": "Apunta la cámara y conoce el nombre del color, HEX y RGB. Ayuda para daltonismo.",
+   "en": "Point your camera to name any color, with HEX/RGB. Color blind helper. No limits"
+  },
+  "features": [
+   {
+    "es": "Nombra cualquier color",
+    "en": "Name any color"
+   },
+   {
+    "es": "HEX, RGB y HSL",
+    "en": "HEX, RGB & HSL"
+   },
+   {
+    "es": "Ayuda para daltonismo",
+    "en": "Color blind helper"
+   }
+  ],
+  "privacy": "hueto/privacy/",
+  "shots": {
+   "es": {
+    "src": "images/apps/hueto-es.webp",
+    "alt": "Hueto: Apunta la cámara y conoce el nombre del color, HEX y RGB. Ayuda para daltonismo."
+   },
+   "en": {
+    "src": "images/apps/hueto-es.webp",
+    "alt": "Hueto: Point your camera to name any color, with HEX/RGB. Color blind helper. No limits"
+   }
+  },
+  "live": false,
+  "category": "tools"
+ },
+ {
+  "slug": "iconeo",
+  "name": "Iconeo",
+  "pkg": "feith.apps.iconeo",
+  "icon": "images/apps/iconeo-icon.webp",
+  "color": "255 196 72",
+  "tagline": {
+   "es": "Iconos propios con una foto o una letra: acceso directo o widget sin insignia.",
+   "en": "Make app icons from a photo or a letter, as a shortcut or a badge-free widget."
+  },
+  "features": [
+   {
+    "es": "Íconos desde una foto",
+    "en": "Icons from a photo"
+   },
+   {
+    "es": "Accesos directos",
+    "en": "Custom shortcuts"
+   },
+   {
+    "es": "Widget sin insignia",
+    "en": "Badge-free widget"
+   }
+  ],
+  "privacy": "iconeo/privacy/",
+  "shots": {
+   "es": {
+    "src": "images/apps/iconeo-es.webp",
+    "alt": "Iconeo: Iconos propios con una foto o una letra: acceso directo o widget sin insignia."
+   },
+   "en": {
+    "src": "images/apps/iconeo-es.webp",
+    "alt": "Iconeo: Make app icons from a photo or a letter, as a shortcut or a badge-free widget."
+   }
+  },
+  "live": false,
+  "category": "tools"
+ },
+ {
+  "slug": "imanto",
+  "name": "Imanto",
+  "pkg": "feith.apps.imanto",
+  "icon": "images/apps/imanto-icon.webp",
+  "color": "255 90 78",
+  "tagline": {
+   "es": "Detector de metales y magnetómetro honesto en µT. Hierro, acero e imanes.",
+   "en": "Honest metal detector & magnetometer in µT. Finds iron, steel and magnets."
+  },
+  "features": [
+   {
+    "es": "Lecturas en µT",
+    "en": "Readings in µT"
+   },
+   {
+    "es": "Detecta hierro e imanes",
+    "en": "Finds iron & magnets"
+   },
+   {
+    "es": "Botón de cero",
+    "en": "Zero button"
+   }
+  ],
+  "privacy": "imanto/privacy/",
+  "shots": {
+   "es": {
+    "src": "images/apps/imanto-es.webp",
+    "alt": "Imanto: Detector de metales y magnetómetro honesto en µT. Hierro, acero e imanes."
+   },
+   "en": {
+    "src": "images/apps/imanto-es.webp",
+    "alt": "Imanto: Honest metal detector & magnetometer in µT. Finds iron, steel and magnets."
+   }
+  },
+  "live": false,
+  "category": "tools"
+ },
+ {
+  "slug": "lectly",
+  "name": "Lectly",
+  "pkg": "feith.apps.lectly",
+  "icon": "images/apps/lectly-icon.webp",
+  "color": "38 44 73",
+  "tagline": {
+   "es": "Lectura rápida en español: lee palabra a palabra, entrena y mide tu velocidad.",
+   "en": "Speed reading app: read any text word by word, train and measure your speed."
+  },
+  "features": [
+   {
+    "es": "Lectura palabra por palabra",
+    "en": "Word-by-word reader"
+   },
+   {
+    "es": "150 a 600 ppm",
+    "en": "150–600 wpm"
+   },
+   {
+    "es": "Mide tu velocidad",
+    "en": "Measure your speed"
+   }
+  ],
+  "privacy": "lectly/privacy/",
+  "shots": {
+   "es": {
+    "src": "images/apps/lectly-es.webp",
+    "alt": "Lectly: Lectura rápida en español: lee palabra a palabra, entrena y mide tu velocidad."
+   },
+   "en": {
+    "src": "images/apps/lectly-es.webp",
+    "alt": "Lectly: Speed reading app: read any text word by word, train and measure your speed."
+   }
+  },
+  "live": false,
+  "category": "tools"
+ },
+ {
+  "slug": "lunely",
+  "name": "Lunely",
+  "pkg": "feith.apps.lunely",
+  "icon": "images/apps/lunely-icon.webp",
+  "color": "68 66 78",
+  "tagline": {
+   "es": "Fase lunar de hoy, calendario lunar y widget. Sin ubicación, sin internet.",
+   "en": "Moon phase today, lunar calendar and widget. No location, works offline."
+  },
+  "features": [
+   {
+    "es": "Fase lunar de hoy",
+    "en": "Today's moon phase"
+   },
+   {
+    "es": "Calendario lunar y widget",
+    "en": "Lunar calendar & widget"
+   },
+   {
+    "es": "Sin ubicación",
+    "en": "No location needed"
+   }
+  ],
+  "privacy": "lunely/privacy/",
+  "shots": {
+   "es": {
+    "src": "images/apps/lunely-es.webp",
+    "alt": "Lunely: Fase lunar de hoy, calendario lunar y widget. Sin ubicación, sin internet."
+   },
+   "en": {
+    "src": "images/apps/lunely-es.webp",
+    "alt": "Lunely: Moon phase today, lunar calendar and widget. No location, works offline."
+   }
+  },
+  "live": false,
+  "category": "home"
+ },
+ {
+  "slug": "luxeo",
+  "name": "Luxeo",
+  "pkg": "feith.apps.luxeo",
+  "icon": "images/apps/luxeo-icon.webp",
+  "color": "212 171 81",
+  "tagline": {
+   "es": "Luxómetro para plantas, fotos y espacios. Calibrable, sin cuenta ni pop-ups.",
+   "en": "Lux meter for plants, photos and rooms. Calibrate it. No login, no pop-up ads."
+  },
+  "features": [
+   {
+    "es": "Lux y pies-candela",
+    "en": "Lux & foot-candles"
+   },
+   {
+    "es": "Para plantas y fotos",
+    "en": "For plants & photos"
+   },
+   {
+    "es": "Calíbralo",
+    "en": "Calibrate it"
+   }
+  ],
+  "privacy": "luxeo/privacy/",
+  "shots": {
+   "es": {
+    "src": "images/apps/luxeo-es.webp",
+    "alt": "Luxeo: Luxómetro para plantas, fotos y espacios. Calibrable, sin cuenta ni pop-ups."
+   },
+   "en": {
+    "src": "images/apps/luxeo-es.webp",
+    "alt": "Luxeo: Lux meter for plants, photos and rooms. Calibrate it. No login, no pop-up ads."
+   }
+  },
+  "live": false,
+  "category": "tools"
+ },
+ {
+  "slug": "mafio",
+  "name": "Mafio",
+  "pkg": "feith.apps.mafio",
+  "icon": "images/apps/mafio-icon.webp",
+  "color": "245 211 107",
+  "tagline": {
+   "es": "Narrador de Hombres Lobo y Mafia para fiestas: roles secretos, voz, sin internet",
+   "en": "Werewolf and Mafia party game narrator. Secret roles, voice, no internet."
+  },
+  "features": [
+   {
+    "es": "Narrador de Lobo y Mafia",
+    "en": "Werewolf & Mafia narrator"
+   },
+   {
+    "es": "Roles secretos",
+    "en": "Secret roles"
+   },
+   {
+    "es": "Sin internet",
+    "en": "No internet"
+   }
+  ],
+  "privacy": "mafio/privacy/",
+  "shots": {
+   "es": {
+    "src": "images/apps/mafio-es.webp",
+    "alt": "Mafio: Narrador de Hombres Lobo y Mafia para fiestas: roles secretos, voz, sin internet"
+   },
+   "en": {
+    "src": "images/apps/mafio-es.webp",
+    "alt": "Mafio: Werewolf and Mafia party game narrator. Secret roles, voice, no internet."
+   }
+  },
+  "live": false,
+  "category": "home"
+ },
+ {
+  "slug": "marquy",
+  "name": "Marquy",
+  "pkg": "feith.apps.marquy",
+  "icon": "images/apps/marquy-icon.webp",
+  "color": "255 187 0",
+  "tagline": {
+   "es": "Letrero LED gratis: texto desplazable, emojis, colores. Sin suscripción.",
+   "en": "Free LED banner: scrolling text, emoji, colors, speed. No subscription."
+  },
+  "features": [
+   {
+    "es": "Texto LED en movimiento",
+    "en": "Scrolling LED text"
+   },
+   {
+    "es": "Emoji y colores",
+    "en": "Emoji & colors"
+   },
+   {
+    "es": "Sin suscripción",
+    "en": "No subscription"
+   }
+  ],
+  "privacy": "marquy/privacy/",
+  "shots": {
+   "es": {
+    "src": "images/apps/marquy-es.webp",
+    "alt": "Marquy: Letrero LED gratis: texto desplazable, emojis, colores. Sin suscripción."
+   },
+   "en": {
+    "src": "images/apps/marquy-es.webp",
+    "alt": "Marquy: Free LED banner: scrolling text, emoji, colors, speed. No subscription."
+   }
+  },
+  "live": false,
+  "category": "home"
+ },
+ {
+  "slug": "nodeo",
+  "name": "Nodeo",
+  "pkg": "feith.apps.nodeo",
+  "icon": "images/apps/nodeo-icon.webp",
+  "color": "113 107 132",
+  "tagline": {
+   "es": "Mapas mentales ilimitados, sin cuenta ni IA. Exporta a PNG y esquema de texto.",
+   "en": "Unlimited mind maps, no account, no AI credits. Export PNG and text outlines."
+  },
+  "features": [
+   {
+    "es": "Mapas mentales ilimitados",
+    "en": "Unlimited mind maps"
+   },
+   {
+    "es": "Exporta PNG y texto",
+    "en": "PNG & text export"
+   },
+   {
+    "es": "Sin cuenta",
+    "en": "No account"
+   }
+  ],
+  "privacy": "nodeo/privacy/",
+  "shots": {
+   "es": {
+    "src": "images/apps/nodeo-es.webp",
+    "alt": "Nodeo: Mapas mentales ilimitados, sin cuenta ni IA. Exporta a PNG y esquema de texto."
+   },
+   "en": {
+    "src": "images/apps/nodeo-es.webp",
+    "alt": "Nodeo: Unlimited mind maps, no account, no AI credits. Export PNG and text outlines."
+   }
+  },
+  "live": false,
+  "category": "tools"
+ },
+ {
+  "slug": "nombly",
+  "name": "Nombly",
+  "pkg": "feith.apps.nombly",
+  "icon": "images/apps/nombly-icon.webp",
+  "color": "108 50 129",
+  "tagline": {
+   "es": "Desliza nombres de bebé y coincide con tu pareja por QR. Sin cuenta ni límites.",
+   "en": "Swipe baby names and match with your partner by QR. No account, no limits."
+  },
+  "features": [
+   {
+    "es": "Más de 16,000 nombres",
+    "en": "16,000+ baby names"
+   },
+   {
+    "es": "Coincide con tu pareja",
+    "en": "Match with your partner"
+   },
+   {
+    "es": "Sin cuenta",
+    "en": "No account"
+   }
+  ],
+  "privacy": "nombly/privacy/",
+  "shots": {
+   "es": {
+    "src": "images/apps/nombly-es.webp",
+    "alt": "Nombly: Desliza nombres de bebé y coincide con tu pareja por QR. Sin cuenta ni límites."
+   },
+   "en": {
+    "src": "images/apps/nombly-es.webp",
+    "alt": "Nombly: Swipe baby names and match with your partner by QR. No account, no limits."
+   }
+  },
+  "live": false,
+  "category": "home"
+ },
+ {
+  "slug": "nupcio",
+  "name": "Nupcio",
+  "pkg": "feith.apps.nupcio",
+  "icon": "images/apps/nupcio-icon.webp",
+  "color": "158 90 102",
+  "tagline": {
+   "es": "Organizador de bodas y XV años: invitados sin límite, presupuesto y pendientes.",
+   "en": "Wedding and quinceañera planner: unlimited guests, RSVP, budget and checklist."
+  },
+  "features": [
+   {
+    "es": "Invitados ilimitados y RSVP",
+    "en": "Unlimited guests & RSVP"
+   },
+   {
+    "es": "Presupuesto y pendientes",
+    "en": "Budget & checklist"
+   },
+   {
+    "es": "Bodas y XV años",
+    "en": "Weddings & quinceañeras"
+   }
+  ],
+  "privacy": "nupcio/privacy/",
+  "shots": {
+   "es": {
+    "src": "images/apps/nupcio-es.webp",
+    "alt": "Nupcio: Organizador de bodas y XV años: invitados sin límite, presupuesto y pendientes."
+   },
+   "en": {
+    "src": "images/apps/nupcio-es.webp",
+    "alt": "Nupcio: Wedding and quinceañera planner: unlimited guests, RSVP, budget and checklist."
+   }
+  },
+  "live": false,
+  "category": "home"
+ },
+ {
+  "slug": "ollito",
+  "name": "Ollito",
+  "pkg": "feith.apps.ollito",
+  "icon": "images/apps/ollito-icon.webp",
+  "color": "192 67 45",
+  "tagline": {
+   "es": "Varios temporizadores de cocina a la vez que suenan a tiempo y guía de carnes.",
+   "en": "Several kitchen timers at once that ring on time, plus a meat temperature guide."
+  },
+  "features": [
+   {
+    "es": "4 temporizadores a la vez",
+    "en": "4 timers at once"
+   },
+   {
+    "es": "Diales grandes",
+    "en": "Big readable dials"
+   },
+   {
+    "es": "Guía de temperatura",
+    "en": "Meat temperature guide"
+   }
+  ],
+  "privacy": "ollito/privacy/",
+  "shots": {
+   "es": {
+    "src": "images/apps/ollito-es.webp",
+    "alt": "Ollito: Varios temporizadores de cocina a la vez que suenan a tiempo y guía de carnes."
+   },
+   "en": {
+    "src": "images/apps/ollito-es.webp",
+    "alt": "Ollito: Several kitchen timers at once that ring on time, plus a meat temperature guide."
+   }
+  },
+  "live": false,
+  "category": "home"
+ },
+ {
+  "slug": "pautaly",
+  "name": "Pautaly",
+  "pkg": "feith.apps.pautaly",
+  "icon": "images/apps/pautaly-icon.webp",
+  "color": "141 25 57",
+  "tagline": {
+   "es": "Editor de partituras en tu teléfono: escucha, transpone e imprime en PDF.",
+   "en": "Write music notation on your phone, hear it, transpose it and print it as PDF."
+  },
+  "features": [
+   {
+    "es": "Escribe partituras",
+    "en": "Write sheet music"
+   },
+   {
+    "es": "Escucha y transporta",
+    "en": "Hear & transpose"
+   },
+   {
+    "es": "Imprime en PDF",
+    "en": "Print as PDF"
+   }
+  ],
+  "privacy": "pautaly/privacy/",
+  "shots": {
+   "es": {
+    "src": "images/apps/pautaly-es.webp",
+    "alt": "Pautaly: Editor de partituras en tu teléfono: escucha, transpone e imprime en PDF."
+   },
+   "en": {
+    "src": "images/apps/pautaly-es.webp",
+    "alt": "Pautaly: Write music notation on your phone, hear it, transpose it and print it as PDF."
+   }
+  },
+  "live": false,
+  "category": "music"
+ },
+ {
+  "slug": "pickoo",
+  "name": "Pickoo",
+  "pkg": "feith.apps.pickoo",
+  "icon": "images/apps/pickoo-icon.webp",
+  "color": "255 124 114",
+  "tagline": {
+   "es": "Selector de dedos: todos tocan la pantalla y sale uno al azar. Equipos y turnos.",
+   "en": "Finger chooser: everyone touches the screen and one is picked. Teams & turns."
+  },
+  "features": [
+   {
+    "es": "Elige con el dedo",
+    "en": "Finger chooser"
+   },
+   {
+    "es": "Equipos y turnos",
+    "en": "Teams & turns"
+   },
+   {
+    "es": "Rondas ilimitadas",
+    "en": "Unlimited rounds"
+   }
+  ],
+  "privacy": "pickoo/privacy/",
+  "shots": {
+   "es": {
+    "src": "images/apps/pickoo-es.webp",
+    "alt": "Pickoo: Selector de dedos: todos tocan la pantalla y sale uno al azar. Equipos y turnos."
+   },
+   "en": {
+    "src": "images/apps/pickoo-es.webp",
+    "alt": "Pickoo: Finger chooser: everyone touches the screen and one is picked. Teams & turns."
+   }
+  },
+  "live": false,
+  "category": "home"
+ },
+ {
+  "slug": "pixcheck",
+  "name": "Pixcheck",
+  "pkg": "feith.apps.pixcheck",
+  "icon": "images/apps/pixcheck-icon.webp",
+  "color": "228 165 61",
+  "tagline": {
+   "es": "Píxeles muertos, prueba táctil, multitáctil, quemado y tasa de refresco.",
+   "en": "Screen test: dead pixels, touch, multi-touch, burn-in and refresh rate."
+  },
+  "features": [
+   {
+    "es": "Prueba de píxeles muertos",
+    "en": "Dead pixel test"
+   },
+   {
+    "es": "Táctil y multitáctil",
+    "en": "Touch & multi-touch"
+   },
+   {
+    "es": "Quemado y tasa de refresco",
+    "en": "Burn-in & refresh rate"
+   }
+  ],
+  "privacy": "pixcheck/privacy/",
+  "shots": {
+   "es": {
+    "src": "images/apps/pixcheck-es.webp",
+    "alt": "Pixcheck: Píxeles muertos, prueba táctil, multitáctil, quemado y tasa de refresco."
+   },
+   "en": {
+    "src": "images/apps/pixcheck-es.webp",
+    "alt": "Pixcheck: Screen test: dead pixels, touch, multi-touch, burn-in and refresh rate."
+   }
+  },
+  "live": false,
+  "category": "tools"
+ },
+ {
+  "slug": "puntaly",
+  "name": "Puntaly",
+  "pkg": "feith.apps.puntaly",
+  "icon": "images/apps/puntaly-icon.webp",
+  "color": "255 61 61",
+  "tagline": {
+   "es": "Marcador de básquetbol con reloj, rotación de vóleibol, pickleball, tenis, pádel",
+   "en": "Basketball scoreboard and timer, volleyball rotation, pickleball and padel score"
+  },
+  "features": [
+   {
+    "es": "Marcador de básquet",
+    "en": "Basketball scoreboard"
+   },
+   {
+    "es": "Reloj de juego y posesión",
+    "en": "Game & shot clock"
+   },
+   {
+    "es": "Vóley, pickleball y pádel",
+    "en": "Volleyball, pickleball, padel"
+   }
+  ],
+  "privacy": "puntaly/privacy/",
+  "shots": {
+   "es": {
+    "src": "images/apps/puntaly-es.webp",
+    "alt": "Puntaly: Marcador de básquetbol con reloj, rotación de vóleibol, pickleball, tenis, pádel"
+   },
+   "en": {
+    "src": "images/apps/puntaly-es.webp",
+    "alt": "Puntaly: Basketball scoreboard and timer, volleyball rotation, pickleball and padel score"
+   }
+  },
+  "live": false,
+  "category": "home"
+ },
+ {
+  "slug": "recosto",
+  "name": "Recosto",
+  "pkg": "feith.apps.recosto",
+  "icon": "images/apps/recosto-icon.webp",
+  "color": "182 119 29",
+  "tagline": {
+   "es": "Costeo de recetas para reposteros: costo por porción y precio de venta.",
+   "en": "Food cost calculator for home bakers: cost per portion and selling price."
+  },
+  "features": [
+   {
+    "es": "Costo por porción",
+    "en": "Cost per portion"
+   },
+   {
+    "es": "Precio de venta",
+    "en": "Selling price"
+   },
+   {
+    "es": "Métrico e imperial",
+    "en": "Metric & imperial"
+   }
+  ],
+  "privacy": "recosto/privacy/",
+  "shots": {
+   "es": {
+    "src": "images/apps/recosto-es.webp",
+    "alt": "Recosto: Costeo de recetas para reposteros: costo por porción y precio de venta."
+   },
+   "en": {
+    "src": "images/apps/recosto-es.webp",
+    "alt": "Recosto: Food cost calculator for home bakers: cost per portion and selling price."
+   }
+  },
+  "live": false,
+  "category": "business"
+ },
+ {
+  "slug": "redoblo",
+  "name": "Redoblo",
+  "pkg": "feith.apps.redoblo",
+  "icon": "images/apps/redoblo-icon.webp",
+  "color": "176 137 67",
+  "tagline": {
+   "es": "Caja de ritmos con 16 pads, secuenciador y ritmos latinos. Sin suscripción.",
+   "en": "Drum machine with 16 pads, a step sequencer and Latin rhythms. No subscription."
+  },
+  "features": [
+   {
+    "es": "16 pads de batería",
+    "en": "16 drum pads"
+   },
+   {
+    "es": "Secuenciador por pasos",
+    "en": "Step sequencer"
+   },
+   {
+    "es": "Ritmos latinos",
+    "en": "Latin rhythms"
+   }
+  ],
+  "privacy": "redoblo/privacy/",
+  "shots": {
+   "es": {
+    "src": "images/apps/redoblo-es.webp",
+    "alt": "Redoblo: Caja de ritmos con 16 pads, secuenciador y ritmos latinos. Sin suscripción."
+   },
+   "en": {
+    "src": "images/apps/redoblo-es.webp",
+    "alt": "Redoblo: Drum machine with 16 pads, a step sequencer and Latin rhythms. No subscription."
+   }
+  },
+  "live": false,
+  "category": "music"
+ },
+ {
+  "slug": "renglo",
+  "name": "Renglo",
+  "pkg": "feith.apps.renglo",
+  "icon": "images/apps/renglo-icon.webp",
+  "color": "200 183 171",
+  "tagline": {
+   "es": "Edita TXT, MD, CSV, JSON y SRT en el mismo archivo. Buscar y deshacer gratis.",
+   "en": "Edit TXT, MD, CSV, JSON & SRT files and save to the same file. Free find & undo."
+  },
+  "features": [
+   {
+    "es": "TXT, MD, CSV, JSON y SRT",
+    "en": "TXT, MD, CSV, JSON & SRT"
+   },
+   {
+    "es": "Guarda en el mismo archivo",
+    "en": "Saves to the same file"
+   },
+   {
+    "es": "Buscar y deshacer",
+    "en": "Find & undo"
+   }
+  ],
+  "privacy": "renglo/privacy/",
+  "shots": {
+   "es": {
+    "src": "images/apps/renglo-es.webp",
+    "alt": "Renglo: Edita TXT, MD, CSV, JSON y SRT en el mismo archivo. Buscar y deshacer gratis."
+   },
+   "en": {
+    "src": "images/apps/renglo-es.webp",
+    "alt": "Renglo: Edit TXT, MD, CSV, JSON & SRT files and save to the same file. Free find & undo."
+   }
+  },
+  "live": false,
+  "category": "tools"
+ },
+ {
+  "slug": "rotalo",
+  "name": "Rotalo",
+  "pkg": "feith.apps.rotalo",
+  "icon": "images/apps/rotalo-icon.webp",
+  "color": "194 155 124",
+  "tagline": {
+   "es": "Calendario de turnos rotativos: 4x4, 24x48, 2-2-3 o tu ciclo. Horas del mes.",
+   "en": "Rotating shift calendar: 4x4, 24/48, 2-2-3 or any cycle. Hours per month."
+  },
+  "features": [
+   {
+    "es": "Turnos 4x4, 24/48, 2-2-3",
+    "en": "4x4, 24/48, 2-2-3 shifts"
+   },
+   {
+    "es": "Cualquier ciclo",
+    "en": "Any custom cycle"
+   },
+   {
+    "es": "Horas por mes",
+    "en": "Hours per month"
+   }
+  ],
+  "privacy": "rotalo/privacy/",
+  "shots": {
+   "es": {
+    "src": "images/apps/rotalo-es.webp",
+    "alt": "Rotalo: Calendario de turnos rotativos: 4x4, 24x48, 2-2-3 o tu ciclo. Horas del mes."
+   },
+   "en": {
+    "src": "images/apps/rotalo-es.webp",
+    "alt": "Rotalo: Rotating shift calendar: 4x4, 24/48, 2-2-3 or any cycle. Hours per month."
+   }
+  },
+  "live": false,
+  "category": "business"
+ },
+ {
+  "slug": "sembro",
+  "name": "Sembro",
+  "pkg": "feith.apps.sembro",
+  "icon": "images/apps/sembro-icon.webp",
+  "color": "142 111 70",
+  "tagline": {
+   "es": "Planifica tu huerto en casa: bancales, asociaciones y calendario de siembra.",
+   "en": "Vegetable garden planner: beds, companion plants and a sowing calendar."
+  },
+  "features": [
+   {
+    "es": "Planea tus camas",
+    "en": "Garden bed planner"
+   },
+   {
+    "es": "Plantas compañeras",
+    "en": "Companion plants"
+   },
+   {
+    "es": "Calendario de siembra",
+    "en": "Sowing calendar"
+   }
+  ],
+  "privacy": "sembro/privacy/",
+  "shots": {
+   "es": {
+    "src": "images/apps/sembro-es.webp",
+    "alt": "Sembro: Planifica tu huerto en casa: bancales, asociaciones y calendario de siembra."
+   },
+   "en": {
+    "src": "images/apps/sembro-es.webp",
+    "alt": "Sembro: Vegetable garden planner: beds, companion plants and a sowing calendar."
+   }
+  },
+  "live": false,
+  "category": "home"
+ },
+ {
+  "slug": "snoozo",
+  "name": "Snoozo",
+  "pkg": "feith.apps.snoozo",
+  "icon": "images/apps/snoozo-icon.webp",
+  "color": "190 162 118",
+  "tagline": {
+   "es": "Temporizador para dormir: baja el volumen y pausa música y videos. Sin cuenta.",
+   "en": "Sleep timer that fades out and pauses music, podcasts and videos. No sign-up."
+  },
+  "features": [
+   {
+    "es": "Bajada suave del volumen",
+    "en": "Gentle fade-out"
+   },
+   {
+    "es": "Pausa música y pódcasts",
+    "en": "Pauses music & podcasts"
+   },
+   {
+    "es": "Sin registro",
+    "en": "No sign-up"
+   }
+  ],
+  "privacy": "snoozo/privacy/",
+  "shots": {
+   "es": {
+    "src": "images/apps/snoozo-es.webp",
+    "alt": "Snoozo: Temporizador para dormir: baja el volumen y pausa música y videos. Sin cuenta."
+   },
+   "en": {
+    "src": "images/apps/snoozo-es.webp",
+    "alt": "Snoozo: Sleep timer that fades out and pauses music, podcasts and videos. No sign-up."
+   }
+  },
+  "live": false,
+  "category": "health"
+ },
+ {
+  "slug": "sortijo",
+  "name": "Sortijo",
+  "pkg": "feith.apps.sortijo",
+  "icon": "images/apps/sortijo-icon.webp",
+  "color": "162 118 111",
+  "tagline": {
+   "es": "Saca tu talla de anillo con un anillo o el dedo. Tallas US, MX, UK, EU y JP.",
+   "en": "Find a ring size with a ring or your finger. US, UK, EU and JP sizes, offline."
+  },
+  "features": [
+   {
+    "es": "Mide con un anillo",
+    "en": "Measure with a ring"
+   },
+   {
+    "es": "Tallas US, UK, EU y JP",
+    "en": "US, UK, EU & JP sizes"
+   },
+   {
+    "es": "Funciona sin internet",
+    "en": "Works offline"
+   }
+  ],
+  "privacy": "sortijo/privacy/",
+  "shots": {
+   "es": {
+    "src": "images/apps/sortijo-es.webp",
+    "alt": "Sortijo: Saca tu talla de anillo con un anillo o el dedo. Tallas US, MX, UK, EU y JP."
+   },
+   "en": {
+    "src": "images/apps/sortijo-es.webp",
+    "alt": "Sortijo: Find a ring size with a ring or your finger. US, UK, EU and JP sizes, offline."
+   }
+  },
+  "live": false,
+  "category": "tools"
+ },
+ {
+  "slug": "stopeo",
+  "name": "Stopeo",
+  "pkg": "feith.apps.stopeo",
+  "icon": "images/apps/stopeo-icon.webp",
+  "color": "255 202 60",
+  "tagline": {
+   "es": "Haz animación stop motion con papel cebolla. Importa fotos gratis y exporta MP4.",
+   "en": "Make stop motion animation with onion skin. Import photos free, export MP4."
+  },
+  "features": [
+   {
+    "es": "Cámara con papel cebolla",
+    "en": "Onion skin camera"
+   },
+   {
+    "es": "Importa fotos gratis",
+    "en": "Import photos free"
+   },
+   {
+    "es": "Exporta MP4",
+    "en": "MP4 export"
+   }
+  ],
+  "privacy": "stopeo/privacy/",
+  "shots": {
+   "es": {
+    "src": "images/apps/stopeo-es.webp",
+    "alt": "Stopeo: Haz animación stop motion con papel cebolla. Importa fotos gratis y exporta MP4."
+   },
+   "en": {
+    "src": "images/apps/stopeo-es.webp",
+    "alt": "Stopeo: Make stop motion animation with onion skin. Import photos free, export MP4."
+   }
+  },
+  "live": false,
+  "category": "photo"
+ },
+ {
+  "slug": "subelo",
+  "name": "Subelo",
+  "pkg": "feith.apps.subelo",
+  "icon": "images/apps/subelo-icon.webp",
+  "color": "255 210 147",
+  "tagline": {
+   "es": "Sube el volumen de un video, quítale el audio o saca su sonido. Video completo.",
+   "en": "Make a quiet video louder, mute it or save its audio. Full video, free export."
+  },
+  "features": [
+   {
+    "es": "Sube el volumen al 200%",
+    "en": "Boost volume to 200%"
+   },
+   {
+    "es": "Silencia o guarda el audio",
+    "en": "Mute or save audio"
+   },
+   {
+    "es": "Video completo, gratis",
+    "en": "Full video, free export"
+   }
+  ],
+  "privacy": "subelo/privacy/",
+  "shots": {
+   "es": {
+    "src": "images/apps/subelo-es.webp",
+    "alt": "Subelo: Sube el volumen de un video, quítale el audio o saca su sonido. Video completo."
+   },
+   "en": {
+    "src": "images/apps/subelo-es.webp",
+    "alt": "Subelo: Make a quiet video louder, mute it or save its audio. Full video, free export."
+   }
+  },
+  "live": false,
+  "category": "photo"
+ },
+ {
+  "slug": "tizly",
+  "name": "Tizly",
+  "pkg": "feith.apps.tizly",
+  "icon": "images/apps/tizly-icon.webp",
+  "color": "65 100 190",
+  "tagline": {
+   "es": "Pizarra blanca simple con páginas que se guarda sola. Exporta PNG o PDF.",
+   "en": "Simple whiteboard with pages that saves itself. Export PNG or PDF. No sign-up."
+  },
+  "features": [
+   {
+    "es": "Pizarras con páginas",
+    "en": "Boards with pages"
+   },
+   {
+    "es": "Se guarda sola",
+    "en": "Saves itself"
+   },
+   {
+    "es": "Exporta PNG y PDF",
+    "en": "PNG & PDF export"
+   }
+  ],
+  "privacy": "tizly/privacy/",
+  "shots": {
+   "es": {
+    "src": "images/apps/tizly-es.webp",
+    "alt": "Tizly: Pizarra blanca simple con páginas que se guarda sola. Exporta PNG o PDF."
+   },
+   "en": {
+    "src": "images/apps/tizly-es.webp",
+    "alt": "Tizly: Simple whiteboard with pages that saves itself. Export PNG or PDF. No sign-up."
+   }
+  },
+  "live": false,
+  "category": "tools"
+ },
+ {
+  "slug": "ubicarro",
+  "name": "Ubicarro",
+  "pkg": "feith.apps.ubicarro",
+  "icon": "images/apps/ubicarro-icon.webp",
+  "color": "255 196 13",
+  "tagline": {
+   "es": "¿Dónde estacioné? Guarda el lugar y vuelve a tu auto con brújula y distancia.",
+   "en": "Find my car: save where you parked and follow the compass arrow back. Offline."
+  },
+  "features": [
+   {
+    "es": "Guarda dónde estacionaste",
+    "en": "Save where you parked"
+   },
+   {
+    "es": "Brújula de regreso",
+    "en": "Compass arrow back"
+   },
+   {
+    "es": "Funciona sin internet",
+    "en": "Works offline"
+   }
+  ],
+  "privacy": "ubicarro/privacy/",
+  "shots": {
+   "es": {
+    "src": "images/apps/ubicarro-es.webp",
+    "alt": "Ubicarro: ¿Dónde estacioné? Guarda el lugar y vuelve a tu auto con brújula y distancia."
+   },
+   "en": {
+    "src": "images/apps/ubicarro-es.webp",
+    "alt": "Ubicarro: Find my car: save where you parked and follow the compass arrow back. Offline."
+   }
+  },
+  "live": false,
+  "category": "tools"
+ },
+ {
+  "slug": "vencely",
+  "name": "Vencely",
+  "pkg": "feith.apps.vencely",
+  "icon": "images/apps/vencely-icon.webp",
+  "color": "111 87 31",
+  "tagline": {
+   "es": "Control de vencimientos de alimentos y medicinas. Escanea y recibe avisos.",
+   "en": "Track expiration dates of food & medicine. Scan, get reminders. No account."
+  },
+  "features": [
+   {
+    "es": "Fechas de caducidad",
+    "en": "Expiry date tracker"
+   },
+   {
+    "es": "Escanea el código",
+    "en": "Barcode scan"
+   },
+   {
+    "es": "Recordatorios",
+    "en": "Reminders"
+   }
+  ],
+  "privacy": "vencely/privacy/",
+  "shots": {
+   "es": {
+    "src": "images/apps/vencely-es.webp",
+    "alt": "Vencely: Control de vencimientos de alimentos y medicinas. Escanea y recibe avisos."
+   },
+   "en": {
+    "src": "images/apps/vencely-es.webp",
+    "alt": "Vencely: Track expiration dates of food & medicine. Scan, get reminders. No account."
+   }
+  },
+  "live": false,
+  "category": "home"
+ },
+ {
+  "slug": "woofo",
+  "name": "Woofo",
+  "pkg": "feith.apps.woofo",
+  "icon": "images/apps/woofo-icon.webp",
+  "color": "255 201 67",
+  "tagline": {
+   "es": "Silbato para perros 1–22 kHz y clicker de adiestramiento. Sin pop-ups.",
+   "en": "Dog whistle 1–22 kHz and training clicker. Opens instantly, no pop-up ads."
+  },
+  "features": [
+   {
+    "es": "Silbato de 1 a 22 kHz",
+    "en": "Dog whistle 1–22 kHz"
+   },
+   {
+    "es": "Clicker de adiestramiento",
+    "en": "Training clicker"
+   },
+   {
+    "es": "Sin anuncios emergentes",
+    "en": "No pop-up ads"
+   }
+  ],
+  "privacy": "woofo/privacy/",
+  "shots": {
+   "es": {
+    "src": "images/apps/woofo-es.webp",
+    "alt": "Woofo: Silbato para perros 1–22 kHz y clicker de adiestramiento. Sin pop-ups."
+   },
+   "en": {
+    "src": "images/apps/woofo-es.webp",
+    "alt": "Woofo: Dog whistle 1–22 kHz and training clicker. Opens instantly, no pop-up ads."
+   }
+  },
+  "live": false,
+  "category": "home"
  }
 ];
