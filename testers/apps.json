@@ -2,16 +2,6 @@
  "group": "https://groups.google.com/g/feith-apps-web-testers/about",
  "apps": [
   {
-   "name": "Rotalo",
-   "pkg": "feith.apps.rotalo",
-   "rgb": "193 154 124",
-   "icon": "../images/apps/rotalo-icon.webp",
-   "es": "Calendario de turnos rotativos: 4x4, 24x48, 2-2-3 o tu ciclo. Horas del mes.",
-   "en": "Rotating shift calendar: 4x4, 24/48, 2-2-3 or any cycle. Hours per month.",
-   "testers": 10,
-   "needed": 12
-  },
-  {
    "name": "Nupcio",
    "pkg": "feith.apps.nupcio",
    "rgb": "139 67 89",
