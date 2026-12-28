@@ -4020,5 +4020,47 @@ window.FEITH_APPS = [
   },
   "live": false,
   "category": "home"
+ },
+ {
+  "slug": "pombito",
+  "name": "Pombito",
+  "pkg": "feith.apps.pombito",
+  "icon": "images/apps/pombito-icon.webp",
+  "color": "192 83 46",
+  "tagline": {
+   "es": "Los cuentos clásicos de Rafael Pombo leídos en voz alta, con modo para dormir y sin internet.",
+   "en": "Rafael Pombo's classic tales read aloud in English and Spanish, with a bedtime mode. Works offline."
+  },
+  "features": [
+   {
+    "es": "10 cuentos clásicos: El Renacuajo Paseador, Simón el Bobito y más",
+    "en": "10 classic tales: The Strolling Tadpole, Simple Simon and more"
+   },
+   {
+    "es": "Lectura en voz alta que resalta cada palabra",
+    "en": "Read-aloud that highlights every word"
+   },
+   {
+    "es": "Modo para dormir: pantalla tenue y temporizador",
+    "en": "Bedtime mode: dim screen and sleep timer"
+   },
+   {
+    "es": "Stickers, favoritos y zona de papás protegida",
+    "en": "Stickers, favorites and a gated parent area"
+   }
+  ],
+  "privacy": "pombito/privacy/",
+  "shots": {
+   "es": {
+    "src": "images/apps/pombito-es.webp",
+    "alt": "Pombito: Cuentos de Rafael Pombo leídos en voz alta para dormir."
+   },
+   "en": {
+    "src": "images/apps/pombito-en.webp",
+    "alt": "Pombito: Rafael Pombo's tales read aloud for bedtime."
+   }
+  },
+  "live": false,
+  "category": "home"
  }
 ];
