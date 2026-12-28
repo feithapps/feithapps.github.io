@@ -4062,5 +4062,47 @@ window.FEITH_APPS = [
   },
   "live": false,
   "category": "home"
+ },
+ {
+  "slug": "caperly",
+  "name": "Caperly",
+  "pkg": "feith.apps.caperly",
+  "icon": "images/apps/caperly-icon.webp",
+  "color": "215 38 61",
+  "tagline": {
+   "es": "Caperuza contra la manada: rescata a la abuela con una bazuca en un juego de acción retro sin conexión.",
+   "en": "Red Hood vs. the Wolf Pack: rescue Grandma with a bazooka in a retro offline action game."
+  },
+  "features": [
+   {
+    "es": "Cohetes, granadas de piña y una canasta",
+    "en": "Rockets, pinecone grenades and a basket"
+   },
+   {
+    "es": "3 mundos, 15 niveles y jefes",
+    "en": "3 worlds, 15 stages and boss fights"
+   },
+   {
+    "es": "Mejoras y capuchas en la tienda",
+    "en": "Upgrades and hoods in the shop"
+   },
+   {
+    "es": "Juega sin internet",
+    "en": "Plays offline"
+   }
+  ],
+  "privacy": "caperly/privacy/",
+  "shots": {
+   "es": {
+    "src": "images/apps/caperly-es.webp",
+    "alt": "Caperly: Caperuza contra la manada de lobos, acción retro."
+   },
+   "en": {
+    "src": "images/apps/caperly-en.webp",
+    "alt": "Caperly: Red Hood vs. the Wolf Pack, retro action."
+   }
+  },
+  "live": false,
+  "category": "home"
  }
 ];
