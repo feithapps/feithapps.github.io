@@ -2,16 +2,6 @@
  "group": "https://groups.google.com/g/feith-apps-web-testers/about",
  "apps": [
   {
-   "name": "Snoozo",
-   "pkg": "feith.apps.snoozo",
-   "rgb": "178 152 114",
-   "icon": "../images/apps/snoozo-icon.webp",
-   "es": "Temporizador para dormir: baja el volumen y pausa música y videos. Sin cuenta.",
-   "en": "Sleep timer that fades out and pauses music, podcasts and videos. No sign-up.",
-   "testers": 10,
-   "needed": 12
-  },
-  {
    "name": "Nupcio",
    "pkg": "feith.apps.nupcio",
    "rgb": "139 67 89",
