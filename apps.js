@@ -1852,48 +1852,6 @@ window.FEITH_APPS = [
   "category": "music"
  },
  {
-  "slug": "nubito",
-  "name": "Nubito",
-  "pkg": "feith.apps.nubito",
-  "icon": "images/apps/nubito-icon.webp",
-  "color": "194 85 58",
-  "tagline": {
-   "es": "Una mascota virtual pequeñita que platica contigo, recuerda lo que le cuentas y funciona sin internet.",
-   "en": "A tiny virtual pet that chats with you, remembers what you tell it and works offline."
-  },
-  "features": [
-   {
-    "es": "Cuídala: comida, energía, limpieza y alegría",
-    "en": "Care for it: food, energy, clean and joy"
-   },
-   {
-    "es": "Crece del huevo a adulto y nunca muere",
-    "en": "Grows from egg to grown-up and never dies"
-   },
-   {
-    "es": "Minijuegos, monedas, sombreros y cuartos",
-    "en": "Mini-games, coins, hats and rooms"
-   },
-   {
-    "es": "La plática se queda en tu teléfono",
-    "en": "Chats stay on your phone"
-   }
-  ],
-  "privacy": "nubito/privacy/",
-  "shots": {
-   "es": {
-    "src": "images/apps/nubito-es.webp",
-    "alt": "Nubito: Una mascota virtual que platica contigo y funciona sin internet."
-   },
-   "en": {
-    "src": "images/apps/nubito-en.webp",
-    "alt": "Nubito: A virtual pet that chats with you and works offline."
-   }
-  },
-  "live": false,
-  "category": "home"
- },
- {
   "slug": "acordo",
   "name": "Acordo",
   "pkg": "feith.apps.acordo",
@@ -4016,90 +3974,6 @@ window.FEITH_APPS = [
    "en": {
     "src": "images/apps/woofo-es.webp",
     "alt": "Woofo: Dog whistle 1–22 kHz and training clicker. Opens instantly, no pop-up ads."
-   }
-  },
-  "live": false,
-  "category": "home"
- },
- {
-  "slug": "pombito",
-  "name": "Pombito",
-  "pkg": "feith.apps.pombito",
-  "icon": "images/apps/pombito-icon.webp",
-  "color": "192 83 46",
-  "tagline": {
-   "es": "Los cuentos clásicos de Rafael Pombo leídos en voz alta, con modo para dormir y sin internet.",
-   "en": "Rafael Pombo's classic tales read aloud in English and Spanish, with a bedtime mode. Works offline."
-  },
-  "features": [
-   {
-    "es": "10 cuentos clásicos: El Renacuajo Paseador, Simón el Bobito y más",
-    "en": "10 classic tales: The Strolling Tadpole, Simple Simon and more"
-   },
-   {
-    "es": "Lectura en voz alta que resalta cada palabra",
-    "en": "Read-aloud that highlights every word"
-   },
-   {
-    "es": "Modo para dormir: pantalla tenue y temporizador",
-    "en": "Bedtime mode: dim screen and sleep timer"
-   },
-   {
-    "es": "Stickers, favoritos y zona de papás protegida",
-    "en": "Stickers, favorites and a gated parent area"
-   }
-  ],
-  "privacy": "pombito/privacy/",
-  "shots": {
-   "es": {
-    "src": "images/apps/pombito-es.webp",
-    "alt": "Pombito: Cuentos de Rafael Pombo leídos en voz alta para dormir."
-   },
-   "en": {
-    "src": "images/apps/pombito-en.webp",
-    "alt": "Pombito: Rafael Pombo's tales read aloud for bedtime."
-   }
-  },
-  "live": false,
-  "category": "home"
- },
- {
-  "slug": "caperly",
-  "name": "Caperly",
-  "pkg": "feith.apps.caperly",
-  "icon": "images/apps/caperly-icon.webp",
-  "color": "215 38 61",
-  "tagline": {
-   "es": "Caperuza contra la manada: rescata a la abuela con una bazuca en un juego de acción retro sin conexión.",
-   "en": "Red Hood vs. the Wolf Pack: rescue Grandma with a bazooka in a retro offline action game."
-  },
-  "features": [
-   {
-    "es": "Cohetes, granadas de piña y una canasta",
-    "en": "Rockets, pinecone grenades and a basket"
-   },
-   {
-    "es": "3 mundos, 15 niveles y jefes",
-    "en": "3 worlds, 15 stages and boss fights"
-   },
-   {
-    "es": "Mejoras y capuchas en la tienda",
-    "en": "Upgrades and hoods in the shop"
-   },
-   {
-    "es": "Juega sin internet",
-    "en": "Plays offline"
-   }
-  ],
-  "privacy": "caperly/privacy/",
-  "shots": {
-   "es": {
-    "src": "images/apps/caperly-es.webp",
-    "alt": "Caperly: Caperuza contra la manada de lobos, acción retro."
-   },
-   "en": {
-    "src": "images/apps/caperly-en.webp",
-    "alt": "Caperly: Red Hood vs. the Wolf Pack, retro action."
    }
   },
   "live": false,
