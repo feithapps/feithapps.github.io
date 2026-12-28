@@ -8,7 +8,157 @@
    "icon": "../images/apps/milely-icon.webp",
    "es": "Registro de kilómetros y millas para impuestos y reembolsos.",
    "en": "Mileage log for taxes and reimbursements.",
-   "testers": 10,
+   "testers": 11,
+   "needed": 12
+  },
+  {
+   "name": "Snoozo",
+   "pkg": "feith.apps.snoozo",
+   "rgb": "178 152 114",
+   "icon": "../images/apps/snoozo-icon.webp",
+   "es": "Temporizador para dormir: baja el volumen y pausa música y videos. Sin cuenta.",
+   "en": "Sleep timer that fades out and pauses music, podcasts and videos. No sign-up.",
+   "testers": 4,
+   "needed": 12
+  },
+  {
+   "name": "Nupcio",
+   "pkg": "feith.apps.nupcio",
+   "rgb": "139 67 89",
+   "icon": "../images/apps/nupcio-icon.webp",
+   "es": "Organizador de bodas y XV años: invitados sin límite, presupuesto y pendientes.",
+   "en": "Wedding and quinceañera planner: unlimited guests, RSVP, budget and checklist.",
+   "testers": 2,
+   "needed": 12
+  },
+  {
+   "name": "Rotalo",
+   "pkg": "feith.apps.rotalo",
+   "rgb": "193 154 124",
+   "icon": "../images/apps/rotalo-icon.webp",
+   "es": "Calendario de turnos rotativos: 4x4, 24x48, 2-2-3 o tu ciclo. Horas del mes.",
+   "en": "Rotating shift calendar: 4x4, 24/48, 2-2-3 or any cycle. Hours per month.",
+   "testers": 2,
+   "needed": 12
+  },
+  {
+   "name": "Ayunly",
+   "pkg": "feith.apps.ayunly",
+   "rgb": "90 76 112",
+   "icon": "../images/apps/ayunly-icon.webp",
+   "es": "Temporizador de ayuno intermitente sin internet: 16:8, 18:6, OMAD. Sin cuenta.",
+   "en": "Intermittent fasting timer that works offline: 16:8, 18:6, OMAD. No sign-up.",
+   "testers": 1,
+   "needed": 12
+  },
+  {
+   "name": "Clasely",
+   "pkg": "feith.apps.clasely",
+   "rgb": "189 89 68",
+   "icon": "../images/apps/clasely-icon.webp",
+   "es": "Horario de clases, tareas, exámenes y notas. Sin internet, sin cuenta, sin tope.",
+   "en": "Class schedule, homework, exams & grades. Offline, no account, no item limits.",
+   "testers": 1,
+   "needed": 12
+  },
+  {
+   "name": "Cuentalo",
+   "pkg": "feith.apps.cuentalo",
+   "rgb": "55 101 60",
+   "icon": "../images/apps/cuentalo-icon.webp",
+   "es": "Cuenta billetes y monedas y ve el sobrante o faltante del arqueo de caja.",
+   "en": "Count bills and coins fast, see over/short at closing. USD, CAD, MXN and more.",
+   "testers": 1,
+   "needed": 12
+  },
+  {
+   "name": "Enletra",
+   "pkg": "feith.apps.enletra",
+   "rgb": "44 55 108",
+   "icon": "../images/apps/enletra-icon.webp",
+   "es": "Escribe cantidades con letra para cheques y facturas: pesos 50/100 M.N. y más.",
+   "en": "Write any amount in words for checks and invoices, in English and Spanish.",
+   "testers": 1,
+   "needed": 12
+  },
+  {
+   "name": "Firmo",
+   "pkg": "feith.apps.firmo",
+   "rgb": "133 73 110",
+   "icon": "../images/apps/firmo-icon.webp",
+   "es": "Dibuja tu firma real y guárdala en PNG transparente, sin fondo. Sin registro.",
+   "en": "Draw your real signature and save it as a clean transparent PNG. No sign-up.",
+   "testers": 1,
+   "needed": 12
+  },
+  {
+   "name": "Horito",
+   "pkg": "feith.apps.horito",
+   "rgb": "197 79 23",
+   "icon": "../images/apps/horito-icon.webp",
+   "es": "Suma horas y minutos, tiempo entre horas, horas decimales y hoja de horas.",
+   "en": "Add hours and minutes, time between times, decimal hours and a weekly time card.",
+   "testers": 1,
+   "needed": 12
+  },
+  {
+   "name": "Hueto",
+   "pkg": "feith.apps.hueto",
+   "rgb": "131 110 81",
+   "icon": "../images/apps/hueto-icon.webp",
+   "es": "Apunta la cámara y conoce el nombre del color, HEX y RGB. Ayuda para daltonismo.",
+   "en": "Point your camera to name any color, with HEX/RGB. Color blind helper. No limits",
+   "testers": 1,
+   "needed": 12
+  },
+  {
+   "name": "Lunely",
+   "pkg": "feith.apps.lunely",
+   "rgb": "42 46 77",
+   "icon": "../images/apps/lunely-icon.webp",
+   "es": "Fase lunar de hoy, calendario lunar y widget. Sin ubicación, sin internet.",
+   "en": "Moon phase today, lunar calendar and widget. No location, works offline.",
+   "testers": 1,
+   "needed": 12
+  },
+  {
+   "name": "Luxeo",
+   "pkg": "feith.apps.luxeo",
+   "rgb": "135 114 88",
+   "icon": "../images/apps/luxeo-icon.webp",
+   "es": "Luxómetro para plantas, fotos y espacios. Calibrable, sin cuenta ni pop-ups.",
+   "en": "Lux meter for plants, photos and rooms. Calibrate it. No login, no pop-up ads.",
+   "testers": 1,
+   "needed": 12
+  },
+  {
+   "name": "Marquy",
+   "pkg": "feith.apps.marquy",
+   "rgb": "200 144 2",
+   "icon": "../images/apps/marquy-icon.webp",
+   "es": "Letrero LED gratis: texto desplazable, emojis, colores. Sin suscripción.",
+   "en": "Free LED banner: scrolling text, emoji, colors, speed. No subscription.",
+   "testers": 1,
+   "needed": 12
+  },
+  {
+   "name": "Pixcheck",
+   "pkg": "feith.apps.pixcheck",
+   "rgb": "124 150 98",
+   "icon": "../images/apps/pixcheck-icon.webp",
+   "es": "Píxeles muertos, prueba táctil, multitáctil, quemado y tasa de refresco.",
+   "en": "Screen test: dead pixels, touch, multi-touch, burn-in and refresh rate.",
+   "testers": 1,
+   "needed": 12
+  },
+  {
+   "name": "Woofo",
+   "pkg": "feith.apps.woofo",
+   "rgb": "241 181 52",
+   "icon": "../images/apps/woofo-icon.webp",
+   "es": "Silbato para perros 1–22 kHz y clicker de adiestramiento. Sin pop-ups.",
+   "en": "Dog whistle 1–22 kHz and training clicker. Opens instantly, no pop-up ads.",
+   "testers": 1,
    "needed": 12
   }
  ]
