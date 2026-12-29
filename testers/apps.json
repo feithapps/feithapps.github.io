@@ -2,16 +2,6 @@
  "group": "https://groups.google.com/g/feith-apps-web-testers/about",
  "apps": [
   {
-   "name": "Nupcio",
-   "pkg": "feith.apps.nupcio",
-   "rgb": "139 67 89",
-   "icon": "../images/apps/nupcio-icon.webp",
-   "es": "Organizador de bodas y XV años: invitados sin límite, presupuesto y pendientes.",
-   "en": "Wedding and quinceañera planner: unlimited guests, RSVP, budget and checklist.",
-   "testers": 11,
-   "needed": 12
-  },
-  {
    "name": "Ayunly",
    "pkg": "feith.apps.ayunly",
    "rgb": "90 76 112",
