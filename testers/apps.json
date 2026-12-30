@@ -8,7 +8,7 @@
    "icon": "../images/apps/aulify-icon.webp",
    "es": "Lista de asistencia, notas ponderadas y promedios. Sin cuenta y sin internet.",
    "en": "Teacher gradebook: roll call, weighted grades and averages. No account, offline.",
-   "testers": 2,
+   "testers": 4,
    "needed": 12
   },
   {
