@@ -2,16 +2,6 @@
  "group": "https://groups.google.com/g/feith-apps-web-testers/about",
  "apps": [
   {
-   "name": "Ayunly",
-   "pkg": "feith.apps.ayunly",
-   "rgb": "90 76 112",
-   "icon": "../images/apps/ayunly-icon.webp",
-   "es": "Temporizador de ayuno intermitente sin internet: 16:8, 18:6, OMAD. Sin cuenta.",
-   "en": "Intermittent fasting timer that works offline: 16:8, 18:6, OMAD. No sign-up.",
-   "testers": 10,
-   "needed": 12
-  },
-  {
    "name": "Clasely",
    "pkg": "feith.apps.clasely",
    "rgb": "189 89 68",
@@ -19,6 +9,16 @@
    "es": "Horario de clases, tareas, exámenes y notas. Sin internet, sin cuenta, sin tope.",
    "en": "Class schedule, homework, exams & grades. Offline, no account, no item limits.",
    "testers": 2,
+   "needed": 12
+  },
+  {
+   "name": "Ayunly",
+   "pkg": "feith.apps.ayunly",
+   "rgb": "90 76 112",
+   "icon": "../images/apps/ayunly-icon.webp",
+   "es": "Temporizador de ayuno intermitente sin internet: 16:8, 18:6, OMAD. Sin cuenta.",
+   "en": "Intermittent fasting timer that works offline: 16:8, 18:6, OMAD. No sign-up.",
+   "testers": 10,
    "needed": 12
   },
   {
