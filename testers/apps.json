@@ -2,6 +2,16 @@
  "group": "https://groups.google.com/g/feith-apps-web-testers/about",
  "apps": [
   {
+   "name": "Aulify",
+   "pkg": "feith.apps.aulify",
+   "rgb": "95 110 74",
+   "icon": "../images/apps/aulify-icon.webp",
+   "es": "Lista de asistencia, notas ponderadas y promedios. Sin cuenta y sin internet.",
+   "en": "Teacher gradebook: roll call, weighted grades and averages. No account, offline.",
+   "testers": 2,
+   "needed": 12
+  },
+  {
    "name": "Clasely",
    "pkg": "feith.apps.clasely",
    "rgb": "189 89 68",
@@ -9,6 +19,16 @@
    "es": "Horario de clases, tareas, exámenes y notas. Sin internet, sin cuenta, sin tope.",
    "en": "Class schedule, homework, exams & grades. Offline, no account, no item limits.",
    "testers": 6,
+   "needed": 12
+  },
+  {
+   "name": "Brackly",
+   "pkg": "feith.apps.brackly",
+   "rgb": "54 45 58",
+   "icon": "../images/apps/brackly-icon.webp",
+   "es": "Organiza torneos: fixture, eliminatorias y ligas. Sin tope de equipos ni cuenta",
+   "en": "Tournament brackets and league tables of any size. No account, no team limit.",
+   "testers": 2,
    "needed": 12
   },
   {
