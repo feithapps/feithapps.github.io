@@ -4,7 +4,7 @@
   {
    "name": "Aulify",
    "pkg": "feith.apps.aulify",
-   "rgb": "95 110 74",
+   "rgb": "226 178 60",
    "icon": "../images/apps/aulify-icon.webp",
    "es": "Lista de asistencia, notas ponderadas y promedios. Sin cuenta y sin internet.",
    "en": "Teacher gradebook: roll call, weighted grades and averages. No account, offline.",
@@ -24,7 +24,7 @@
   {
    "name": "Brackly",
    "pkg": "feith.apps.brackly",
-   "rgb": "54 45 58",
+   "rgb": "255 94 32",
    "icon": "../images/apps/brackly-icon.webp",
    "es": "Organiza torneos: fixture, eliminatorias y ligas. Sin tope de equipos ni cuenta",
    "en": "Tournament brackets and league tables of any size. No account, no team limit.",
