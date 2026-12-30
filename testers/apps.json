@@ -12,16 +12,6 @@
    "needed": 12
   },
   {
-   "name": "Ayunly",
-   "pkg": "feith.apps.ayunly",
-   "rgb": "90 76 112",
-   "icon": "../images/apps/ayunly-icon.webp",
-   "es": "Temporizador de ayuno intermitente sin internet: 16:8, 18:6, OMAD. Sin cuenta.",
-   "en": "Intermittent fasting timer that works offline: 16:8, 18:6, OMAD. No sign-up.",
-   "testers": 11,
-   "needed": 12
-  },
-  {
    "name": "Cuentalo",
    "pkg": "feith.apps.cuentalo",
    "rgb": "55 101 60",
