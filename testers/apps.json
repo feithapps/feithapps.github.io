@@ -8,7 +8,7 @@
    "icon": "../images/apps/acordo-icon.webp",
    "es": "Tu cancionero con acordes: transporta el tono, cejilla, autoscroll y repertorios. Sin cuenta.",
    "en": "Your own chord songbook: transpose, capo, auto-scroll and setlists. Offline, no account.",
-   "testers": 3,
+   "testers": 4,
    "needed": 12
   },
   {
@@ -28,7 +28,7 @@
    "icon": "../images/apps/clasely-icon.webp",
    "es": "Horario de clases, tareas, exámenes y notas. Sin internet, sin cuenta, sin tope.",
    "en": "Class schedule, homework, exams & grades. Offline, no account, no item limits.",
-   "testers": 6,
+   "testers": 7,
    "needed": 12
   },
   {
