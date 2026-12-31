@@ -2,6 +2,16 @@
  "group": "https://groups.google.com/g/feith-apps-web-testers/about",
  "apps": [
   {
+   "name": "Vencely",
+   "pkg": "feith.apps.vencely",
+   "rgb": "53 96 42",
+   "icon": "../images/apps/vencely-icon.webp",
+   "es": "Control de vencimientos de alimentos y medicinas. Escanea y recibe avisos.",
+   "en": "Track expiration dates of food & medicine. Scan, get reminders. No account.",
+   "testers": 2,
+   "needed": 12
+  },
+  {
    "name": "Acordo",
    "pkg": "feith.apps.acordo",
    "rgb": "138 35 70",
