@@ -42,6 +42,16 @@
    "needed": 12
   },
   {
+   "name": "Cueby",
+   "pkg": "feith.apps.cueby",
+   "rgb": "196 32 46",
+   "icon": "../images/apps/cueby-icon.webp",
+   "es": "Teleprompter limpio para video: desplazamiento suave, modo espejo y control remoto.",
+   "en": "Clean teleprompter for video: smooth scroll, mirror mode, remote keys. No account.",
+   "testers": 2,
+   "needed": 12
+  },
+  {
    "name": "Cuentalo",
    "pkg": "feith.apps.cuentalo",
    "rgb": "55 101 60",
