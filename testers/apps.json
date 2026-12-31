@@ -2,6 +2,16 @@
  "group": "https://groups.google.com/g/feith-apps-web-testers/about",
  "apps": [
   {
+   "name": "Brackly",
+   "pkg": "feith.apps.brackly",
+   "rgb": "255 94 32",
+   "icon": "../images/apps/brackly-icon.webp",
+   "es": "Organiza torneos: fixture, eliminatorias y ligas. Sin tope de equipos ni cuenta",
+   "en": "Tournament brackets and league tables of any size. No account, no team limit.",
+   "testers": 2,
+   "needed": 12
+  },
+  {
    "name": "Aulify",
    "pkg": "feith.apps.aulify",
    "rgb": "226 178 60",
@@ -19,16 +29,6 @@
    "es": "Horario de clases, tareas, exámenes y notas. Sin internet, sin cuenta, sin tope.",
    "en": "Class schedule, homework, exams & grades. Offline, no account, no item limits.",
    "testers": 6,
-   "needed": 12
-  },
-  {
-   "name": "Brackly",
-   "pkg": "feith.apps.brackly",
-   "rgb": "255 94 32",
-   "icon": "../images/apps/brackly-icon.webp",
-   "es": "Organiza torneos: fixture, eliminatorias y ligas. Sin tope de equipos ni cuenta",
-   "en": "Tournament brackets and league tables of any size. No account, no team limit.",
-   "testers": 2,
    "needed": 12
   },
   {
