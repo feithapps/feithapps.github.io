@@ -8,7 +8,7 @@
    "icon": "../images/apps/brackly-icon.webp",
    "es": "Organiza torneos: fixture, eliminatorias y ligas. Sin tope de equipos ni cuenta",
    "en": "Tournament brackets and league tables of any size. No account, no team limit.",
-   "testers": 5,
+   "testers": 6,
    "needed": 12
   },
   {
