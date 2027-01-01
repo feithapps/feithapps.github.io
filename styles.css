@@ -236,6 +236,21 @@ h2 { font-size: var(--text-h2); }
   .det-movil { width: 160px; justify-self: center; }
 }
 
+/* ── Plantillas (Gumroad) ── */
+.plantillas { padding-block: 0 clamp(80px, 10vw, 140px); }
+.plantillas-lead { margin-top: 18px; color: var(--color-muted); font-size: var(--text-lead); max-width: 52ch; }
+.plantillas-rejilla { display: grid; grid-template-columns: repeat(auto-fill, minmax(200px, 1fr)); gap: 18px; margin: 0; padding: 0; list-style: none; }
+.plantilla { display: flex; flex-direction: column; gap: 14px; padding: 16px; border: 1px solid var(--color-border); border-radius: 22px; background: radial-gradient(ellipse 90% 60% at 100% 0%, rgb(var(--app) / 0.14), transparent 70%), linear-gradient(180deg, rgb(255 255 255 / 0.045), rgb(255 255 255 / 0.015)); transition: border-color 0.25s, transform 0.3s var(--ease-out), box-shadow 0.3s; }
+.plantilla:hover, .plantilla:focus-within { border-color: rgb(var(--app) / 0.45); transform: translateY(-3px); box-shadow: 0 24px 50px -24px rgb(var(--app) / 0.45); }
+.plantilla-img { width: 100%; height: auto; aspect-ratio: 1; border-radius: 14px; background: var(--color-surface); }
+.plantilla-texto { display: flex; flex-direction: column; gap: 8px; }
+.plantilla h3 { font-size: var(--text-lg); letter-spacing: -0.02em; }
+.plantilla-lema { color: var(--color-muted); font-size: var(--text-sm); line-height: 1.5; }
+.plantilla-pie { display: flex; flex-direction: column; gap: 10px; margin-top: auto; }
+.plantilla-precio { font-size: var(--text-xl); font-weight: 800; letter-spacing: -0.02em; }
+.plantilla-btn { min-height: 44px; padding: 0 14px; font-size: var(--text-sm); white-space: normal; text-align: center; }
+.plantillas-tienda { margin-top: var(--space-xl); text-align: center; }
+
 /* ── Contacto ── */
 .contacto { padding-block: 0 clamp(80px, 10vw, 140px); }
 .contacto-tarjeta { position: relative; display: flex; flex-direction: column; align-items: center; gap: 18px; padding: clamp(40px, 6vw, 88px) clamp(24px, 5vw, 72px); border: 1px solid var(--color-border); border-radius: var(--radius-lg); text-align: center; background: radial-gradient(ellipse 50% 70% at 50% 0%, rgb(var(--cian) / 0.18), transparent 70%), linear-gradient(180deg, rgb(255 255 255 / 0.045), rgb(255 255 255 / 0.015)); overflow: hidden; }
