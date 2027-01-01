@@ -11,24 +11,29 @@ window.FEITH_APPS = [
   "color": "0 230 118",
   "tagline": {
    "es": "Crea códigos QR con colores, logo y marco. Escáner de QR gratis y rápido.",
-   "en": "Create custom QR codes with colors, logo and frames. Free, fast QR scanner."
+   "en": "Create custom QR codes with colors, logo and frames. Free, fast QR scanner.",
+   "pt": "Gerador de QR code com logo, cores e moldura. Leitor de QR e código de barras."
   },
   "features": [
    {
     "es": "QR con colores, logo y marco",
-    "en": "QRs with colors, logo & frame"
+    "en": "QRs with colors, logo & frame",
+    "pt": "QR com cores, logo e moldura"
    },
    {
     "es": "Escáner QR y de barras",
-    "en": "QR & barcode scanner"
+    "en": "QR & barcode scanner",
+    "pt": "Leitor de QR e código de barras"
    },
    {
     "es": "Wi-Fi, webs, contactos y más",
-    "en": "Wi-Fi, links, contacts & more"
+    "en": "Wi-Fi, links, contacts & more",
+    "pt": "Wi-Fi, sites, contatos e mais"
    },
    {
     "es": "Exporta en HD y PDF",
-    "en": "HD & PDF export"
+    "en": "HD & PDF export",
+    "pt": "Exporte em HD e PDF"
    }
   ],
   "privacy": "qrstudio/privacidad/",
@@ -53,24 +58,29 @@ window.FEITH_APPS = [
   "color": "124 128 255",
   "tagline": {
    "es": "Cuenta los días para lo que importa, con widgets que se actualizan solos.",
-   "en": "Count down to what matters, with widgets that update themselves."
+   "en": "Count down to what matters, with widgets that update themselves.",
+   "pt": "Contagem regressiva e dias desde para qualquer data, com widget na tela inicial."
   },
   "features": [
    {
     "es": "Widgets siempre al día",
-    "en": "Always up-to-date widgets"
+    "en": "Always up-to-date widgets",
+    "pt": "Widgets sempre atualizados"
    },
    {
     "es": "Cumpleaños cada año",
-    "en": "Yearly birthdays"
+    "en": "Yearly birthdays",
+    "pt": "Aniversários todo ano"
    },
    {
     "es": "Copias de seguridad gratis",
-    "en": "Free backups"
+    "en": "Free backups",
+    "pt": "Backups grátis"
    },
    {
     "es": "Sin permisos",
-    "en": "No permissions"
+    "en": "No permissions",
+    "pt": "Sem permissões"
    }
   ],
   "privacy": "daysy/privacy/",
@@ -95,24 +105,29 @@ window.FEITH_APPS = [
   "color": "255 214 120",
   "tagline": {
    "es": "Ruido blanco y sonidos para que tu bebé duerma. Ningún anuncio corta el sonido y nunca se apaga solo.",
-   "en": "White noise and sleep sounds for your baby. No ad ever interrupts the sound, and it never stops by itself."
+   "en": "White noise and sleep sounds for your baby. No ad ever interrupts the sound, and it never stops by itself.",
+   "pt": "Ruído branco para bebê dormir, shhh e batimento cardíaco. Toca a noite toda."
   },
   "features": [
    {
     "es": "11 sonidos en bucle sin cortes",
-    "en": "11 seamless loops"
+    "en": "11 seamless loops",
+    "pt": "11 sons em loop sem cortes"
    },
    {
     "es": "Suena toda la noche",
-    "en": "Plays all night"
+    "en": "Plays all night",
+    "pt": "Toca a noite toda"
    },
    {
     "es": "Temporizador con fundido",
-    "en": "Sleep timer with fade-out"
+    "en": "Sleep timer with fade-out",
+    "pt": "Timer com fade-out"
    },
    {
     "es": "Mezcla hasta 3 sonidos",
-    "en": "Mix up to 3 sounds"
+    "en": "Mix up to 3 sounds",
+    "pt": "Misture até 3 sons"
    }
   ],
   "privacy": "hushly/privacy/",
@@ -137,24 +152,29 @@ window.FEITH_APPS = [
   "color": "38 198 178",
   "tagline": {
    "es": "Descuentos, propinas, IVA y porcentajes al instante, con cálculos exactos.",
-   "en": "Discounts, tips, tax and percentages in seconds, with exact math."
+   "en": "Discounts, tips, tax and percentages in seconds, with exact math.",
+   "pt": "Calculadora de porcentagem, descontos e impostos. Gorjeta, margem e variação %."
   },
   "features": [
    {
     "es": "7 calculadoras",
-    "en": "7 calculators"
+    "en": "7 calculators",
+    "pt": "7 calculadoras"
    },
    {
     "es": "Propina y dividir cuenta",
-    "en": "Tip & split"
+    "en": "Tip & split",
+    "pt": "Gorjeta e divisão da conta"
    },
    {
     "es": "IVA de cada país",
-    "en": "Tax presets by country"
+    "en": "Tax presets by country",
+    "pt": "Impostos de cada país"
    },
    {
     "es": "Coma o punto decimal",
-    "en": "Comma or dot decimals"
+    "en": "Comma or dot decimals",
+    "pt": "Vírgula ou ponto decimal"
    }
   ],
   "privacy": "percento/privacy/",
@@ -179,24 +199,29 @@ window.FEITH_APPS = [
   "color": "139 195 74",
   "tagline": {
    "es": "Nivel de burbuja, regla y medidor de ángulos en tu móvil.",
-   "en": "Bubble level, ruler and angle finder on your phone."
+   "en": "Bubble level, ruler and angle finder on your phone.",
+   "pt": "Nível de bolha, medidor de ângulo e transferidor no celular. Preciso e offline."
   },
   "features": [
    {
     "es": "Nivel de superficie y de canto",
-    "en": "Surface and edge level"
+    "en": "Surface and edge level",
+    "pt": "Nível de superfície e de borda"
    },
    {
     "es": "Regla en cm y pulgadas",
-    "en": "Ruler in cm and inches"
+    "en": "Ruler in cm and inches",
+    "pt": "Régua em cm e polegadas"
    },
    {
     "es": "Transportador de ángulos",
-    "en": "Protractor and angle finder"
+    "en": "Protractor and angle finder",
+    "pt": "Transferidor de ângulos"
    },
    {
     "es": "Sin permisos",
-    "en": "No permissions"
+    "en": "No permissions",
+    "pt": "Sem permissões"
    }
   ],
   "privacy": "levelo/privacy/",
@@ -221,24 +246,29 @@ window.FEITH_APPS = [
   "color": "255 209 128",
   "tagline": {
    "es": "Calcula la propina y divide la cuenta en segundos, con impuestos y redondeo.",
-   "en": "Work out the tip and split the bill in seconds, with tax and rounding."
+   "en": "Work out the tip and split the bill in seconds, with tax and rounding.",
+   "pt": "Calculadora de gorjeta para dividir a conta: imposto, arredondamento e consumo."
   },
   "features": [
    {
     "es": "Propina y división en partes iguales",
-    "en": "Tip and even split"
+    "en": "Tip and even split",
+    "pt": "Gorjeta e divisão em partes iguais"
    },
    {
     "es": "Impuesto incluido o aparte",
-    "en": "Tax included or added"
+    "en": "Tax included or added",
+    "pt": "Imposto incluso ou à parte"
    },
    {
     "es": "Redondeo por persona",
-    "en": "Round up per person"
+    "en": "Round up per person",
+    "pt": "Arredondamento por pessoa"
    },
    {
     "es": "Dividir por consumo (Pro)",
-    "en": "Split by item (Pro)"
+    "en": "Split by item (Pro)",
+    "pt": "Divisão por consumo (Pro)"
    }
   ],
   "privacy": "splitty/privacy/",
@@ -263,24 +293,29 @@ window.FEITH_APPS = [
   "color": "124 224 163",
   "tagline": {
    "es": "Afinador cromático para guitarra, bajo, ukelele y violín.",
-   "en": "Chromatic tuner for guitar, bass, ukulele and violin."
+   "en": "Chromatic tuner for guitar, bass, ukulele and violin.",
+   "pt": "Afinador de violão, guitarra, ukulele, baixo e violino com ponteiro estável."
   },
   "features": [
    {
     "es": "Detecta la cuerda sola",
-    "en": "Detects the string by itself"
+    "en": "Detects the string by itself",
+    "pt": "Detecta a corda sozinho"
    },
    {
     "es": "Aguja con cents",
-    "en": "Needle with cents"
+    "en": "Needle with cents",
+    "pt": "Ponteiro com cents"
    },
    {
     "es": "La4 de 415 a 466 Hz",
-    "en": "A4 from 415 to 466 Hz"
+    "en": "A4 from 415 to 466 Hz",
+    "pt": "Lá4 de 415 a 466 Hz"
    },
    {
     "es": "No graba nada",
-    "en": "Nothing is recorded"
+    "en": "Nothing is recorded",
+    "pt": "Não grava nada"
    }
   ],
   "privacy": "tunely/privacy/",
@@ -305,24 +340,29 @@ window.FEITH_APPS = [
   "color": "255 224 178",
   "tagline": {
    "es": "Mide el ruido a tu alrededor en decibelios, con mínimo, media y máximo.",
-   "en": "Measure the noise around you in decibels, with min, average and max."
+   "en": "Measure the noise around you in decibels, with min, average and max.",
+   "pt": "Medidor de decibéis e de ruído: dB ao vivo, mínimo, média, máximo e gráfico."
   },
   "features": [
    {
     "es": "Medidor en vivo",
-    "en": "Live meter"
+    "en": "Live meter",
+    "pt": "Medidor ao vivo"
    },
    {
     "es": "Gráfico del último minuto",
-    "en": "Last-minute graph"
+    "en": "Last-minute graph",
+    "pt": "Gráfico do último minuto"
    },
    {
     "es": "Tabla de referencia",
-    "en": "Reference table"
+    "en": "Reference table",
+    "pt": "Tabela de referência"
    },
    {
     "es": "No graba nada",
-    "en": "Nothing is recorded"
+    "en": "Nothing is recorded",
+    "pt": "Não grava nada"
    }
   ],
   "privacy": "decibo/privacy/",
@@ -347,24 +387,29 @@ window.FEITH_APPS = [
   "color": "255 215 181",
   "tagline": {
    "es": "Metrónomo preciso para practicar, con tempo por toque y compases.",
-   "en": "A precise metronome for practice, with tap tempo and time signatures."
+   "en": "A precise metronome for practice, with tap tempo and time signatures.",
+   "pt": "Metrônomo preciso com tap tempo de BPM, acentos e compassos. Sem assinatura."
   },
   "features": [
    {
     "es": "20 a 300 BPM",
-    "en": "20 to 300 BPM"
+    "en": "20 to 300 BPM",
+    "pt": "20 a 300 BPM"
    },
    {
     "es": "Tempo por toque",
-    "en": "Tap tempo"
+    "en": "Tap tempo",
+    "pt": "Tap tempo"
    },
    {
     "es": "Acentos por pulso",
-    "en": "Accents per beat"
+    "en": "Accents per beat",
+    "pt": "Acentos por tempo"
    },
    {
     "es": "Sin permisos",
-    "en": "No permissions"
+    "en": "No permissions",
+    "pt": "Sem permissões"
    }
   ],
   "privacy": "metrono/privacy/",
@@ -389,24 +434,29 @@ window.FEITH_APPS = [
   "color": "189 235 255",
   "tagline": {
    "es": "Ejercicios de respiración guiada para relajarte en pocos minutos.",
-   "en": "Guided breathing exercises to relax in a few minutes."
+   "en": "Guided breathing exercises to relax in a few minutes.",
+   "pt": "Exercícios de respiração: quadrada, 4-7-8 e coerente, com um círculo que guia."
   },
   "features": [
    {
     "es": "Cuadrada, 4-7-8 y coherente",
-    "en": "Box, 4-7-8 and coherent"
+    "en": "Box, 4-7-8 and coherent",
+    "pt": "Quadrada, 4-7-8 e coerente"
    },
    {
     "es": "Círculo animado",
-    "en": "Animated circle"
+    "en": "Animated circle",
+    "pt": "Círculo animado"
    },
    {
     "es": "Vibración y tonos suaves",
-    "en": "Haptics and soft tones"
+    "en": "Haptics and soft tones",
+    "pt": "Vibração e tons suaves"
    },
    {
     "es": "Solo para relajarse",
-    "en": "For relaxation only"
+    "en": "For relaxation only",
+    "pt": "Só para relaxar"
    }
   ],
   "privacy": "breathly/privacy/",
@@ -431,24 +481,29 @@ window.FEITH_APPS = [
   "color": "255 213 79",
   "tagline": {
    "es": "Añade tu marca de agua a las fotos sin tocar el original.",
-   "en": "Add your watermark to photos without touching the original."
+   "en": "Add your watermark to photos without touching the original.",
+   "pt": "Coloque marca d'água nas fotos com seu nome ou logo, no celular e sem conta."
   },
   "features": [
    {
     "es": "Texto con vista previa",
-    "en": "Text with live preview"
+    "en": "Text with live preview",
+    "pt": "Texto com prévia"
    },
    {
     "es": "Posición, tamaño y opacidad",
-    "en": "Position, size and opacity"
+    "en": "Position, size and opacity",
+    "pt": "Posição, tamanho e opacidade"
    },
    {
     "es": "Logo y lotes (Pro)",
-    "en": "Logo and batches (Pro)"
+    "en": "Logo and batches (Pro)",
+    "pt": "Logo e lotes (Pro)"
    },
    {
     "es": "Sin permisos de galería",
-    "en": "No gallery permission"
+    "en": "No gallery permission",
+    "pt": "Sem permissão de galeria"
    }
   ],
   "privacy": "markly/privacy/",
@@ -473,24 +528,29 @@ window.FEITH_APPS = [
   "color": "255 243 224",
   "tagline": {
    "es": "Calculadora de porcentajes panaderos para pan y pizza.",
-   "en": "Baker's percentage calculator for bread and pizza."
+   "en": "Baker's percentage calculator for bread and pizza.",
+   "pt": "Calculadora de massa de pizza e pão com porcentagem do padeiro e levain."
   },
   "features": [
    {
     "es": "Por harina, bollos o molde",
-    "en": "By flour, balls or pan"
+    "en": "By flour, balls or pan",
+    "pt": "Por farinha, bolinhas ou forma"
    },
    {
     "es": "Hidratación, sal y levadura",
-    "en": "Hydration, salt and yeast"
+    "en": "Hydration, salt and yeast",
+    "pt": "Hidratação, sal e fermento"
    },
    {
     "es": "Masa madre y prefermentos (Pro)",
-    "en": "Levain and preferments (Pro)"
+    "en": "Levain and preferments (Pro)",
+    "pt": "Levain e pré-fermentos (Pro)"
    },
    {
     "es": "Gramos u onzas",
-    "en": "Grams or ounces"
+    "en": "Grams or ounces",
+    "pt": "Gramas ou onças"
    }
   ],
   "privacy": "doughly/privacy/",
@@ -515,24 +575,29 @@ window.FEITH_APPS = [
   "color": "255 213 79",
   "tagline": {
    "es": "Registro de kilómetros y millas para impuestos y reembolsos.",
-   "en": "Mileage log for taxes and reimbursements."
+   "en": "Mileage log for taxes and reimbursements.",
+   "pt": "Controle de quilometragem para imposto e reembolso. Sem GPS, sem conta."
   },
   "features": [
    {
     "es": "Sin GPS ni cuenta",
-    "en": "No GPS, no account"
+    "en": "No GPS, no account",
+    "pt": "Sem GPS e sem conta"
    },
    {
     "es": "Totales por año",
-    "en": "Yearly totals"
+    "en": "Yearly totals",
+    "pt": "Totais por ano"
    },
    {
     "es": "Estimación de la deducción",
-    "en": "Deduction estimate"
+    "en": "Deduction estimate",
+    "pt": "Estimativa da dedução"
    },
    {
     "es": "Exporta a CSV (Pro)",
-    "en": "CSV export (Pro)"
+    "en": "CSV export (Pro)",
+    "pt": "Exporte para CSV (Pro)"
    }
   ],
   "privacy": "milely/privacy/",
@@ -557,24 +622,29 @@ window.FEITH_APPS = [
   "color": "77 255 225",
   "tagline": {
    "es": "Velocímetro GPS con modo HUD para el parabrisas.",
-   "en": "GPS speedometer with a windshield HUD mode."
+   "en": "GPS speedometer with a windshield HUD mode.",
+   "pt": "Velocímetro GPS digital e analógico com hodômetro de viagem. Funciona offline."
   },
   "features": [
    {
     "es": "Analógico o digital",
-    "en": "Analog or digital"
+    "en": "Analog or digital",
+    "pt": "Analógico ou digital"
    },
    {
     "es": "km/h o mph",
-    "en": "km/h or mph"
+    "en": "km/h or mph",
+    "pt": "km/h ou mph"
    },
    {
     "es": "Distancia y velocidad máxima",
-    "en": "Distance and top speed"
+    "en": "Distance and top speed",
+    "pt": "Distância e velocidade máxima"
    },
    {
     "es": "GPS solo con la app abierta",
-    "en": "GPS only while open"
+    "en": "GPS only while open",
+    "pt": "GPS só com o app aberto"
    }
   ],
   "privacy": "speedly/privacy/",
@@ -599,24 +669,29 @@ window.FEITH_APPS = [
   "color": "242 169 0",
   "tagline": {
    "es": "Cotizaciones y notas de venta en PDF para oficios. Ilimitadas y sin cuenta.",
-   "en": "Quotes and sales receipts as PDF for trades. Unlimited, no account."
+   "en": "Quotes and sales receipts as PDF for trades. Unlimited, no account.",
+   "pt": "Orçamentos e notas de venda em PDF para prestadores de serviço. Ilimitados e sem conta."
   },
   "features": [
    {
     "es": "Cotizaciones ilimitadas",
-    "en": "Unlimited quotes"
+    "en": "Unlimited quotes",
+    "pt": "Orçamentos ilimitados"
    },
    {
     "es": "Materiales, mano de obra e IVA",
-    "en": "Materials, labor and tax"
+    "en": "Materials, labor and tax",
+    "pt": "Materiais, mão de obra e impostos"
    },
    {
     "es": "De cotización a nota en un toque",
-    "en": "Quote to receipt in one tap"
+    "en": "Quote to receipt in one tap",
+    "pt": "De orçamento a nota em um toque"
    },
    {
     "es": "Copia de seguridad en archivo",
-    "en": "Backup to a file"
+    "en": "Backup to a file",
+    "pt": "Backup em arquivo"
    }
   ],
   "privacy": "cotizeo/privacy/",
@@ -641,24 +716,29 @@ window.FEITH_APPS = [
   "color": "30 107 58",
   "tagline": {
    "es": "La libreta de fiados: quién te debe, saldos y recordatorios.",
-   "en": "The shop's credit notebook: who owes you, balances and reminders."
+   "en": "The shop's credit notebook: who owes you, balances and reminders.",
+   "pt": "A caderneta do fiado: quem te deve, saldos e lembretes."
   },
   "features": [
    {
     "es": "Clientes ilimitados",
-    "en": "Unlimited customers"
+    "en": "Unlimited customers",
+    "pt": "Clientes ilimitados"
    },
    {
     "es": "Fechas para pagar y vencidos",
-    "en": "Due dates and overdue marks"
+    "en": "Due dates and overdue marks",
+    "pt": "Datas de pagamento e atrasados"
    },
    {
     "es": "Recordatorios amables por chat",
-    "en": "Friendly chat reminders"
+    "en": "Friendly chat reminders",
+    "pt": "Lembretes gentis por chat"
    },
    {
     "es": "PIN y copia de seguridad",
-    "en": "PIN lock and backup"
+    "en": "PIN lock and backup",
+    "pt": "PIN e backup"
    }
   ],
   "privacy": "fiadeo/privacy/",
@@ -683,24 +763,29 @@ window.FEITH_APPS = [
   "color": "176 80 127",
   "tagline": {
    "es": "Agenda de citas para manicuristas, barberías y estilistas.",
-   "en": "Appointment book for nail techs, barbers and stylists."
+   "en": "Appointment book for nail techs, barbers and stylists.",
+   "pt": "Agenda de horários para manicures, barbearias e cabeleireiros."
   },
   "features": [
    {
     "es": "Agenda por hora, sin encimar citas",
-    "en": "Day timeline, no double booking"
+    "en": "Day timeline, no double booking",
+    "pt": "Agenda por horário, sem encavalar"
    },
    {
     "es": "Citas que se repiten",
-    "en": "Repeat bookings"
+    "en": "Repeat bookings",
+    "pt": "Horários que se repetem"
    },
    {
     "es": "Ficha de cada cliente con historial",
-    "en": "Client cards with history"
+    "en": "Client cards with history",
+    "pt": "Ficha de cada cliente com histórico"
    },
    {
     "es": "Recordatorios con tus palabras",
-    "en": "Reminder texts in your words"
+    "en": "Reminder texts in your words",
+    "pt": "Lembretes com suas palavras"
    }
   ],
   "privacy": "citario/privacy/",
@@ -725,24 +810,29 @@ window.FEITH_APPS = [
   "color": "0 121 107",
   "tagline": {
    "es": "Cartilla de salud para todas tus mascotas: vacunas, veterinario y peso.",
-   "en": "Health notebook for all your pets: vaccines, vet visits and weight."
+   "en": "Health notebook for all your pets: vaccines, vet visits and weight.",
+   "pt": "Carteirinha de saúde para todos os seus pets: vacinas, veterinário e peso."
   },
   "features": [
    {
     "es": "Todas las mascotas gratis",
-    "en": "Every pet free"
+    "en": "Every pet free",
+    "pt": "Todos os pets grátis"
    },
    {
     "es": "Vacunas con próxima fecha",
-    "en": "Vaccines with next dates"
+    "en": "Vaccines with next dates",
+    "pt": "Vacinas com próxima data"
    },
    {
     "es": "Gráfica de peso en kg o lb",
-    "en": "Weight chart in kg or lb"
+    "en": "Weight chart in kg or lb",
+    "pt": "Gráfico de peso em kg ou lb"
    },
    {
     "es": "Medicinas con palomita",
-    "en": "Meds with check-off"
+    "en": "Meds with check-off",
+    "pt": "Remédios com check"
    }
   ],
   "privacy": "peludly/privacy/",
@@ -767,24 +857,29 @@ window.FEITH_APPS = [
   "color": "62 86 34",
   "tagline": {
    "es": "Control de ganado por arete, sin límite de animales. Funciona sin señal.",
-   "en": "Livestock records by ear tag, with no animal limit. Works offline."
+   "en": "Livestock records by ear tag, with no animal limit. Works offline.",
+   "pt": "Controle de gado por brinco, sem limite de animais. Funciona sem sinal."
   },
   "features": [
    {
     "es": "Sin límite de animales",
-    "en": "No animal limit"
+    "en": "No animal limit",
+    "pt": "Sem limite de animais"
    },
    {
     "es": "Pesajes y ganancia diaria",
-    "en": "Weights and daily gain"
+    "en": "Weights and daily gain",
+    "pt": "Pesagens e ganho diário"
    },
    {
     "es": "Partos esperados",
-    "en": "Expected births"
+    "en": "Expected births",
+    "pt": "Partos previstos"
    },
    {
     "es": "Genealogía y CSV",
-    "en": "Lineage and CSV"
+    "en": "Lineage and CSV",
+    "pt": "Genealogia e CSV"
    }
   ],
   "privacy": "hatoly/privacy/",
@@ -809,24 +904,29 @@ window.FEITH_APPS = [
   "color": "255 90 78",
   "tagline": {
    "es": "Catálogo de productos para vender por chat: PDF, imágenes y lista de precios.",
-   "en": "Product catalog for chat sellers: PDF, status images and price list."
+   "en": "Product catalog for chat sellers: PDF, status images and price list.",
+   "pt": "Catálogo de produtos para vender pelo chat: PDF, imagens e lista de preços."
   },
   "features": [
    {
     "es": "Fotos, tallas y colores",
-    "en": "Photos, sizes and colors"
+    "en": "Photos, sizes and colors",
+    "pt": "Fotos, tamanhos e cores"
    },
    {
     "es": "PDF e imágenes para tu estado",
-    "en": "PDF and status images"
+    "en": "PDF and status images",
+    "pt": "PDF e imagens para o seu status"
    },
    {
     "es": "Lista de precios en texto",
-    "en": "Text price list"
+    "en": "Text price list",
+    "pt": "Lista de preços em texto"
    },
    {
     "es": "Sin internet y sin prueba",
-    "en": "Offline, no trial"
+    "en": "Offline, no trial",
+    "pt": "Sem internet e sem período de teste"
    }
   ],
   "privacy": "vitrineo/privacy/",
@@ -851,24 +951,29 @@ window.FEITH_APPS = [
   "color": "249 200 14",
   "tagline": {
    "es": "Lecturas de luz, agua y gas con tu recibo estimado.",
-   "en": "Electricity, water and gas readings with your bill estimate."
+   "en": "Electricity, water and gas readings with your bill estimate.",
+   "pt": "Leituras de luz, água e gás com a estimativa da sua conta."
   },
   "features": [
    {
     "es": "Bloques de precio de tu recibo",
-    "en": "Tiered prices from your bill"
+    "en": "Tiered prices from your bill",
+    "pt": "Faixas de preço da sua conta"
    },
    {
     "es": "Proyección al final del periodo",
-    "en": "Projection to the end of the period"
+    "en": "Projection to the end of the period",
+    "pt": "Projeção até o fim do período"
    },
    {
     "es": "Gráfica por mes",
-    "en": "Monthly chart"
+    "en": "Monthly chart",
+    "pt": "Gráfico por mês"
    },
    {
     "es": "Sin internet ni cuenta",
-    "en": "Offline, no account"
+    "en": "Offline, no account",
+    "pt": "Sem internet e sem conta"
    }
   ],
   "privacy": "consumeo/privacy/",
@@ -893,24 +998,29 @@ window.FEITH_APPS = [
   "color": "0 114 124",
   "tagline": {
    "es": "La libreta de quien organiza tandas y cundinas.",
-   "en": "The organizer's notebook for tandas and savings circles."
+   "en": "The organizer's notebook for tandas and savings circles.",
+   "pt": "A caderneta de quem organiza consórcios entre amigos e vaquinhas."
   },
   "features": [
    {
     "es": "Calendario con fechas y a quién le toca cada ronda",
-    "en": "Schedule with dates and who collects each round"
+    "en": "Schedule with dates and who collects each round",
+    "pt": "Calendário com datas e de quem é cada rodada"
    },
    {
     "es": "Tablero con pagos, abonos y atrasos",
-    "en": "Board with paid, partial and late marks"
+    "en": "Board with paid, partial and late marks",
+    "pt": "Painel com pagamentos, parciais e atrasos"
    },
    {
     "es": "Recibos y recordatorios para el chat",
-    "en": "Receipt and reminder text for the chat"
+    "en": "Receipt and reminder text for the chat",
+    "pt": "Recibos e lembretes para o chat"
    },
    {
     "es": "Bloqueo con PIN y copia de seguridad",
-    "en": "PIN lock and backup file"
+    "en": "PIN lock and backup file",
+    "pt": "Bloqueio com PIN e backup"
    }
   ],
   "privacy": "tandito/privacy/",
@@ -935,24 +1045,29 @@ window.FEITH_APPS = [
   "color": "24 165 88",
   "tagline": {
    "es": "Fotografía tickets, lee el total en tu teléfono y lleva tus gastos.",
-   "en": "Snap receipts, read totals on your phone, track expenses."
+   "en": "Snap receipts, read totals on your phone, track expenses.",
+   "pt": "Fotografe notinhas, leia o total no celular e controle seus gastos."
   },
   "features": [
    {
     "es": "Tienda, fecha y total leídos en el teléfono",
-    "en": "Store, date and total read on the device"
+    "en": "Store, date and total read on the device",
+    "pt": "Loja, data e total lidos no celular"
    },
    {
     "es": "Totales del mes por categoría y búsqueda",
-    "en": "Month totals by category and search"
+    "en": "Month totals by category and search",
+    "pt": "Totais do mês por categoria e busca"
    },
    {
     "es": "Exporta CSV y copia con fotos",
-    "en": "CSV export and backup with photos"
+    "en": "CSV export and backup with photos",
+    "pt": "Exporte CSV e backup com fotos"
    },
    {
     "es": "Reporte PDF con fotos (Pro)",
-    "en": "PDF expense report with photos (Pro)"
+    "en": "PDF expense report with photos (Pro)",
+    "pt": "Relatório PDF com fotos (Pro)"
    }
   ],
   "privacy": "recibly/privacy/",
@@ -977,24 +1092,29 @@ window.FEITH_APPS = [
   "color": "255 122 0",
   "tagline": {
    "es": "Toca un objeto en una foto y cuenta todos los parecidos.",
-   "en": "Tap one object in a photo, count all the similar ones."
+   "en": "Tap one object in a photo, count all the similar ones.",
+   "pt": "Toque em um objeto numa foto e conte todos os parecidos."
   },
   "features": [
    {
     "es": "Cualquier objeto, sin plantillas que comprar",
-    "en": "Any object, no templates to buy"
+    "en": "Any object, no templates to buy",
+    "pt": "Qualquer objeto, sem modelos para comprar"
    },
    {
     "es": "Toca para agregar o quitar un punto",
-    "en": "Tap to add or remove a dot"
+    "en": "Tap to add or remove a dot",
+    "pt": "Toque para adicionar ou tirar um ponto"
    },
    {
     "es": "Conteos guardados con la foto",
-    "en": "Counts saved with the photo"
+    "en": "Counts saved with the photo",
+    "pt": "Contagens salvas com a foto"
    },
    {
     "es": "Área, varias fotos, CSV (Pro)",
-    "en": "Area, several photos, CSV (Pro)"
+    "en": "Area, several photos, CSV (Pro)",
+    "pt": "Área, várias fotos, CSV (Pro)"
    }
   ],
   "privacy": "montoneo/privacy/",
@@ -1019,24 +1139,29 @@ window.FEITH_APPS = [
   "color": "30 91 69",
   "tagline": {
    "es": "Presupuesto por sobres sin conectar el banco.",
-   "en": "Cash envelope budget with no bank link."
+   "en": "Cash envelope budget with no bank link.",
+   "pt": "Orçamento por envelopes sem conectar o banco."
   },
   "features": [
    {
     "es": "Sobres ilimitados y gratis",
-    "en": "Unlimited envelopes, free"
+    "en": "Unlimited envelopes, free",
+    "pt": "Envelopes ilimitados e grátis"
    },
    {
     "es": "Mensual o quincenal",
-    "en": "Monthly or twice a month"
+    "en": "Monthly or twice a month",
+    "pt": "Mensal ou quinzenal"
    },
    {
     "es": "Totales recalculados con tus movimientos",
-    "en": "Totals recomputed from your entries"
+    "en": "Totals recomputed from your entries",
+    "pt": "Totais recalculados com seus lançamentos"
    },
    {
     "es": "Copia de seguridad y CSV",
-    "en": "Backup file and CSV export"
+    "en": "Backup file and CSV export",
+    "pt": "Backup e CSV"
    }
   ],
   "privacy": "apartly/privacy/",
@@ -1061,24 +1186,29 @@ window.FEITH_APPS = [
   "color": "231 169 164",
   "tagline": {
    "es": "Clóset virtual que quita el fondo en tu teléfono.",
-   "en": "Digital closet with on-device background removal."
+   "en": "Digital closet with on-device background removal.",
+   "pt": "Guarda-roupa virtual que remove o fundo no seu celular."
   },
   "features": [
    {
     "es": "Prendas y outfits ilimitados",
-    "en": "Unlimited garments and outfits"
+    "en": "Unlimited garments and outfits",
+    "pt": "Roupas e looks ilimitados"
    },
    {
     "es": "Quita el fondo en el teléfono",
-    "en": "Background removal on the phone"
+    "en": "Background removal on the phone",
+    "pt": "Remove o fundo no celular"
    },
    {
     "es": "Calendario de lo que usaste",
-    "en": "Calendar of what you wore"
+    "en": "Calendar of what you wore",
+    "pt": "Calendário do que você usou"
    },
    {
     "es": "Respaldo ZIP con todas las fotos",
-    "en": "Backup ZIP with every photo"
+    "en": "Backup ZIP with every photo",
+    "pt": "Backup ZIP com todas as fotos"
    }
   ],
   "privacy": "percheo/privacy/",
@@ -1103,24 +1233,29 @@ window.FEITH_APPS = [
   "color": "94 140 116",
   "tagline": {
    "es": "Rutina skincare con tus propios productos.",
-   "en": "Skincare routine tracker with your own products."
+   "en": "Skincare routine tracker with your own products.",
+   "pt": "Rotina de skincare com os seus próprios produtos."
   },
   "features": [
    {
     "es": "Rutina de mañana y noche, gratis",
-    "en": "Morning and evening routines, free"
+    "en": "Morning and evening routines, free",
+    "pt": "Rotina da manhã e da noite, grátis"
    },
    {
     "es": "Pasos en los días que elijas",
-    "en": "Steps on the weekdays you choose"
+    "en": "Steps on the weekdays you choose",
+    "pt": "Passos nos dias que você escolher"
    },
    {
     "es": "Diario de la piel con fotos",
-    "en": "Skin diary with photos"
+    "en": "Skin diary with photos",
+    "pt": "Diário da pele com fotos"
    },
    {
     "es": "Respaldo ZIP, sin cuenta",
-    "en": "Backup ZIP, no account"
+    "en": "Backup ZIP, no account",
+    "pt": "Backup ZIP, sem conta"
    }
   ],
   "privacy": "cutily/privacy/",
@@ -1145,24 +1280,29 @@ window.FEITH_APPS = [
   "color": "46 58 70",
   "tagline": {
    "es": "Escáner de tarjetas de presentación sin internet.",
-   "en": "Offline business card scanner that saves to your contacts."
+   "en": "Offline business card scanner that saves to your contacts.",
+   "pt": "Leitor de cartões de visita sem internet."
   },
   "features": [
    {
     "es": "Lee las tarjetas en tu teléfono",
-    "en": "Reads cards on your phone"
+    "en": "Reads cards on your phone",
+    "pt": "Lê os cartões no seu celular"
    },
    {
     "es": "Guardar en contactos, gratis",
-    "en": "Save to contacts, free"
+    "en": "Save to contacts, free",
+    "pt": "Salve nos contatos, grátis"
    },
    {
     "es": "Tarjetero con fotos y etiquetas",
-    "en": "Card box with photos and tags"
+    "en": "Card box with photos and tags",
+    "pt": "Porta-cartões com fotos e etiquetas"
    },
    {
     "es": "Sin permiso de contactos",
-    "en": "No contacts permission"
+    "en": "No contacts permission",
+    "pt": "Sem permissão de contatos"
    }
   ],
   "privacy": "tarjetly/privacy/",
@@ -1187,24 +1327,29 @@ window.FEITH_APPS = [
   "color": "11 92 138",
   "tagline": {
    "es": "Bitácora de alberca y spa con calculadora de químicos.",
-   "en": "Pool and spa water log with a chemical dose calculator."
+   "en": "Pool and spa water log with a chemical dose calculator.",
+   "pt": "Diário da piscina e do spa com calculadora de produtos químicos."
   },
   "features": [
    {
     "es": "Pruebas y bitácora ilimitadas",
-    "en": "Unlimited tests and log"
+    "en": "Unlimited tests and log",
+    "pt": "Testes e registros ilimitados"
    },
    {
     "es": "Cuánto agregar de cada producto",
-    "en": "Exactly how much to add"
+    "en": "Exactly how much to add",
+    "pt": "Quanto adicionar de cada produto"
    },
    {
     "es": "Galones o litros",
-    "en": "Gallons or litres"
+    "en": "Gallons or litres",
+    "pt": "Galões ou litros"
    },
    {
     "es": "Sin cuenta y sin ubicación",
-    "en": "No account, no location"
+    "en": "No account, no location",
+    "pt": "Sem conta e sem localização"
    }
   ],
   "privacy": "cloreo/privacy/",
@@ -1229,24 +1374,29 @@ window.FEITH_APPS = [
   "color": "47 42 107",
   "tagline": {
    "es": "Calendario de pagos y suscripciones con recordatorios.",
-   "en": "Bills and subscriptions calendar with reminders."
+   "en": "Bills and subscriptions calendar with reminders.",
+   "pt": "Calendário de contas e assinaturas com lembretes."
   },
   "features": [
    {
     "es": "Cada pago una vez, repeticiones flexibles",
-    "en": "Every bill once, flexible repeats"
+    "en": "Every bill once, flexible repeats",
+    "pt": "Cada conta uma vez, repetições flexíveis"
    },
    {
     "es": "Avisos unos días antes",
-    "en": "Reminders a few days before"
+    "en": "Reminders a few days before",
+    "pt": "Avisos alguns dias antes"
    },
    {
     "es": "Pagado, parcial e historial",
-    "en": "Paid, partial and history"
+    "en": "Paid, partial and history",
+    "pt": "Pago, parcial e histórico"
    },
    {
     "es": "Sin banco y sin cuenta",
-    "en": "No bank link, no account"
+    "en": "No bank link, no account",
+    "pt": "Sem banco e sem conta"
    }
   ],
   "privacy": "mensualo/privacy/",
@@ -1271,24 +1421,29 @@ window.FEITH_APPS = [
   "color": "14 31 29",
   "tagline": {
    "es": "Bitácora de pesca privada con fotos, carnadas, lugares y barómetro.",
-   "en": "Private fishing log with photos, baits, spots and barometer."
+   "en": "Private fishing log with photos, baits, spots and barometer.",
+   "pt": "Diário de pesca privado com fotos, iscas, pesqueiros e barômetro."
   },
   "features": [
    {
     "es": "Privada: sin muro y sin cuenta",
-    "en": "Private: no feed, no account"
+    "en": "Private: no feed, no account",
+    "pt": "Privado: sem feed e sem conta"
    },
    {
     "es": "Presión y tendencia del barómetro",
-    "en": "Barometer pressure and trend"
+    "en": "Barometer pressure and trend",
+    "pt": "Pressão e tendência do barômetro"
    },
    {
     "es": "Salidas, lugares y mejores carnadas",
-    "en": "Trips, spots and best baits"
+    "en": "Trips, spots and best baits",
+    "pt": "Pescarias, pesqueiros e melhores iscas"
    },
    {
     "es": "Respaldo ZIP con fotos",
-    "en": "Backup ZIP with photos"
+    "en": "Backup ZIP with photos",
+    "pt": "Backup ZIP com fotos"
    }
   ],
   "privacy": "pesqueo/privacy/",
@@ -1313,24 +1468,29 @@ window.FEITH_APPS = [
   "color": "18 58 107",
   "tagline": {
    "es": "Mapa de calor del Wi-Fi de tu casa, con zonas sin señal y consejos.",
-   "en": "Wi-Fi heat map of your home, with dead zones and tips."
+   "en": "Wi-Fi heat map of your home, with dead zones and tips.",
+   "pt": "Mapa de calor do Wi-Fi da sua casa, com zonas sem sinal e dicas."
   },
   "features": [
    {
     "es": "Mapa de calor gratis",
-    "en": "Free heat map, no paywall"
+    "en": "Free heat map, no paywall",
+    "pt": "Mapa de calor grátis"
    },
    {
     "es": "Sin ubicación para medir",
-    "en": "No location to measure"
+    "en": "No location to measure",
+    "pt": "Sem localização para medir"
    },
    {
     "es": "Consejos por cuarto",
-    "en": "Tips per room"
+    "en": "Tips per room",
+    "pt": "Dicas por cômodo"
    },
    {
     "es": "Compara posiciones del router (Pro)",
-    "en": "Compare router spots (Pro)"
+    "en": "Compare router spots (Pro)",
+    "pt": "Compare posições do roteador (Pro)"
    }
   ],
   "privacy": "antenly/privacy/",
@@ -1355,24 +1515,29 @@ window.FEITH_APPS = [
   "color": "185 166 255",
   "tagline": {
    "es": "Graba tus ronquidos y lo que hablas dormido toda la noche mientras queda abierto y cargando: clips, línea de tiempo e historial de noches.",
-   "en": "Records your snoring and sleep talking all night while it stays open on the charger: clips, a timeline and the history of your nights."
+   "en": "Records your snoring and sleep talking all night while it stays open on the charger: clips, a timeline and the history of your nights.",
+   "pt": "Grava seus roncos e o que você fala dormindo a noite toda, com o app aberto e carregando: clipes, linha do tempo e histórico de noites."
   },
   "features": [
    {
     "es": "Toda la noche gratis, sin límite de 2 horas",
-    "en": "Whole night free, no 2-hour limit"
+    "en": "Whole night free, no 2-hour limit",
+    "pt": "A noite toda grátis, sem limite de 2 horas"
    },
    {
     "es": "Los sonidos fuertes se guardan como clips",
-    "en": "Loud sounds saved as clips"
+    "en": "Loud sounds saved as clips",
+    "pt": "Sons altos viram clipes"
    },
    {
     "es": "Etiquetas: cena tarde, alcohol, resfriado…",
-    "en": "Tags: late dinner, alcohol, cold…"
+    "en": "Tags: late dinner, alcohol, cold…",
+    "pt": "Etiquetas: jantar tarde, álcool, resfriado…"
    },
    {
     "es": "Las grabaciones se quedan en tu teléfono",
-    "en": "Recordings stay on your phone"
+    "en": "Recordings stay on your phone",
+    "pt": "As gravações ficam no seu celular"
    }
   ],
   "privacy": "ronquly/privacy/",
@@ -1397,24 +1562,29 @@ window.FEITH_APPS = [
   "color": "158 52 38",
   "tagline": {
    "es": "Cuenta los huevos del día en segundos y ve cuánto cuesta cada huevo: lotes, alimento, gastos y ventas para gallinas de patio y granjas pequeñas.",
-   "en": "Count today's eggs in seconds and see what each egg really costs: flocks, feed, costs and sales for backyard hens and small farms."
+   "en": "Count today's eggs in seconds and see what each egg really costs: flocks, feed, costs and sales for backyard hens and small farms.",
+   "pt": "Conte os ovos do dia em segundos e veja quanto custa cada ovo: lotes, ração, gastos e vendas para galinhas de quintal e pequenas granjas."
   },
   "features": [
    {
     "es": "Huevos, muertes y alimento por lote",
-    "en": "Daily eggs, deaths and feed per flock"
+    "en": "Daily eggs, deaths and feed per flock",
+    "pt": "Ovos, mortes e ração por lote"
    },
    {
     "es": "Costo por huevo y postura",
-    "en": "Cost per egg and laying rate"
+    "en": "Cost per egg and laying rate",
+    "pt": "Custo por ovo e postura"
    },
    {
     "es": "Kilos o libras, docena o cartón de 30",
-    "en": "Kilograms or pounds, dozen or 30-egg tray"
+    "en": "Kilograms or pounds, dozen or 30-egg tray",
+    "pt": "Quilos ou libras, dúzia ou bandeja de 30"
    },
    {
     "es": "Ningún anuncio antes de tu primer lote",
-    "en": "No ads before your first flock"
+    "en": "No ads before your first flock",
+    "pt": "Nenhum anúncio antes do seu primeiro lote"
    }
   ],
   "privacy": "gallineo/privacy/",
@@ -1439,24 +1609,29 @@ window.FEITH_APPS = [
   "color": "255 138 31",
   "tagline": {
    "es": "Velocidad de lanzamiento con video, cuadro por cuadro.",
-   "en": "Pitch speed from video, frame by frame."
+   "en": "Pitch speed from video, frame by frame.",
+   "pt": "Velocidade do arremesso com vídeo, quadro a quadro."
   },
   "features": [
    {
     "es": "Marca suelta y llegada, obtén km/h o mph",
-    "en": "Mark release and arrival, get mph or km/h"
+    "en": "Mark release and arrival, get mph or km/h",
+    "pt": "Marque soltura e chegada, veja km/h ou mph"
    },
    {
     "es": "Funciona con videos en cámara lenta",
-    "en": "Works with slow-motion clips"
+    "en": "Works with slow-motion clips",
+    "pt": "Funciona com vídeos em câmera lenta"
    },
    {
     "es": "Siempre muestra el margen de error",
-    "en": "Error range always shown"
+    "en": "Error range always shown",
+    "pt": "Sempre mostra a margem de erro"
    },
    {
     "es": "Historial por lanzador, sin cuenta",
-    "en": "Pitcher history, no account"
+    "en": "Pitcher history, no account",
+    "pt": "Histórico por arremessador, sem conta"
    }
   ],
   "privacy": "lanzeo/privacy/",
@@ -1481,24 +1656,29 @@ window.FEITH_APPS = [
   "color": "43 16 85",
   "tagline": {
    "es": "Un marcador de boliche: toca los pinos y Chuzly calcula el puntaje con las reglas reales. Promedio de liga, chuzas y spares, sin suscripción.",
-   "en": "A bowling score tracker: tap the pins and Chuzly scores the game with the real rules. League averages, strike and spare rates, no subscription."
+   "en": "A bowling score tracker: tap the pins and Chuzly scores the game with the real rules. League averages, strike and spare rates, no subscription.",
+   "pt": "Um placar de boliche: toque nos pinos e o Chuzly calcula a pontuação com as regras reais. Média da liga, strikes e spares, sem assinatura."
   },
   "features": [
    {
     "es": "Anota tocando los pinos, con las reglas reales",
-    "en": "Tap-the-pins scoring with the real rules"
+    "en": "Tap-the-pins scoring with the real rules",
+    "pt": "Marque tocando nos pinos, com as regras reais"
    },
    {
     "es": "Ligas, series, boliches y pistas",
-    "en": "Leagues, series, bowling centers and lanes"
+    "en": "Leagues, series, bowling centers and lanes",
+    "pt": "Ligas, séries, boliches e pistas"
    },
    {
     "es": "Promedio por liga, boliche y noche",
-    "en": "Averages by league, center and night"
+    "en": "Averages by league, center and night",
+    "pt": "Média por liga, boliche e noite"
    },
    {
     "es": "Spares y splits con Pro",
-    "en": "Spare and split stats with Pro"
+    "en": "Spare and split stats with Pro",
+    "pt": "Spares e splits com o Pro"
    }
   ],
   "privacy": "chuzly/privacy/",
@@ -1523,24 +1703,29 @@ window.FEITH_APPS = [
   "color": "47 93 58",
   "tagline": {
    "es": "Un árbol genealógico privado que vive en tu teléfono: todo tipo de familia, GEDCOM, retratos y un árbol imprimible. Sin cuenta.",
-   "en": "A private family tree that lives on your phone: every kind of family, GEDCOM import and export, portraits and a printable chart. No account."
+   "en": "A private family tree that lives on your phone: every kind of family, GEDCOM import and export, portraits and a printable chart. No account.",
+   "pt": "Uma árvore genealógica privada que mora no seu celular: todo tipo de família, GEDCOM, retratos e uma árvore para imprimir. Sem conta."
   },
   "features": [
    {
     "es": "Vistas de familia, ancestros y descendientes",
-    "en": "Family, ancestors and descendants views"
+    "en": "Family, ancestors and descendants views",
+    "pt": "Visões de família, ancestrais e descendentes"
    },
    {
     "es": "Importar y exportar GEDCOM",
-    "en": "GEDCOM import and export"
+    "en": "GEDCOM import and export",
+    "pt": "Importe e exporte GEDCOM"
    },
    {
     "es": "Retratos de fotos grupales, en el teléfono",
-    "en": "Portraits from group photos, found on the phone"
+    "en": "Portraits from group photos, found on the phone",
+    "pt": "Retratos de fotos em grupo, no celular"
    },
    {
     "es": "¿Qué parentesco tenemos? con Pro",
-    "en": "How are we related? with Pro"
+    "en": "How are we related? with Pro",
+    "pt": "Qual é o nosso parentesco? com o Pro"
    }
   ],
   "privacy": "raizly/privacy/",
@@ -1565,24 +1750,29 @@ window.FEITH_APPS = [
   "color": "255 107 26",
   "tagline": {
    "es": "Órdenes de servicio para talleres de celulares y computadoras: número, comprobante y mensaje por WhatsApp en segundos, sin internet.",
-   "en": "Work orders for phone and computer repair shops: number, ticket and WhatsApp message in seconds, all offline."
+   "en": "Work orders for phone and computer repair shops: number, ticket and WhatsApp message in seconds, all offline.",
+   "pt": "Ordens de serviço para assistências de celular e computador: número, comprovante e mensagem por WhatsApp em segundos, sem internet."
   },
   "features": [
    {
     "es": "Tablero de estado de cada equipo",
-    "en": "Status board for every device"
+    "en": "Status board for every device",
+    "pt": "Painel de status de cada aparelho"
    },
    {
     "es": "Comprobante PDF y avisos por WhatsApp",
-    "en": "PDF ticket and WhatsApp updates"
+    "en": "PDF ticket and WhatsApp updates",
+    "pt": "Comprovante em PDF e avisos por WhatsApp"
    },
    {
     "es": "IMEI leído de una foto en el teléfono",
-    "en": "IMEI read from a photo on the phone"
+    "en": "IMEI read from a photo on the phone",
+    "pt": "IMEI lido de uma foto no celular"
    },
    {
     "es": "Ingresos y ganancia por mes",
-    "en": "Income and profit per month"
+    "en": "Income and profit per month",
+    "pt": "Receita e lucro por mês"
    }
   ],
   "privacy": "reparly/privacy/",
@@ -1607,24 +1797,29 @@ window.FEITH_APPS = [
   "color": "255 196 0",
   "tagline": {
    "es": "Bitácora de obra para constructores y maestros de obra: cuadrilla, trabajo hecho, materiales y fotos cada día, con reporte PDF para compartir.",
-   "en": "A construction site diary for builders and foremen: crew, work done, materials and photos every day, with a PDF report to share."
+   "en": "A construction site diary for builders and foremen: crew, work done, materials and photos every day, with a PDF report to share.",
+   "pt": "Diário de obra para construtores e mestres de obra: equipe, serviço feito, materiais e fotos todo dia, com relatório PDF para compartilhar."
   },
   "features": [
    {
     "es": "Registro diario en un minuto",
-    "en": "Daily entry in a minute"
+    "en": "Daily entry in a minute",
+    "pt": "Registro diário em um minuto"
    },
    {
     "es": "Fotos con descripción y firmas",
-    "en": "Photos with captions and signatures"
+    "en": "Photos with captions and signatures",
+    "pt": "Fotos com descrição e assinaturas"
    },
    {
     "es": "Reportes PDF diarios y semanales",
-    "en": "Daily and weekly PDF reports"
+    "en": "Daily and weekly PDF reports",
+    "pt": "Relatórios PDF diários e semanais"
    },
    {
     "es": "Avance por área",
-    "en": "Progress per area"
+    "en": "Progress per area",
+    "pt": "Avanço por área"
    }
   ],
   "privacy": "obrely/privacy/",
@@ -1649,24 +1844,29 @@ window.FEITH_APPS = [
   "color": "240 124 36",
   "tagline": {
    "es": "Asistencia y lista de raya para quien paga por día: un toque por trabajador y la semana se suma sola. Para tu propio control.",
-   "en": "Crew attendance and a weekly pay sheet for anyone who pays by the day: one tap per worker, the week adds itself up. For your own records."
+   "en": "Crew attendance and a weekly pay sheet for anyone who pays by the day: one tap per worker, the week adds itself up. For your own records.",
+   "pt": "Presença e folha de pagamento para quem paga diária: um toque por trabalhador e a semana se soma sozinha. Para o seu próprio controle."
   },
   "features": [
    {
     "es": "Asistencia con un toque",
-    "en": "One-tap daily marks"
+    "en": "One-tap daily marks",
+    "pt": "Presença com um toque"
    },
    {
     "es": "Horas extra, adelantos y bonos",
-    "en": "Overtime, advances and bonuses"
+    "en": "Overtime, advances and bonuses",
+    "pt": "Horas extras, adiantamentos e bônus"
    },
    {
     "es": "Lista de raya en PDF con firmas",
-    "en": "Weekly sheet as PDF with signatures"
+    "en": "Weekly sheet as PDF with signatures",
+    "pt": "Folha de pagamento em PDF com assinaturas"
    },
    {
     "es": "Historial por trabajador",
-    "en": "History per worker"
+    "en": "History per worker",
+    "pt": "Histórico por trabalhador"
    }
   ],
   "privacy": "rayeo/privacy/",
@@ -1691,24 +1891,29 @@ window.FEITH_APPS = [
   "color": "176 48 92",
   "tagline": {
    "es": "Agenda de pedidos para reposteras: cada pastel con su fecha, anticipo y saldo, en un calendario que sabe cuándo un día está lleno.",
-   "en": "An order book for home bakers: every cake with its date, deposit and balance, on a calendar that knows when a day is full."
+   "en": "An order book for home bakers: every cake with its date, deposit and balance, on a calendar that knows when a day is full.",
+   "pt": "Agenda de encomendas para confeiteiras: cada bolo com data, sinal e saldo, num calendário que sabe quando um dia está lotado."
   },
   "features": [
    {
     "es": "Anticipo y saldo por pedido",
-    "en": "Deposits and balance per order"
+    "en": "Deposits and balance per order",
+    "pt": "Sinal e saldo por encomenda"
    },
    {
     "es": "Cupo por día y días bloqueados",
-    "en": "Daily limit and blocked days"
+    "en": "Daily limit and blocked days",
+    "pt": "Limite por dia e dias bloqueados"
    },
    {
     "es": "Confirmación por WhatsApp con un toque",
-    "en": "WhatsApp confirmation in one tap"
+    "en": "WhatsApp confirmation in one tap",
+    "pt": "Confirmação por WhatsApp com um toque"
    },
    {
     "es": "Historial por cliente y pedidos repetidos",
-    "en": "Customer history and repeat orders"
+    "en": "Customer history and repeat orders",
+    "pt": "Histórico por cliente e pedidos repetidos"
    }
   ],
   "privacy": "encargly/privacy/",
@@ -1733,24 +1938,29 @@ window.FEITH_APPS = [
   "color": "27 110 69",
   "tagline": {
    "es": "Calculadora de compras para usar dentro de la tienda: total al momento, presupuesto, impuesto y cupones, y lee las etiquetas de precio con la cámara.",
-   "en": "A shopping calculator for inside the store: running total, budget, tax and coupons, and it reads shelf price tags with your camera."
+   "en": "A shopping calculator for inside the store: running total, budget, tax and coupons, and it reads shelf price tags with your camera.",
+   "pt": "Calculadora de compras para usar dentro da loja: total na hora, orçamento, imposto e cupons, e lê as etiquetas de preço com a câmera."
   },
   "features": [
    {
     "es": "Lee etiquetas de precio en tu teléfono",
-    "en": "Reads price tags on your phone"
+    "en": "Reads price tags on your phone",
+    "pt": "Lê etiquetas de preço no seu celular"
    },
    {
     "es": "Presupuesto, impuesto y cupones",
-    "en": "Budget bar, tax and coupons"
+    "en": "Budget bar, tax and coupons",
+    "pt": "Orçamento, imposto e cupons"
    },
    {
     "es": "Listas que recuerdan precios por tienda",
-    "en": "Lists that remember prices per store"
+    "en": "Lists that remember prices per store",
+    "pt": "Listas que lembram preços por loja"
    },
    {
     "es": "Historial de precios y comparar tiendas (Pro)",
-    "en": "Price history and store comparison (Pro)"
+    "en": "Price history and store comparison (Pro)",
+    "pt": "Histórico de preços e comparar lojas (Pro)"
    }
   ],
   "privacy": "canastly/privacy/",
@@ -1775,24 +1985,29 @@ window.FEITH_APPS = [
   "color": "62 34 86",
   "tagline": {
    "es": "Socios, planes, pagos y asistencias para tu gimnasio, dojo o academia. Sin internet ni cuenta.",
-   "en": "Members, plans, payments and check-ins for your gym, dojo or studio. Offline, no account."
+   "en": "Members, plans, payments and check-ins for your gym, dojo or studio. Offline, no account.",
+   "pt": "Alunos, planos, pagamentos e presenças para sua academia, dojô ou escola. Sem internet e sem conta."
   },
   "features": [
    {
     "es": "Check-in rápido por nombre o teléfono",
-    "en": "Fast check-in by name or phone"
+    "en": "Fast check-in by name or phone",
+    "pt": "Check-in rápido por nome ou telefone"
    },
    {
     "es": "Por vencer y vencidos de un vistazo",
-    "en": "Expiring and overdue at a glance"
+    "en": "Expiring and overdue at a glance",
+    "pt": "A vencer e vencidos num relance"
    },
    {
     "es": "Mensaje de renovación por WhatsApp o SMS",
-    "en": "Renewal message by WhatsApp or SMS"
+    "en": "Renewal message by WhatsApp or SMS",
+    "pt": "Mensagem de renovação por WhatsApp ou SMS"
    },
    {
     "es": "Reportes mensuales y CSV (Pro)",
-    "en": "Monthly reports and CSV (Pro)"
+    "en": "Monthly reports and CSV (Pro)",
+    "pt": "Relatórios mensais e CSV (Pro)"
    }
   ],
   "privacy": "membreo/privacy/",
@@ -1817,24 +2032,29 @@ window.FEITH_APPS = [
   "color": "23 58 58",
   "tagline": {
    "es": "Un diario de práctica para músicos: cronómetro, piezas, metas semanales y rachas. Sin internet ni cuenta.",
-   "en": "A practice journal for musicians: timer, pieces, weekly goals and streaks. Offline, no account."
+   "en": "A practice journal for musicians: timer, pieces, weekly goals and streaks. Offline, no account.",
+   "pt": "Um diário de estudo para músicos: cronômetro, peças, metas semanais e sequências. Sem internet e sem conta."
   },
   "features": [
    {
     "es": "Cronómetro que no pierde tus minutos",
-    "en": "Timer that never loses your minutes"
+    "en": "Timer that never loses your minutes",
+    "pt": "Cronômetro que não perde seus minutos"
    },
    {
     "es": "Agrega sesiones pasadas cuando quieras",
-    "en": "Add past sessions any time"
+    "en": "Add past sessions any time",
+    "pt": "Adicione sessões passadas quando quiser"
    },
    {
     "es": "Piezas con estado, de aprendiendo a repertorio",
-    "en": "Pieces with status, from learning to repertoire"
+    "en": "Pieces with status, from learning to repertoire",
+    "pt": "Peças com status, de aprendendo a repertório"
    },
    {
     "es": "Gráficas, grabaciones y PDF de repertorio (Pro)",
-    "en": "Charts, recordings and repertoire PDF (Pro)"
+    "en": "Charts, recordings and repertoire PDF (Pro)",
+    "pt": "Gráficos, gravações e PDF do repertório (Pro)"
    }
   ],
   "privacy": "ensayly/privacy/",
@@ -1859,20 +2079,24 @@ window.FEITH_APPS = [
   "color": "136 52 58",
   "tagline": {
    "es": "Tu cancionero con acordes: transportar, cejilla, autoscroll y repertorios.",
-   "en": "Your own chord songbook: transpose, capo, auto-scroll and setlists. Offline."
+   "en": "Your own chord songbook: transpose, capo, auto-scroll and setlists. Offline.",
+   "pt": "Seu cancioneiro de cifras: transpor tom, capotraste, rolagem e repertórios."
   },
   "features": [
    {
     "es": "Transporta y capo",
-    "en": "Transpose & capo"
+    "en": "Transpose & capo",
+    "pt": "Transpor tom e capotraste"
    },
    {
     "es": "Desplazamiento automático",
-    "en": "Auto-scroll"
+    "en": "Auto-scroll",
+    "pt": "Rolagem automática"
    },
    {
     "es": "Repertorios, sin internet",
-    "en": "Setlists, offline"
+    "en": "Setlists, offline",
+    "pt": "Repertórios, sem internet"
    }
   ],
   "privacy": "acordo/privacy/",
@@ -1897,20 +2121,24 @@ window.FEITH_APPS = [
   "color": "254 209 63",
   "tagline": {
    "es": "Teléfono en la frente: ¡adivina la palabra! Barajas en español latino e inglés",
-   "en": "Phone on your forehead, guess the word! Free decks in English and Spanish"
+   "en": "Phone on your forehead, guess the word! Free decks in English and Spanish",
+   "pt": "Celular na testa: adivinhe a palavra! Baralhos em espanhol e inglês."
   },
   "features": [
    {
     "es": "Teléfono en la frente",
-    "en": "Phone-on-forehead game"
+    "en": "Phone-on-forehead game",
+    "pt": "Celular na testa"
    },
    {
     "es": "Mazos en inglés y español",
-    "en": "English & Spanish decks"
+    "en": "English & Spanish decks",
+    "pt": "Baralhos em inglês e espanhol"
    },
    {
     "es": "Inclina para responder",
-    "en": "Tilt to answer"
+    "en": "Tilt to answer",
+    "pt": "Incline para responder"
    }
   ],
   "privacy": "adivio/privacy/",
@@ -1935,20 +2163,24 @@ window.FEITH_APPS = [
   "color": "91 120 43",
   "tagline": {
    "es": "Reto de ahorro de 52 semanas, 100 sobres y 365 días. Sin internet, tu moneda.",
-   "en": "52 week money challenge, 100 envelopes and 365 days. Offline, any currency."
+   "en": "52 week money challenge, 100 envelopes and 365 days. Offline, any currency.",
+   "pt": "Desafio de economia de 52 semanas, 100 envelopes e 365 dias. Sem internet, na sua moeda."
   },
   "features": [
    {
     "es": "Reto de 52 semanas",
-    "en": "52-week challenge"
+    "en": "52-week challenge",
+    "pt": "Desafio de 52 semanas"
    },
    {
     "es": "100 sobres y 365 días",
-    "en": "100 envelopes & 365 days"
+    "en": "100 envelopes & 365 days",
+    "pt": "100 envelopes e 365 dias"
    },
    {
     "es": "Cualquier moneda",
-    "en": "Any currency"
+    "en": "Any currency",
+    "pt": "Qualquer moeda"
    }
   ],
   "privacy": "alcanzo/privacy/",
@@ -1973,20 +2205,24 @@ window.FEITH_APPS = [
   "color": "38 109 51",
   "tagline": {
    "es": "Alineaciones de fútbol 11, 9, 7 y sala. Arrastra jugadores y exporta la imagen.",
-   "en": "Football lineups for 11, 9, 7 and futsal. Drag players, export a clean image."
+   "en": "Football lineups for 11, 9, 7 and futsal. Drag players, export a clean image.",
+   "pt": "Escalações de futebol de 11, 9, 7 e futsal. Arraste os jogadores e exporte a imagem."
   },
   "features": [
    {
     "es": "Fútbol 11, 9, 7 y sala",
-    "en": "11, 9, 7-a-side & futsal"
+    "en": "11, 9, 7-a-side & futsal",
+    "pt": "Futebol de 11, 9, 7 e futsal"
    },
    {
     "es": "Arrastra a tus jugadores",
-    "en": "Drag your players"
+    "en": "Drag your players",
+    "pt": "Arraste seus jogadores"
    },
    {
     "es": "Exporta una imagen limpia",
-    "en": "Export a clean image"
+    "en": "Export a clean image",
+    "pt": "Exporte uma imagem limpa"
    }
   ],
   "privacy": "alineo/privacy/",
@@ -2011,20 +2247,24 @@ window.FEITH_APPS = [
   "color": "117 115 69",
   "tagline": {
    "es": "Lista de asistencia, notas ponderadas y promedios. Sin cuenta y sin internet.",
-   "en": "Teacher gradebook: roll call, weighted grades and averages. No account, offline."
+   "en": "Teacher gradebook: roll call, weighted grades and averages. No account, offline.",
+   "pt": "Diário de classe: chamada, notas com pesos e médias. Sem conta e offline."
   },
   "features": [
    {
     "es": "Pase de lista por fecha",
-    "en": "Roll call by date"
+    "en": "Roll call by date",
+    "pt": "Chamada por data"
    },
    {
     "es": "Calificaciones ponderadas",
-    "en": "Weighted grades"
+    "en": "Weighted grades",
+    "pt": "Notas com pesos"
    },
    {
     "es": "Sin cuenta, sin internet",
-    "en": "No account, offline"
+    "en": "No account, offline",
+    "pt": "Sem conta, sem internet"
    }
   ],
   "privacy": "aulify/privacy/",
@@ -2049,20 +2289,24 @@ window.FEITH_APPS = [
   "color": "125 101 114",
   "tagline": {
    "es": "Temporizador de ayuno intermitente sin internet: 16:8, 18:6, OMAD. Sin cuenta.",
-   "en": "Intermittent fasting timer that works offline: 16:8, 18:6, OMAD. No sign-up."
+   "en": "Intermittent fasting timer that works offline: 16:8, 18:6, OMAD. No sign-up.",
+   "pt": "Jejum intermitente offline: contador de horas 16:8, 18:6, OMAD. Sem cadastro."
   },
   "features": [
    {
     "es": "16:8, 18:6 y OMAD",
-    "en": "16:8, 18:6 & OMAD"
+    "en": "16:8, 18:6 & OMAD",
+    "pt": "16:8, 18:6 e OMAD"
    },
    {
     "es": "Sigue contando cerrada",
-    "en": "Keeps counting when closed"
+    "en": "Keeps counting when closed",
+    "pt": "Continua contando fechado"
    },
    {
     "es": "Historial y rachas",
-    "en": "History & streaks"
+    "en": "History & streaks",
+    "pt": "Histórico e sequências"
    }
   ],
   "privacy": "ayunly/privacy/",
@@ -2087,20 +2331,24 @@ window.FEITH_APPS = [
   "color": "128 62 48",
   "tagline": {
    "es": "Organiza torneos: fixture, eliminatorias y ligas. Sin tope de equipos ni cuenta",
-   "en": "Tournament brackets and league tables of any size. No account, no team limit."
+   "en": "Tournament brackets and league tables of any size. No account, no team limit.",
+   "pt": "Chaveamento de torneio e tabela de campeonato de qualquer tamanho. Sem conta."
   },
   "features": [
    {
     "es": "Llaves de cualquier tamaño",
-    "en": "Brackets of any size"
+    "en": "Brackets of any size",
+    "pt": "Chaves de qualquer tamanho"
    },
    {
     "es": "Eliminación simple y doble",
-    "en": "Single & double elimination"
+    "en": "Single & double elimination",
+    "pt": "Eliminação simples e dupla"
    },
    {
     "es": "Tablas de liga",
-    "en": "League tables"
+    "en": "League tables",
+    "pt": "Tabelas de liga"
    }
   ],
   "privacy": "brackly/privacy/",
@@ -2125,20 +2373,24 @@ window.FEITH_APPS = [
   "color": "226 115 96",
   "tagline": {
    "es": "Tiras de fotos con cuenta regresiva, marcos, texto y fecha. Sin internet.",
-   "en": "Photo booth strips with countdown, frames, text and date. Works offline."
+   "en": "Photo booth strips with countdown, frames, text and date. Works offline.",
+   "pt": "Tiras de fotos com contagem regressiva, molduras, texto e data. Sem internet."
   },
   "features": [
    {
     "es": "Tiras de 2 a 4 fotos",
-    "en": "2–4 photo strips"
+    "en": "2–4 photo strips",
+    "pt": "Tiras de 2 a 4 fotos"
    },
    {
     "es": "Marcos, texto y fecha",
-    "en": "Frames, text & date"
+    "en": "Frames, text & date",
+    "pt": "Molduras, texto e data"
    },
    {
     "es": "Funciona sin internet",
-    "en": "Works offline"
+    "en": "Works offline",
+    "pt": "Funciona sem internet"
    }
   ],
   "privacy": "cabinly/privacy/",
@@ -2163,20 +2415,24 @@ window.FEITH_APPS = [
   "color": "225 132 46",
   "tagline": {
    "es": "Calca dibujos con la cámara, una caja de luz o cuadrícula. Con tus fotos.",
-   "en": "Trace drawings with your camera, a light box or a drawing grid. Your own photos."
+   "en": "Trace drawings with your camera, a light box or a drawing grid. Your own photos.",
+   "pt": "Decalque desenhos com a câmera, uma mesa de luz ou grade. Com as suas fotos."
   },
   "features": [
    {
     "es": "Calca con la cámara",
-    "en": "Trace with your camera"
+    "en": "Trace with your camera",
+    "pt": "Decalque com a câmera"
    },
    {
     "es": "Caja de luz y cuadrícula",
-    "en": "Light box & grid"
+    "en": "Light box & grid",
+    "pt": "Mesa de luz e grade"
    },
    {
     "es": "Opacidad y espejo",
-    "en": "Opacity & mirror"
+    "en": "Opacity & mirror",
+    "pt": "Opacidade e espelho"
    }
   ],
   "privacy": "calqueo/privacy/",
@@ -2201,20 +2457,24 @@ window.FEITH_APPS = [
   "color": "42 58 92",
   "tagline": {
    "es": "Fotos para pasaporte, visa y tamaño infantil con fondo blanco y hoja 10x15 cm.",
-   "en": "Passport, visa and ID photos with a white background and a 4x6 print sheet."
+   "en": "Passport, visa and ID photos with a white background and a 4x6 print sheet.",
+   "pt": "Fotos 3x4 para passaporte e visto com fundo branco e folha 10x15 cm."
   },
   "features": [
    {
     "es": "Pasaporte, visa e infantil",
-    "en": "Passport, visa & ID sizes"
+    "en": "Passport, visa & ID sizes",
+    "pt": "Passaporte, visto e 3x4"
    },
    {
     "es": "Fondo blanco",
-    "en": "White background"
+    "en": "White background",
+    "pt": "Fundo branco"
    },
    {
     "es": "Hoja para imprimir 4×6",
-    "en": "4×6 print sheet"
+    "en": "4×6 print sheet",
+    "pt": "Folha para imprimir 10x15"
    }
   ],
   "privacy": "carnety/privacy/",
@@ -2239,20 +2499,24 @@ window.FEITH_APPS = [
   "color": "244 188 80",
   "tagline": {
    "es": "Encuentra audífonos, relojes y bocinas Bluetooth perdidos con frío/caliente.",
-   "en": "Bluetooth finder for lost earbuds, watches and speakers. Hot/cold signal meter."
+   "en": "Bluetooth finder for lost earbuds, watches and speakers. Hot/cold signal meter.",
+   "pt": "Encontre fones, relógios e caixas de som Bluetooth perdidos com quente/frio."
   },
   "features": [
    {
     "es": "Encuentra tus audífonos",
-    "en": "Find lost earbuds"
+    "en": "Find lost earbuds",
+    "pt": "Encontre seus fones"
    },
    {
     "es": "Medidor frío/caliente",
-    "en": "Hot/cold meter"
+    "en": "Hot/cold meter",
+    "pt": "Medidor quente/frio"
    },
    {
     "es": "También relojes y bocinas",
-    "en": "Watches & speakers too"
+    "en": "Watches & speakers too",
+    "pt": "Também relógios e caixas de som"
    }
   ],
   "privacy": "cercaly/privacy/",
@@ -2277,20 +2541,24 @@ window.FEITH_APPS = [
   "color": "168 94 57",
   "tagline": {
    "es": "Horario de clases, tareas, exámenes y notas. Sin internet, sin cuenta, sin tope.",
-   "en": "Class schedule, homework, exams & grades. Offline, no account, no item limits."
+   "en": "Class schedule, homework, exams & grades. Offline, no account, no item limits.",
+   "pt": "Horário de aulas, tarefas, provas e notas. Offline, sem conta e sem limites."
   },
   "features": [
    {
     "es": "Horario semanal",
-    "en": "Weekly timetable"
+    "en": "Weekly timetable",
+    "pt": "Horário semanal"
    },
    {
     "es": "Tareas y exámenes",
-    "en": "Homework & exams"
+    "en": "Homework & exams",
+    "pt": "Tarefas e provas"
    },
    {
     "es": "Notas, sin internet",
-    "en": "Grades, offline"
+    "en": "Grades, offline",
+    "pt": "Notas, sem internet"
    }
   ],
   "privacy": "clasely/privacy/",
@@ -2315,20 +2583,24 @@ window.FEITH_APPS = [
   "color": "55 85 225",
   "tagline": {
    "es": "Copia texto de imágenes, capturas y páginas impresas sin internet. Escáner OCR.",
-   "en": "Offline text scanner: copy text from photos, screenshots and printed pages."
+   "en": "Offline text scanner: copy text from photos, screenshots and printed pages.",
+   "pt": "Copie texto de imagens, prints e páginas impressas sem internet. Scanner OCR."
   },
   "features": [
    {
     "es": "Copia texto de fotos",
-    "en": "Copy text from photos"
+    "en": "Copy text from photos",
+    "pt": "Copie texto de fotos"
    },
    {
     "es": "Funciona sin internet",
-    "en": "Works offline"
+    "en": "Works offline",
+    "pt": "Funciona sem internet"
    },
    {
     "es": "Capturas y páginas",
-    "en": "Screenshots & pages"
+    "en": "Screenshots & pages",
+    "pt": "Prints e páginas"
    }
   ],
   "privacy": "copito/privacy/",
@@ -2353,20 +2625,24 @@ window.FEITH_APPS = [
   "color": "202 161 30",
   "tagline": {
    "es": "Optimizador de cortes lineales con grosor de sierra: barras, tubos y perfiles.",
-   "en": "Linear cut list optimizer with saw kerf: bars, tubes, profiles. Metric or inch."
+   "en": "Linear cut list optimizer with saw kerf: bars, tubes, profiles. Metric or inch.",
+   "pt": "Otimizador de corte linear com kerf da serra: barras, tubos e perfis."
   },
   "features": [
    {
     "es": "Cuenta el grosor del corte",
-    "en": "Saw kerf counted"
+    "en": "Saw kerf counted",
+    "pt": "Considera a espessura do corte"
    },
    {
     "es": "Barras, tubos y perfiles",
-    "en": "Bars, tubes & profiles"
+    "en": "Bars, tubes & profiles",
+    "pt": "Barras, tubos e perfis"
    },
    {
     "es": "Métrico o pulgadas",
-    "en": "Metric or inch"
+    "en": "Metric or inch",
+    "pt": "Métrico ou polegadas"
    }
   ],
   "privacy": "cortaly/privacy/",
@@ -2391,20 +2667,24 @@ window.FEITH_APPS = [
   "color": "16 160 78",
   "tagline": {
    "es": "Divide fotos en cuadrícula o carrusel, encaja sin recortar e imprime en grande.",
-   "en": "Split photos into grids and seamless carousels, fit without cropping, print big."
+   "en": "Split photos into grids and seamless carousels, fit without cropping, print big.",
+   "pt": "Divida fotos em grade ou carrossel, encaixe sem cortar e imprima em tamanho grande."
   },
   "features": [
    {
     "es": "Cuadrículas y carruseles",
-    "en": "Grid & carousel splits"
+    "en": "Grid & carousel splits",
+    "pt": "Grades e carrosséis"
    },
    {
     "es": "Ajusta sin recortar",
-    "en": "Fit without cropping"
+    "en": "Fit without cropping",
+    "pt": "Ajuste sem cortar"
    },
    {
     "es": "Imprime en grande",
-    "en": "Print big"
+    "en": "Print big",
+    "pt": "Imprima em tamanho grande"
    }
   ],
   "privacy": "cuadrly/privacy/",
@@ -2429,20 +2709,24 @@ window.FEITH_APPS = [
   "color": "189 50 60",
   "tagline": {
    "es": "Teleprompter limpio: scroll suave, espejo y control remoto. Sin cuenta.",
-   "en": "Clean teleprompter: smooth scroll, mirror mode, remote keys. No account."
+   "en": "Clean teleprompter: smooth scroll, mirror mode, remote keys. No account.",
+   "pt": "Teleprompter limpo: rolagem suave, modo espelho e controle remoto. Sem conta."
   },
   "features": [
    {
     "es": "Desplazamiento suave",
-    "en": "Smooth scrolling"
+    "en": "Smooth scrolling",
+    "pt": "Rolagem suave"
    },
    {
     "es": "Modo espejo",
-    "en": "Mirror mode"
+    "en": "Mirror mode",
+    "pt": "Modo espelho"
    },
    {
     "es": "Control remoto",
-    "en": "Remote keys"
+    "en": "Remote keys",
+    "pt": "Controle remoto"
    }
   ],
   "privacy": "cueby/privacy/",
@@ -2467,20 +2751,24 @@ window.FEITH_APPS = [
   "color": "114 120 57",
   "tagline": {
    "es": "Cuenta billetes y monedas y ve el sobrante o faltante del arqueo de caja.",
-   "en": "Count bills and coins fast, see over/short at closing. USD, CAD, MXN and more."
+   "en": "Count bills and coins fast, see over/short at closing. USD, CAD, MXN and more.",
+   "pt": "Conte cédulas e moedas rápido e veja a sobra ou falta no fechamento do caixa."
   },
   "features": [
    {
     "es": "Cuenta billetes y monedas",
-    "en": "Bills & coins counter"
+    "en": "Bills & coins counter",
+    "pt": "Conte cédulas e moedas"
    },
    {
     "es": "Sobrante o faltante al cierre",
-    "en": "Over/short at closing"
+    "en": "Over/short at closing",
+    "pt": "Sobra ou falta no fechamento"
    },
    {
     "es": "USD, CAD, MXN y más",
-    "en": "USD, CAD, MXN & more"
+    "en": "USD, CAD, MXN & more",
+    "pt": "USD, CAD, MXN e mais"
    }
   ],
   "privacy": "cuentalo/privacy/",
@@ -2505,20 +2793,24 @@ window.FEITH_APPS = [
   "color": "61 221 177",
   "tagline": {
    "es": "Difumina caras y texto, y quita la ubicación (EXIF) de tus fotos. Sin internet.",
-   "en": "Blur faces and text, and remove photo location (EXIF) before you share. Offline."
+   "en": "Blur faces and text, and remove photo location (EXIF) before you share. Offline.",
+   "pt": "Desfoque rostos e texto e remova a localização (EXIF) das suas fotos. Sem internet."
   },
   "features": [
    {
     "es": "Difumina caras solo",
-    "en": "Auto face blur"
+    "en": "Auto face blur",
+    "pt": "Desfoca rostos sozinho"
    },
    {
     "es": "Quita la ubicación (EXIF)",
-    "en": "Remove photo location"
+    "en": "Remove photo location",
+    "pt": "Remove a localização (EXIF)"
    },
    {
     "es": "Funciona sin internet",
-    "en": "Works offline"
+    "en": "Works offline",
+    "pt": "Funciona sem internet"
    }
   ],
   "privacy": "difumo/privacy/",
@@ -2543,20 +2835,24 @@ window.FEITH_APPS = [
   "color": "246 108 28",
   "tagline": {
    "es": "Estadísticas de baloncesto en vivo para entrenadores y padres, con acta.",
-   "en": "Basketball stat tracker for coaches and parents: live stats and box score."
+   "en": "Basketball stat tracker for coaches and parents: live stats and box score.",
+   "pt": "Estatísticas de basquete ao vivo para técnicos e pais, com súmula."
   },
   "features": [
    {
     "es": "Estadísticas en vivo",
-    "en": "Live basketball stats"
+    "en": "Live basketball stats",
+    "pt": "Estatísticas ao vivo"
    },
    {
     "es": "Box score",
-    "en": "Box score"
+    "en": "Box score",
+    "pt": "Box score"
    },
    {
     "es": "Deshacer en un toque",
-    "en": "One-tap undo"
+    "en": "One-tap undo",
+    "pt": "Desfazer em um toque"
    }
   ],
   "privacy": "enceso/privacy/",
@@ -2581,20 +2877,24 @@ window.FEITH_APPS = [
   "color": "38 49 103",
   "tagline": {
    "es": "Escribe cantidades con letra para cheques y facturas: pesos 50/100 M.N. y más.",
-   "en": "Write any amount in words for checks and invoices, in English and Spanish."
+   "en": "Write any amount in words for checks and invoices, in English and Spanish.",
+   "pt": "Valores por extenso em inglês e espanhol para cheques, notas fiscais e recibos."
   },
   "features": [
    {
     "es": "Cantidades con letra",
-    "en": "Amounts in words"
+    "en": "Amounts in words",
+    "pt": "Valores por extenso"
    },
    {
     "es": "Para cheques y facturas",
-    "en": "For checks & invoices"
+    "en": "For checks & invoices",
+    "pt": "Para cheques e notas"
    },
    {
     "es": "Inglés y español",
-    "en": "English & Spanish"
+    "en": "English & Spanish",
+    "pt": "Inglês e espanhol"
    }
   ],
   "privacy": "enletra/privacy/",
@@ -2619,20 +2919,24 @@ window.FEITH_APPS = [
   "color": "102 32 78",
   "tagline": {
    "es": "Dibuja tu firma real y guárdala en PNG transparente, sin fondo. Sin registro.",
-   "en": "Draw your real signature and save it as a clean transparent PNG. No sign-up."
+   "en": "Draw your real signature and save it as a clean transparent PNG. No sign-up.",
+   "pt": "Desenhe sua assinatura real e salve em PNG transparente, sem fundo. Sem login."
   },
   "features": [
    {
     "es": "Dibuja tu firma",
-    "en": "Draw your signature"
+    "en": "Draw your signature",
+    "pt": "Desenhe sua assinatura"
    },
    {
     "es": "PNG transparente",
-    "en": "Transparent PNG"
+    "en": "Transparent PNG",
+    "pt": "PNG transparente"
    },
    {
     "es": "Sin registro",
-    "en": "No sign-up"
+    "en": "No sign-up",
+    "pt": "Sem cadastro"
    }
   ],
   "privacy": "firmo/privacy/",
@@ -2657,20 +2961,24 @@ window.FEITH_APPS = [
   "color": "105 120 88",
   "tagline": {
    "es": "Digitaciones de flauta dulce con sonido, canciones nota por nota y práctica.",
-   "en": "Recorder fingering chart with sound, songs note by note and a practice mode."
+   "en": "Recorder fingering chart with sound, songs note by note and a practice mode.",
+   "pt": "Dedilhados de flauta doce com som, músicas nota por nota e prática."
   },
   "features": [
    {
     "es": "Digitación con sonido",
-    "en": "Fingering chart with sound"
+    "en": "Fingering chart with sound",
+    "pt": "Dedilhado com som"
    },
    {
     "es": "Canciones nota por nota",
-    "en": "Songs note by note"
+    "en": "Songs note by note",
+    "pt": "Músicas nota por nota"
    },
    {
     "es": "Modo práctica",
-    "en": "Practice mode"
+    "en": "Practice mode",
+    "pt": "Modo prática"
    }
   ],
   "privacy": "flautly/privacy/",
@@ -2695,20 +3003,24 @@ window.FEITH_APPS = [
   "color": "245 106 57",
   "tagline": {
    "es": "Animación cuadro por cuadro con papel cebolla y capas. Exporta a GIF y MP4.",
-   "en": "Draw frame by frame with onion skin and layers. Unlimited frames, GIF and MP4."
+   "en": "Draw frame by frame with onion skin and layers. Unlimited frames, GIF and MP4.",
+   "pt": "Animação quadro a quadro com papel vegetal (onion skin) e camadas. Exporte para GIF e MP4."
   },
   "features": [
    {
     "es": "Papel cebolla y capas",
-    "en": "Onion skin & layers"
+    "en": "Onion skin & layers",
+    "pt": "Onion skin e camadas"
    },
    {
     "es": "Cuadros ilimitados",
-    "en": "Unlimited frames"
+    "en": "Unlimited frames",
+    "pt": "Quadros ilimitados"
    },
    {
     "es": "Exporta GIF y MP4",
-    "en": "GIF & MP4 export"
+    "en": "GIF & MP4 export",
+    "pt": "Exporte GIF e MP4"
    }
   ],
   "privacy": "flipeo/privacy/",
@@ -2733,20 +3045,24 @@ window.FEITH_APPS = [
   "color": "60 45 126",
   "tagline": {
    "es": "Resuelve triángulos y figuras con dibujo a escala y fórmulas paso a paso.",
-   "en": "Solve any triangle and shape with a scaled drawing and step-by-step formulas."
+   "en": "Solve any triangle and shape with a scaled drawing and step-by-step formulas.",
+   "pt": "Resolva triângulos e figuras com desenho em escala e fórmulas passo a passo."
   },
   "features": [
    {
     "es": "Resuelve cualquier triángulo",
-    "en": "Solve any triangle"
+    "en": "Solve any triangle",
+    "pt": "Resolve qualquer triângulo"
    },
    {
     "es": "Dibujo a escala",
-    "en": "Scaled drawing"
+    "en": "Scaled drawing",
+    "pt": "Desenho em escala"
    },
    {
     "es": "Fórmulas paso a paso",
-    "en": "Step-by-step formulas"
+    "en": "Step-by-step formulas",
+    "pt": "Fórmulas passo a passo"
    }
   ],
   "privacy": "geomly/privacy/",
@@ -2771,20 +3087,24 @@ window.FEITH_APPS = [
   "color": "76 66 83",
   "tagline": {
    "es": "Une capturas de pantalla en una sola imagen larga, sin marca de agua.",
-   "en": "Join screenshots into one long image. Finds the overlap for you. No watermark."
+   "en": "Join screenshots into one long image. Finds the overlap for you. No watermark.",
+   "pt": "Junte prints de tela numa única imagem longa, sem marca d'água."
   },
   "features": [
    {
     "es": "Une capturas",
-    "en": "Join screenshots"
+    "en": "Join screenshots",
+    "pt": "Junta prints"
    },
    {
     "es": "Detecta el traslape solo",
-    "en": "Auto overlap detection"
+    "en": "Auto overlap detection",
+    "pt": "Detecta a sobreposição sozinho"
    },
    {
     "es": "Sin marca de agua",
-    "en": "No watermark"
+    "en": "No watermark",
+    "pt": "Sem marca d'água"
    }
   ],
   "privacy": "hilvano/privacy/",
@@ -2809,20 +3129,24 @@ window.FEITH_APPS = [
   "color": "195 69 9",
   "tagline": {
    "es": "Suma horas y minutos, tiempo entre horas, horas decimales y hoja de horas.",
-   "en": "Add hours and minutes, time between times, decimal hours and a weekly time card."
+   "en": "Add hours and minutes, time between times, decimal hours and a weekly time card.",
+   "pt": "Some horas e minutos, tempo entre horários, horas decimais e folha de ponto."
   },
   "features": [
    {
     "es": "Suma horas y minutos",
-    "en": "Add hours & minutes"
+    "en": "Add hours & minutes",
+    "pt": "Some horas e minutos"
    },
    {
     "es": "Horas decimales",
-    "en": "Decimal hours"
+    "en": "Decimal hours",
+    "pt": "Horas decimais"
    },
    {
     "es": "Tarjeta semanal",
-    "en": "Weekly time card"
+    "en": "Weekly time card",
+    "pt": "Folha de ponto semanal"
    }
   ],
   "privacy": "horito/privacy/",
@@ -2847,20 +3171,24 @@ window.FEITH_APPS = [
   "color": "89 131 113",
   "tagline": {
    "es": "Marca tus países visitados en un mapa sin internet. Y EE. UU., Canadá y México.",
-   "en": "Mark the countries you visited on a smooth offline map. US, Canada, Mexico too."
+   "en": "Mark the countries you visited on a smooth offline map. US, Canada, Mexico too.",
+   "pt": "Marque os países que você visitou num mapa sem internet. E também EUA, Canadá e México."
   },
   "features": [
    {
     "es": "Mapa de países visitados",
-    "en": "Countries visited map"
+    "en": "Countries visited map",
+    "pt": "Mapa de países visitados"
    },
    {
     "es": "Funciona sin internet",
-    "en": "Works offline"
+    "en": "Works offline",
+    "pt": "Funciona sem internet"
    },
    {
     "es": "También EE. UU., Canadá y México",
-    "en": "US, Canada & Mexico too"
+    "en": "US, Canada & Mexico too",
+    "pt": "Também EUA, Canadá e México"
    }
   ],
   "privacy": "huello/privacy/",
@@ -2885,20 +3213,24 @@ window.FEITH_APPS = [
   "color": "51 128 112",
   "tagline": {
    "es": "Apunta la cámara y conoce el nombre del color, HEX y RGB. Ayuda para daltonismo.",
-   "en": "Point your camera to name any color, with HEX/RGB. Color blind helper. No limits"
+   "en": "Point your camera to name any color, with HEX/RGB. Color blind helper. No limits",
+   "pt": "Aponte a câmera e saiba o nome da cor, com HEX e RGB. Ajuda para daltonismo."
   },
   "features": [
    {
     "es": "Nombra cualquier color",
-    "en": "Name any color"
+    "en": "Name any color",
+    "pt": "Diz o nome de qualquer cor"
    },
    {
     "es": "HEX, RGB y HSL",
-    "en": "HEX, RGB & HSL"
+    "en": "HEX, RGB & HSL",
+    "pt": "HEX, RGB e HSL"
    },
    {
     "es": "Ayuda para daltonismo",
-    "en": "Color blind helper"
+    "en": "Color blind helper",
+    "pt": "Ajuda para daltonismo"
    }
   ],
   "privacy": "hueto/privacy/",
@@ -2923,20 +3255,24 @@ window.FEITH_APPS = [
   "color": "255 196 72",
   "tagline": {
    "es": "Iconos propios con una foto o una letra: acceso directo o widget sin insignia.",
-   "en": "Make app icons from a photo or a letter, as a shortcut or a badge-free widget."
+   "en": "Make app icons from a photo or a letter, as a shortcut or a badge-free widget.",
+   "pt": "Ícones personalizados com uma foto ou uma letra: atalho ou widget sem selo."
   },
   "features": [
    {
     "es": "Íconos desde una foto",
-    "en": "Icons from a photo"
+    "en": "Icons from a photo",
+    "pt": "Ícones a partir de uma foto"
    },
    {
     "es": "Accesos directos",
-    "en": "Custom shortcuts"
+    "en": "Custom shortcuts",
+    "pt": "Atalhos"
    },
    {
     "es": "Widget sin insignia",
-    "en": "Badge-free widget"
+    "en": "Badge-free widget",
+    "pt": "Widget sem selo"
    }
   ],
   "privacy": "iconeo/privacy/",
@@ -2961,20 +3297,24 @@ window.FEITH_APPS = [
   "color": "255 90 78",
   "tagline": {
    "es": "Detector de metales y magnetómetro honesto en µT. Hierro, acero e imanes.",
-   "en": "Honest metal detector & magnetometer in µT. Finds iron, steel and magnets."
+   "en": "Honest metal detector & magnetometer in µT. Finds iron, steel and magnets.",
+   "pt": "Detector de metais e magnetômetro honesto em µT. Acha ferro, aço e ímãs."
   },
   "features": [
    {
     "es": "Lecturas en µT",
-    "en": "Readings in µT"
+    "en": "Readings in µT",
+    "pt": "Leituras em µT"
    },
    {
     "es": "Detecta hierro e imanes",
-    "en": "Finds iron & magnets"
+    "en": "Finds iron & magnets",
+    "pt": "Detecta ferro e ímãs"
    },
    {
     "es": "Botón de cero",
-    "en": "Zero button"
+    "en": "Zero button",
+    "pt": "Botão de zerar"
    }
   ],
   "privacy": "imanto/privacy/",
@@ -2999,20 +3339,24 @@ window.FEITH_APPS = [
   "color": "38 44 73",
   "tagline": {
    "es": "Lectura rápida en español: lee palabra a palabra, entrena y mide tu velocidad.",
-   "en": "Speed reading app: read any text word by word, train and measure your speed."
+   "en": "Speed reading app: read any text word by word, train and measure your speed.",
+   "pt": "Leitura dinâmica em espanhol: leia palavra por palavra, treine e meça sua velocidade."
   },
   "features": [
    {
     "es": "Lectura palabra por palabra",
-    "en": "Word-by-word reader"
+    "en": "Word-by-word reader",
+    "pt": "Leitura palavra por palavra"
    },
    {
     "es": "150 a 600 ppm",
-    "en": "150–600 wpm"
+    "en": "150–600 wpm",
+    "pt": "150 a 600 ppm"
    },
    {
     "es": "Mide tu velocidad",
-    "en": "Measure your speed"
+    "en": "Measure your speed",
+    "pt": "Meça sua velocidade"
    }
   ],
   "privacy": "lectly/privacy/",
@@ -3037,20 +3381,24 @@ window.FEITH_APPS = [
   "color": "68 66 78",
   "tagline": {
    "es": "Fase lunar de hoy, calendario lunar y widget. Sin ubicación, sin internet.",
-   "en": "Moon phase today, lunar calendar and widget. No location, works offline."
+   "en": "Moon phase today, lunar calendar and widget. No location, works offline.",
+   "pt": "Fase da lua hoje, calendário lunar e widget. Sem localização, funciona offline."
   },
   "features": [
    {
     "es": "Fase lunar de hoy",
-    "en": "Today's moon phase"
+    "en": "Today's moon phase",
+    "pt": "Fase da lua hoje"
    },
    {
     "es": "Calendario lunar y widget",
-    "en": "Lunar calendar & widget"
+    "en": "Lunar calendar & widget",
+    "pt": "Calendário lunar e widget"
    },
    {
     "es": "Sin ubicación",
-    "en": "No location needed"
+    "en": "No location needed",
+    "pt": "Sem localização"
    }
   ],
   "privacy": "lunely/privacy/",
@@ -3075,20 +3423,24 @@ window.FEITH_APPS = [
   "color": "212 171 81",
   "tagline": {
    "es": "Luxómetro para plantas, fotos y espacios. Calibrable, sin cuenta ni pop-ups.",
-   "en": "Lux meter for plants, photos and rooms. Calibrate it. No login, no pop-up ads."
+   "en": "Lux meter for plants, photos and rooms. Calibrate it. No login, no pop-up ads.",
+   "pt": "Luxímetro para plantas, fotos e ambientes. Calibrável, sem login nem pop-ups."
   },
   "features": [
    {
     "es": "Lux y pies-candela",
-    "en": "Lux & foot-candles"
+    "en": "Lux & foot-candles",
+    "pt": "Lux e pés-vela"
    },
    {
     "es": "Para plantas y fotos",
-    "en": "For plants & photos"
+    "en": "For plants & photos",
+    "pt": "Para plantas e fotos"
    },
    {
     "es": "Calíbralo",
-    "en": "Calibrate it"
+    "en": "Calibrate it",
+    "pt": "Calibre-o"
    }
   ],
   "privacy": "luxeo/privacy/",
@@ -3113,20 +3465,24 @@ window.FEITH_APPS = [
   "color": "245 211 107",
   "tagline": {
    "es": "Narrador de Hombres Lobo y Mafia para fiestas: roles secretos, voz, sin internet",
-   "en": "Werewolf and Mafia party game narrator. Secret roles, voice, no internet."
+   "en": "Werewolf and Mafia party game narrator. Secret roles, voice, no internet.",
+   "pt": "Narrador de Lobisomem e Máfia para festas: papéis secretos, voz e sem internet."
   },
   "features": [
    {
     "es": "Narrador de Lobo y Mafia",
-    "en": "Werewolf & Mafia narrator"
+    "en": "Werewolf & Mafia narrator",
+    "pt": "Narrador de Lobisomem e Máfia"
    },
    {
     "es": "Roles secretos",
-    "en": "Secret roles"
+    "en": "Secret roles",
+    "pt": "Papéis secretos"
    },
    {
     "es": "Sin internet",
-    "en": "No internet"
+    "en": "No internet",
+    "pt": "Sem internet"
    }
   ],
   "privacy": "mafio/privacy/",
@@ -3151,20 +3507,24 @@ window.FEITH_APPS = [
   "color": "255 187 0",
   "tagline": {
    "es": "Letrero LED gratis: texto desplazable, emojis, colores. Sin suscripción.",
-   "en": "Free LED banner: scrolling text, emoji, colors, speed. No subscription."
+   "en": "Free LED banner: scrolling text, emoji, colors, speed. No subscription.",
+   "pt": "Letreiro LED grátis: texto rolando, emojis, cores e velocidade. Sem assinatura."
   },
   "features": [
    {
     "es": "Texto LED en movimiento",
-    "en": "Scrolling LED text"
+    "en": "Scrolling LED text",
+    "pt": "Texto de LED em movimento"
    },
    {
     "es": "Emoji y colores",
-    "en": "Emoji & colors"
+    "en": "Emoji & colors",
+    "pt": "Emojis e cores"
    },
    {
     "es": "Sin suscripción",
-    "en": "No subscription"
+    "en": "No subscription",
+    "pt": "Sem assinatura"
    }
   ],
   "privacy": "marquy/privacy/",
@@ -3189,20 +3549,24 @@ window.FEITH_APPS = [
   "color": "113 107 132",
   "tagline": {
    "es": "Mapas mentales ilimitados, sin cuenta ni IA. Exporta a PNG y esquema de texto.",
-   "en": "Unlimited mind maps, no account, no AI credits. Export PNG and text outlines."
+   "en": "Unlimited mind maps, no account, no AI credits. Export PNG and text outlines.",
+   "pt": "Mapas mentais ilimitados, sem conta e sem IA. Exporte para PNG e estrutura de texto."
   },
   "features": [
    {
     "es": "Mapas mentales ilimitados",
-    "en": "Unlimited mind maps"
+    "en": "Unlimited mind maps",
+    "pt": "Mapas mentais ilimitados"
    },
    {
     "es": "Exporta PNG y texto",
-    "en": "PNG & text export"
+    "en": "PNG & text export",
+    "pt": "Exporte PNG e texto"
    },
    {
     "es": "Sin cuenta",
-    "en": "No account"
+    "en": "No account",
+    "pt": "Sem conta"
    }
   ],
   "privacy": "nodeo/privacy/",
@@ -3227,20 +3591,24 @@ window.FEITH_APPS = [
   "color": "108 50 129",
   "tagline": {
    "es": "Desliza nombres de bebé y coincide con tu pareja por QR. Sin cuenta ni límites.",
-   "en": "Swipe baby names and match with your partner by QR. No account, no limits."
+   "en": "Swipe baby names and match with your partner by QR. No account, no limits.",
+   "pt": "Deslize nomes de bebê e dê match com seu parceiro(a) por QR. Sem conta."
   },
   "features": [
    {
     "es": "Más de 16,000 nombres",
-    "en": "16,000+ baby names"
+    "en": "16,000+ baby names",
+    "pt": "Mais de 16.000 nomes"
    },
    {
     "es": "Coincide con tu pareja",
-    "en": "Match with your partner"
+    "en": "Match with your partner",
+    "pt": "Dê match com seu parceiro(a)"
    },
    {
     "es": "Sin cuenta",
-    "en": "No account"
+    "en": "No account",
+    "pt": "Sem conta"
    }
   ],
   "privacy": "nombly/privacy/",
@@ -3265,20 +3633,24 @@ window.FEITH_APPS = [
   "color": "158 90 102",
   "tagline": {
    "es": "Organizador de bodas y XV años: invitados sin límite, presupuesto y pendientes.",
-   "en": "Wedding and quinceañera planner: unlimited guests, RSVP, budget and checklist."
+   "en": "Wedding and quinceañera planner: unlimited guests, RSVP, budget and checklist.",
+   "pt": "Organizador de casamento e 15 anos: convidados sem limite, orçamento e tarefas."
   },
   "features": [
    {
     "es": "Invitados ilimitados y RSVP",
-    "en": "Unlimited guests & RSVP"
+    "en": "Unlimited guests & RSVP",
+    "pt": "Convidados ilimitados e RSVP"
    },
    {
     "es": "Presupuesto y pendientes",
-    "en": "Budget & checklist"
+    "en": "Budget & checklist",
+    "pt": "Orçamento e tarefas"
    },
    {
     "es": "Bodas y XV años",
-    "en": "Weddings & quinceañeras"
+    "en": "Weddings & quinceañeras",
+    "pt": "Casamentos e 15 anos"
    }
   ],
   "privacy": "nupcio/privacy/",
@@ -3303,20 +3675,24 @@ window.FEITH_APPS = [
   "color": "192 67 45",
   "tagline": {
    "es": "Varios temporizadores de cocina a la vez que suenan a tiempo y guía de carnes.",
-   "en": "Several kitchen timers at once that ring on time, plus a meat temperature guide."
+   "en": "Several kitchen timers at once that ring on time, plus a meat temperature guide.",
+   "pt": "Vários timers de cozinha ao mesmo tempo que tocam na hora certa, e guia de carnes."
   },
   "features": [
    {
     "es": "4 temporizadores a la vez",
-    "en": "4 timers at once"
+    "en": "4 timers at once",
+    "pt": "4 timers ao mesmo tempo"
    },
    {
     "es": "Diales grandes",
-    "en": "Big readable dials"
+    "en": "Big readable dials",
+    "pt": "Mostradores grandes"
    },
    {
     "es": "Guía de temperatura",
-    "en": "Meat temperature guide"
+    "en": "Meat temperature guide",
+    "pt": "Guia de temperatura"
    }
   ],
   "privacy": "ollito/privacy/",
@@ -3341,20 +3717,24 @@ window.FEITH_APPS = [
   "color": "141 25 57",
   "tagline": {
    "es": "Editor de partituras en tu teléfono: escucha, transpone e imprime en PDF.",
-   "en": "Write music notation on your phone, hear it, transpose it and print it as PDF."
+   "en": "Write music notation on your phone, hear it, transpose it and print it as PDF.",
+   "pt": "Editor de partituras no seu celular: ouça, transponha e imprima em PDF."
   },
   "features": [
    {
     "es": "Escribe partituras",
-    "en": "Write sheet music"
+    "en": "Write sheet music",
+    "pt": "Escreva partituras"
    },
    {
     "es": "Escucha y transporta",
-    "en": "Hear & transpose"
+    "en": "Hear & transpose",
+    "pt": "Ouça e transponha"
    },
    {
     "es": "Imprime en PDF",
-    "en": "Print as PDF"
+    "en": "Print as PDF",
+    "pt": "Imprima em PDF"
    }
   ],
   "privacy": "pautaly/privacy/",
@@ -3379,20 +3759,24 @@ window.FEITH_APPS = [
   "color": "255 124 114",
   "tagline": {
    "es": "Selector de dedos: todos tocan la pantalla y sale uno al azar. Equipos y turnos.",
-   "en": "Finger chooser: everyone touches the screen and one is picked. Teams & turns."
+   "en": "Finger chooser: everyone touches the screen and one is picked. Teams & turns.",
+   "pt": "Sorteador de dedos: todos tocam a tela e um é escolhido. Times e ordem de vez."
   },
   "features": [
    {
     "es": "Elige con el dedo",
-    "en": "Finger chooser"
+    "en": "Finger chooser",
+    "pt": "Escolha com o dedo"
    },
    {
     "es": "Equipos y turnos",
-    "en": "Teams & turns"
+    "en": "Teams & turns",
+    "pt": "Times e ordem de vez"
    },
    {
     "es": "Rondas ilimitadas",
-    "en": "Unlimited rounds"
+    "en": "Unlimited rounds",
+    "pt": "Rodadas ilimitadas"
    }
   ],
   "privacy": "pickoo/privacy/",
@@ -3417,20 +3801,24 @@ window.FEITH_APPS = [
   "color": "228 165 61",
   "tagline": {
    "es": "Píxeles muertos, prueba táctil, multitáctil, quemado y tasa de refresco.",
-   "en": "Screen test: dead pixels, touch, multi-touch, burn-in and refresh rate."
+   "en": "Screen test: dead pixels, touch, multi-touch, burn-in and refresh rate.",
+   "pt": "Teste de tela: pixels mortos, toque, multitoque, burn-in e taxa de atualização."
   },
   "features": [
    {
     "es": "Prueba de píxeles muertos",
-    "en": "Dead pixel test"
+    "en": "Dead pixel test",
+    "pt": "Teste de pixels mortos"
    },
    {
     "es": "Táctil y multitáctil",
-    "en": "Touch & multi-touch"
+    "en": "Touch & multi-touch",
+    "pt": "Toque e multitoque"
    },
    {
     "es": "Quemado y tasa de refresco",
-    "en": "Burn-in & refresh rate"
+    "en": "Burn-in & refresh rate",
+    "pt": "Burn-in e taxa de atualização"
    }
   ],
   "privacy": "pixcheck/privacy/",
@@ -3455,20 +3843,24 @@ window.FEITH_APPS = [
   "color": "255 61 61",
   "tagline": {
    "es": "Marcador de básquetbol con reloj, rotación de vóleibol, pickleball, tenis, pádel",
-   "en": "Basketball scoreboard and timer, volleyball rotation, pickleball and padel score"
+   "en": "Basketball scoreboard and timer, volleyball rotation, pickleball and padel score",
+   "pt": "Placar de basquete com cronômetro, rodízio de vôlei, pickleball, tênis e padel."
   },
   "features": [
    {
     "es": "Marcador de básquet",
-    "en": "Basketball scoreboard"
+    "en": "Basketball scoreboard",
+    "pt": "Placar de basquete"
    },
    {
     "es": "Reloj de juego y posesión",
-    "en": "Game & shot clock"
+    "en": "Game & shot clock",
+    "pt": "Cronômetro de jogo e de posse"
    },
    {
     "es": "Vóley, pickleball y pádel",
-    "en": "Volleyball, pickleball, padel"
+    "en": "Volleyball, pickleball, padel",
+    "pt": "Vôlei, pickleball e padel"
    }
   ],
   "privacy": "puntaly/privacy/",
@@ -3493,20 +3885,24 @@ window.FEITH_APPS = [
   "color": "182 119 29",
   "tagline": {
    "es": "Costeo de recetas para reposteros: costo por porción y precio de venta.",
-   "en": "Food cost calculator for home bakers: cost per portion and selling price."
+   "en": "Food cost calculator for home bakers: cost per portion and selling price.",
+   "pt": "Custo de receitas para confeiteiros: custo por porção e preço de venda."
   },
   "features": [
    {
     "es": "Costo por porción",
-    "en": "Cost per portion"
+    "en": "Cost per portion",
+    "pt": "Custo por porção"
    },
    {
     "es": "Precio de venta",
-    "en": "Selling price"
+    "en": "Selling price",
+    "pt": "Preço de venda"
    },
    {
     "es": "Métrico e imperial",
-    "en": "Metric & imperial"
+    "en": "Metric & imperial",
+    "pt": "Métrico e imperial"
    }
   ],
   "privacy": "recosto/privacy/",
@@ -3531,20 +3927,24 @@ window.FEITH_APPS = [
   "color": "176 137 67",
   "tagline": {
    "es": "Caja de ritmos con 16 pads, secuenciador y ritmos latinos. Sin suscripción.",
-   "en": "Drum machine with 16 pads, a step sequencer and Latin rhythms. No subscription."
+   "en": "Drum machine with 16 pads, a step sequencer and Latin rhythms. No subscription.",
+   "pt": "Bateria eletrônica com 16 pads, sequenciador e ritmos latinos. Sem assinatura."
   },
   "features": [
    {
     "es": "16 pads de batería",
-    "en": "16 drum pads"
+    "en": "16 drum pads",
+    "pt": "16 pads de bateria"
    },
    {
     "es": "Secuenciador por pasos",
-    "en": "Step sequencer"
+    "en": "Step sequencer",
+    "pt": "Sequenciador por passos"
    },
    {
     "es": "Ritmos latinos",
-    "en": "Latin rhythms"
+    "en": "Latin rhythms",
+    "pt": "Ritmos latinos"
    }
   ],
   "privacy": "redoblo/privacy/",
@@ -3569,20 +3969,24 @@ window.FEITH_APPS = [
   "color": "200 183 171",
   "tagline": {
    "es": "Edita TXT, MD, CSV, JSON y SRT en el mismo archivo. Buscar y deshacer gratis.",
-   "en": "Edit TXT, MD, CSV, JSON & SRT files and save to the same file. Free find & undo."
+   "en": "Edit TXT, MD, CSV, JSON & SRT files and save to the same file. Free find & undo.",
+   "pt": "Edite TXT, MD, CSV, JSON e SRT no próprio arquivo. Buscar e desfazer grátis."
   },
   "features": [
    {
     "es": "TXT, MD, CSV, JSON y SRT",
-    "en": "TXT, MD, CSV, JSON & SRT"
+    "en": "TXT, MD, CSV, JSON & SRT",
+    "pt": "TXT, MD, CSV, JSON e SRT"
    },
    {
     "es": "Guarda en el mismo archivo",
-    "en": "Saves to the same file"
+    "en": "Saves to the same file",
+    "pt": "Salva no próprio arquivo"
    },
    {
     "es": "Buscar y deshacer",
-    "en": "Find & undo"
+    "en": "Find & undo",
+    "pt": "Buscar e desfazer"
    }
   ],
   "privacy": "renglo/privacy/",
@@ -3607,20 +4011,24 @@ window.FEITH_APPS = [
   "color": "194 155 124",
   "tagline": {
    "es": "Calendario de turnos rotativos: 4x4, 24x48, 2-2-3 o tu ciclo. Horas del mes.",
-   "en": "Rotating shift calendar: 4x4, 24/48, 2-2-3 or any cycle. Hours per month."
+   "en": "Rotating shift calendar: 4x4, 24/48, 2-2-3 or any cycle. Hours per month.",
+   "pt": "Calendário de escala 12x36, plantão, 4x4, 24x48 ou seu ciclo. Horas do mês."
   },
   "features": [
    {
     "es": "Turnos 4x4, 24/48, 2-2-3",
-    "en": "4x4, 24/48, 2-2-3 shifts"
+    "en": "4x4, 24/48, 2-2-3 shifts",
+    "pt": "Escalas 4x4, 24x48, 2-2-3"
    },
    {
     "es": "Cualquier ciclo",
-    "en": "Any custom cycle"
+    "en": "Any custom cycle",
+    "pt": "Qualquer ciclo"
    },
    {
     "es": "Horas por mes",
-    "en": "Hours per month"
+    "en": "Hours per month",
+    "pt": "Horas por mês"
    }
   ],
   "privacy": "rotalo/privacy/",
@@ -3645,20 +4053,24 @@ window.FEITH_APPS = [
   "color": "142 111 70",
   "tagline": {
    "es": "Planifica tu huerto en casa: bancales, asociaciones y calendario de siembra.",
-   "en": "Vegetable garden planner: beds, companion plants and a sowing calendar."
+   "en": "Vegetable garden planner: beds, companion plants and a sowing calendar.",
+   "pt": "Planeje sua horta em casa: canteiros, consórcios de plantas e calendário de plantio."
   },
   "features": [
    {
     "es": "Planea tus camas",
-    "en": "Garden bed planner"
+    "en": "Garden bed planner",
+    "pt": "Planeje seus canteiros"
    },
    {
     "es": "Plantas compañeras",
-    "en": "Companion plants"
+    "en": "Companion plants",
+    "pt": "Plantas companheiras"
    },
    {
     "es": "Calendario de siembra",
-    "en": "Sowing calendar"
+    "en": "Sowing calendar",
+    "pt": "Calendário de plantio"
    }
   ],
   "privacy": "sembro/privacy/",
@@ -3683,20 +4095,24 @@ window.FEITH_APPS = [
   "color": "190 162 118",
   "tagline": {
    "es": "Temporizador para dormir: baja el volumen y pausa música y videos. Sin cuenta.",
-   "en": "Sleep timer that fades out and pauses music, podcasts and videos. No sign-up."
+   "en": "Sleep timer that fades out and pauses music, podcasts and videos. No sign-up.",
+   "pt": "Temporizador para dormir: abaixa o volume e pausa música, podcasts e vídeos."
   },
   "features": [
    {
     "es": "Bajada suave del volumen",
-    "en": "Gentle fade-out"
+    "en": "Gentle fade-out",
+    "pt": "Volume abaixa suavemente"
    },
    {
     "es": "Pausa música y pódcasts",
-    "en": "Pauses music & podcasts"
+    "en": "Pauses music & podcasts",
+    "pt": "Pausa músicas e podcasts"
    },
    {
     "es": "Sin registro",
-    "en": "No sign-up"
+    "en": "No sign-up",
+    "pt": "Sem cadastro"
    }
   ],
   "privacy": "snoozo/privacy/",
@@ -3721,20 +4137,24 @@ window.FEITH_APPS = [
   "color": "162 118 111",
   "tagline": {
    "es": "Saca tu talla de anillo con un anillo o el dedo. Tallas US, MX, UK, EU y JP.",
-   "en": "Find a ring size with a ring or your finger. US, UK, EU and JP sizes, offline."
+   "en": "Find a ring size with a ring or your finger. US, UK, EU and JP sizes, offline.",
+   "pt": "Descubra o tamanho do seu anel com um anel ou o dedo. Tamanhos US, MX, UK, EU e JP."
   },
   "features": [
    {
     "es": "Mide con un anillo",
-    "en": "Measure with a ring"
+    "en": "Measure with a ring",
+    "pt": "Meça com um anel"
    },
    {
     "es": "Tallas US, UK, EU y JP",
-    "en": "US, UK, EU & JP sizes"
+    "en": "US, UK, EU & JP sizes",
+    "pt": "Tamanhos US, UK, EU e JP"
    },
    {
     "es": "Funciona sin internet",
-    "en": "Works offline"
+    "en": "Works offline",
+    "pt": "Funciona sem internet"
    }
   ],
   "privacy": "sortijo/privacy/",
@@ -3759,20 +4179,24 @@ window.FEITH_APPS = [
   "color": "255 202 60",
   "tagline": {
    "es": "Haz animación stop motion con papel cebolla. Importa fotos gratis y exporta MP4.",
-   "en": "Make stop motion animation with onion skin. Import photos free, export MP4."
+   "en": "Make stop motion animation with onion skin. Import photos free, export MP4.",
+   "pt": "Faça animação stop motion com onion skin. Importe fotos grátis e exporte MP4."
   },
   "features": [
    {
     "es": "Cámara con papel cebolla",
-    "en": "Onion skin camera"
+    "en": "Onion skin camera",
+    "pt": "Câmera com onion skin"
    },
    {
     "es": "Importa fotos gratis",
-    "en": "Import photos free"
+    "en": "Import photos free",
+    "pt": "Importe fotos grátis"
    },
    {
     "es": "Exporta MP4",
-    "en": "MP4 export"
+    "en": "MP4 export",
+    "pt": "Exporte MP4"
    }
   ],
   "privacy": "stopeo/privacy/",
@@ -3797,20 +4221,24 @@ window.FEITH_APPS = [
   "color": "255 210 147",
   "tagline": {
    "es": "Sube el volumen de un video, quítale el audio o saca su sonido. Video completo.",
-   "en": "Make a quiet video louder, mute it or save its audio. Full video, free export."
+   "en": "Make a quiet video louder, mute it or save its audio. Full video, free export.",
+   "pt": "Aumente o volume de um vídeo, tire o áudio ou extraia o som. Vídeo completo."
   },
   "features": [
    {
     "es": "Sube el volumen al 200%",
-    "en": "Boost volume to 200%"
+    "en": "Boost volume to 200%",
+    "pt": "Aumente o volume até 200%"
    },
    {
     "es": "Silencia o guarda el audio",
-    "en": "Mute or save audio"
+    "en": "Mute or save audio",
+    "pt": "Silencie ou salve o áudio"
    },
    {
     "es": "Video completo, gratis",
-    "en": "Full video, free export"
+    "en": "Full video, free export",
+    "pt": "Vídeo completo, grátis"
    }
   ],
   "privacy": "subelo/privacy/",
@@ -3835,20 +4263,24 @@ window.FEITH_APPS = [
   "color": "65 100 190",
   "tagline": {
    "es": "Pizarra blanca simple con páginas que se guarda sola. Exporta PNG o PDF.",
-   "en": "Simple whiteboard with pages that saves itself. Export PNG or PDF. No sign-up."
+   "en": "Simple whiteboard with pages that saves itself. Export PNG or PDF. No sign-up.",
+   "pt": "Quadro branco simples com páginas que se salva sozinho. Exporte PNG ou PDF."
   },
   "features": [
    {
     "es": "Pizarras con páginas",
-    "en": "Boards with pages"
+    "en": "Boards with pages",
+    "pt": "Quadros com páginas"
    },
    {
     "es": "Se guarda sola",
-    "en": "Saves itself"
+    "en": "Saves itself",
+    "pt": "Salva sozinho"
    },
    {
     "es": "Exporta PNG y PDF",
-    "en": "PNG & PDF export"
+    "en": "PNG & PDF export",
+    "pt": "Exporte PNG e PDF"
    }
   ],
   "privacy": "tizly/privacy/",
@@ -3873,20 +4305,24 @@ window.FEITH_APPS = [
   "color": "255 196 13",
   "tagline": {
    "es": "¿Dónde estacioné? Guarda el lugar y vuelve a tu auto con brújula y distancia.",
-   "en": "Find my car: save where you parked and follow the compass arrow back. Offline."
+   "en": "Find my car: save where you parked and follow the compass arrow back. Offline.",
+   "pt": "Onde estacionei? Salve a vaga e volte ao carro com bússola e distância."
   },
   "features": [
    {
     "es": "Guarda dónde estacionaste",
-    "en": "Save where you parked"
+    "en": "Save where you parked",
+    "pt": "Salve onde você estacionou"
    },
    {
     "es": "Brújula de regreso",
-    "en": "Compass arrow back"
+    "en": "Compass arrow back",
+    "pt": "Bússola de volta"
    },
    {
     "es": "Funciona sin internet",
-    "en": "Works offline"
+    "en": "Works offline",
+    "pt": "Funciona sem internet"
    }
   ],
   "privacy": "ubicarro/privacy/",
@@ -3911,20 +4347,24 @@ window.FEITH_APPS = [
   "color": "111 87 31",
   "tagline": {
    "es": "Control de vencimientos de alimentos y medicinas. Escanea y recibe avisos.",
-   "en": "Track expiration dates of food & medicine. Scan, get reminders. No account."
+   "en": "Track expiration dates of food & medicine. Scan, get reminders. No account.",
+   "pt": "Controle a validade de alimentos e remédios. Escaneie e receba lembretes."
   },
   "features": [
    {
     "es": "Fechas de caducidad",
-    "en": "Expiry date tracker"
+    "en": "Expiry date tracker",
+    "pt": "Datas de validade"
    },
    {
     "es": "Escanea el código",
-    "en": "Barcode scan"
+    "en": "Barcode scan",
+    "pt": "Escaneie o código"
    },
    {
     "es": "Recordatorios",
-    "en": "Reminders"
+    "en": "Reminders",
+    "pt": "Lembretes"
    }
   ],
   "privacy": "vencely/privacy/",
@@ -3949,20 +4389,24 @@ window.FEITH_APPS = [
   "color": "255 201 67",
   "tagline": {
    "es": "Silbato para perros 1–22 kHz y clicker de adiestramiento. Sin pop-ups.",
-   "en": "Dog whistle 1–22 kHz and training clicker. Opens instantly, no pop-up ads."
+   "en": "Dog whistle 1–22 kHz and training clicker. Opens instantly, no pop-up ads.",
+   "pt": "Apito para cachorro de 1 a 22 kHz e clicker de adestramento. Abre na hora."
   },
   "features": [
    {
     "es": "Silbato de 1 a 22 kHz",
-    "en": "Dog whistle 1–22 kHz"
+    "en": "Dog whistle 1–22 kHz",
+    "pt": "Apito de 1 a 22 kHz"
    },
    {
     "es": "Clicker de adiestramiento",
-    "en": "Training clicker"
+    "en": "Training clicker",
+    "pt": "Clicker de adestramento"
    },
    {
     "es": "Sin anuncios emergentes",
-    "en": "No pop-up ads"
+    "en": "No pop-up ads",
+    "pt": "Sem pop-ups"
    }
   ],
   "privacy": "woofo/privacy/",

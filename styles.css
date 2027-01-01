@@ -2,9 +2,11 @@
 @import url("./tokens.css");
 @import url("./base.css");
 
-/* Bilingüe: solo se ve el idioma activo (español por defecto sin JS) */
-html[data-lang="es"] body [lang="en"],
-html[data-lang="en"] body [lang="es"] { display: none; }
+/* Multilingüe (ES/EN/PT): solo se ve el idioma activo (español por defecto sin JS) */
+html[data-lang="es"] body [lang="en"], html[data-lang="es"] body [lang="pt"],
+html[data-lang="en"] body [lang="es"], html[data-lang="en"] body [lang="pt"],
+/* PT: app screenshots fall back to the Spanish ones */
+html[data-lang="pt"] body [lang="es"]:not(img), html[data-lang="pt"] body [lang="en"] { display: none; }
 
 .saltar { position: absolute; left: var(--space-md); top: -100px; z-index: 100; padding: var(--space-sm) var(--space-md); border-radius: var(--radius-sm); background: #fff; color: var(--color-bg); }
 .saltar:focus-visible { top: var(--space-md); }
