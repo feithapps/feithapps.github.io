@@ -1,0 +1,187 @@
+<!doctype html>
+<html lang="es" data-lang="es" data-titles='{"es":"Fórmulas LatAm para Google Sheets: tipo de cambio, número a letras, RFC y días hábiles","pt":"Fórmulas LatAm para Google Sheets: PTAX, valor por extenso, CPF/CNPJ e dias úteis","en":"Fórmulas LatAm for Google Sheets: official FX rates, amounts in words, tax IDs and business days"}'>
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Fórmulas LatAm para Google Sheets: tipo de cambio, número a letras, RFC y días hábiles</title>
+  <meta name="description" content="Complemento para Google Sheets: tipo de cambio oficial (Banxico, TRM, BCRA, UF, PTAX), número a letras para facturas, validación de RFC, CURP, CUIT, RUT, NIT, RUC, CPF y CNPJ, y días hábiles con feriados de 19 países.">
+  <meta name="theme-color" content="#07070b">
+  <link rel="icon" href="../favicon.ico" sizes="any">
+  <link rel="icon" href="../favicon-32.png" type="image/png" sizes="32x32">
+  <link rel="apple-touch-icon" href="../apple-touch-icon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../styles.css">
+  <link rel="stylesheet" href="addon.css">
+</head>
+<body>
+  <a class="saltar" href="#contenido"><span lang="es">Saltar al contenido</span><span lang="pt">Pular para o conteúdo</span><span lang="en">Skip to content</span></a>
+
+  <header class="nav">
+    <div class="container nav-in">
+      <a class="marca" href="../"><span class="marca-icono" aria-hidden="true"></span>Feith Apps</a>
+      <nav class="nav-enlaces" aria-label="Fórmulas LatAm">
+        <a href="#funciones"><span lang="es">Funciones</span><span lang="pt">Funções</span><span lang="en">Functions</span></a>
+        <a href="#precios"><span lang="es">Precios</span><span lang="pt">Preços</span><span lang="en">Pricing</span></a>
+        <a href="#preguntas"><span lang="es">Preguntas</span><span lang="pt">Perguntas</span><span lang="en">FAQ</span></a>
+        <a href="#soporte"><span lang="es">Soporte</span><span lang="pt">Suporte</span><span lang="en">Support</span></a>
+      </nav>
+      <div class="idioma" role="group" aria-label="Idioma / Language">
+        <button type="button" data-set-lang="es" aria-pressed="true">ES</button>
+        <button type="button" data-set-lang="pt" aria-pressed="false">PT</button>
+        <button type="button" data-set-lang="en" aria-pressed="false">EN</button>
+      </div>
+    </div>
+  </header>
+
+  <main id="contenido">
+    <section class="hero fl-hero" aria-labelledby="hero-h">
+      <div class="brillo" aria-hidden="true"></div>
+      <div class="container hero-in">
+        <p class="pastilla"><span class="chispa" aria-hidden="true">✦</span> <span lang="es">Hoja de Google Sheets lista para usar</span><span lang="pt">Planilha pronta para o Google Sheets</span><span lang="en">Ready-made Google Sheets spreadsheet</span></p>
+        <h1 id="hero-h">Fórmulas LatAm</h1>
+        <p class="lead">
+          <span lang="es">Tipo de cambio oficial, número a letras para facturas, validación de RFC, CUIT, RUT, NIT, RUC y días hábiles con los feriados de cada país. En español, como cualquier fórmula.</span>
+          <span lang="pt">Cotação PTAX e câmbio oficial, valor por extenso em reais, validação de CPF e CNPJ e dias úteis com feriados nacionais. Como qualquer fórmula.</span>
+          <span lang="en">Official exchange rates, amounts in words for invoices, tax ID validation and business days with each country's holidays, as plain spreadsheet formulas.</span>
+        </p>
+        <p class="fl-formula" aria-label="Ejemplo">
+          <span lang="es"><b>=NUMERO_A_LETRAS(</b>1200,5; "MX"<b>)</b><span class="out">MIL DOSCIENTOS PESOS 50/100 M.N.</span></span>
+          <span lang="pt"><b>=NUMERO_POR_EXTENSO(</b>1250,5<b>)</b><span class="out">mil duzentos e cinquenta reais e cinquenta centavos</span></span>
+          <span lang="en"><b>=TIPO_CAMBIO(</b>"CO"; A2<b>)</b><span class="out">Colombia's TRM for the date in A2</span></span>
+        </p>
+        <div class="acciones">
+          <!-- Gumroad "copy this spreadsheet" flow. The links work once the Gumroad products are published. -->
+          <a class="btn btn--claro" href="https://feithapps.gumroad.com/l/vkuec"><span lang="es">Consíguela gratis en Gumroad</span><span lang="pt">Baixe grátis no Gumroad</span><span lang="en">Get it free on Gumroad</span></a>
+          <a class="btn btn--borde" href="#precios"><span lang="es">Ver precios</span><span lang="pt">Ver preços</span><span lang="en">See pricing</span> <span aria-hidden="true">→</span></a>
+        </div>
+      </div>
+    </section>
+
+    <section class="fl-seccion" id="funciones" aria-labelledby="fun-h">
+      <div class="container">
+        <h2 id="fun-h"><span lang="es">Cuatro familias de fórmulas</span><span lang="pt">Quatro famílias de fórmulas</span><span lang="en">Four formula families</span></h2>
+        <p class="lead">
+          <span lang="es">Para toda Latinoamérica y Brasil. Funcionan con una celda o con una columna entera.</span>
+          <span lang="pt">Para o Brasil e toda a América Latina. Funcionam com uma célula ou uma coluna inteira.</span>
+          <span lang="en">For all of Latin America and Brazil. They work on one cell or a whole column.</span>
+        </p>
+        <div class="fl-grid">
+          <article class="fl-card">
+            <span class="fl-tag fl-tag--free"><span lang="es">Gratis</span><span lang="pt">Grátis</span><span lang="en">Free</span></span>
+            <h3><span lang="es">Número a letras</span><span lang="pt">Valor por extenso</span><span lang="en">Amounts in words</span></h3>
+            <p><span lang="es">Con el formato de factura de cada país: pesos, soles, quetzales, colones, guaraníes, dólares y más.</span><span lang="pt">Em reais, para recibos, notas, contratos e cheques.</span><span lang="en">In each country's invoice style, plus Brazilian Portuguese.</span></p>
+            <code>=NUMERO_A_LETRAS(1200,5; "PE")</code>
+            <code>=NUMERO_POR_EXTENSO(B2)</code>
+          </article>
+          <article class="fl-card">
+            <span class="fl-tag"><span lang="es">RFC gratis · resto Pro</span><span lang="pt">RFC grátis · resto Pro</span><span lang="en">RFC free · rest Pro</span></span>
+            <h3><span lang="es">Validar identificaciones</span><span lang="pt">Validar documentos</span><span lang="en">Tax ID validation</span></h3>
+            <p><span lang="es">RFC, CURP, CUIT/CUIL, RUT, NIT, RUC, cédula, RNC, RIF, CPF y CNPJ, con dígito verificador.</span><span lang="pt">CPF e CNPJ (inclusive o CNPJ alfanumérico) e documentos de toda a América Latina.</span><span lang="en">RFC, CURP, CUIT/CUIL, RUT, NIT, RUC, cédula, RNC, RIF, CPF and CNPJ, with check digits.</span></p>
+            <code>=VALIDAR_RFC(A2:A500)</code>
+            <code>=VALIDAR_CNPJ("12.ABC.345/01DE-35")</code>
+          </article>
+          <article class="fl-card">
+            <span class="fl-tag">Pro</span>
+            <h3><span lang="es">Tipo de cambio oficial</span><span lang="pt">Câmbio oficial</span><span lang="en">Official FX rates</span></h3>
+            <p><span lang="es">Banxico FIX y DOF, TRM, BCRA, dólar, UF y UTM de Chile, BCRP, PTAX, BCU y el euro del BCE. Del día o históricos.</span><span lang="pt">PTAX compra e venda, euro e o câmbio oficial de México, Colômbia, Argentina, Chile, Peru e Uruguai.</span><span lang="en">Banxico FIX/DOF, TRM, BCRA, Chile's dollar, UF and UTM, BCRP, PTAX, BCU and the ECB euro. Today or historical.</span></p>
+            <code>=TIPO_CAMBIO("MX"; A2; "FIX")</code>
+            <code>=UF() · =PTAX(A2)</code>
+          </article>
+          <article class="fl-card">
+            <span class="fl-tag">Pro</span>
+            <h3><span lang="es">Días hábiles y feriados</span><span lang="pt">Dias úteis e feriados</span><span lang="en">Business days</span></h3>
+            <p><span lang="es">19 países, con Semana Santa, la Ley Emiliani de Colombia y los feriados trasladables de Argentina.</span><span lang="pt">Com Carnaval, Paixão de Cristo, Corpus Christi e Consciência Negra.</span><span lang="en">19 countries, with Easter-based dates and each country's Monday-move laws.</span></p>
+            <code>=DIAS_HABILES(A2; B2; "CO")</code>
+            <code>=SOMAR_DIAS_UTEIS(A2; 10)</code>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="fl-seccion" id="precios" aria-labelledby="pre-h">
+      <div class="container">
+        <h2 id="pre-h"><span lang="es">Precios</span><span lang="pt">Preços</span><span lang="en">Pricing</span></h2>
+        <div class="fl-precios">
+          <div class="fl-precio">
+            <p><span lang="es">Gratis</span><span lang="pt">Grátis</span><span lang="en">Free</span></p>
+            <p class="cifra">0 <small>USD</small></p>
+            <ul>
+              <li>NUMERO_A_LETRAS</li><li>NUMERO_POR_EXTENSO</li><li>VALIDAR_RFC</li>
+            </ul>
+          </div>
+          <div class="fl-precio">
+            <p>Pro <span lang="es">mensual</span><span lang="pt">mensal</span><span lang="en">monthly</span></p>
+            <p class="cifra">3 <small>USD / <span lang="es">mes</span><span lang="pt">mês</span><span lang="en">month</span></small></p>
+            <ul><li><span lang="es">Todas las funciones</span><span lang="pt">Todas as funções</span><span lang="en">Every function</span></li></ul>
+          </div>
+          <div class="fl-precio fl-precio--destacado">
+            <p>Pro <span lang="es">anual</span><span lang="pt">anual</span><span lang="en">yearly</span></p>
+            <p class="cifra">29 <small>USD / <span lang="es">año</span><span lang="pt">ano</span><span lang="en">year</span></small></p>
+            <ul><li><span lang="es">Todas las funciones, 2 meses gratis</span><span lang="pt">Todas as funções, 2 meses grátis</span><span lang="en">Every function, 2 months free</span></li></ul>
+          </div>
+        </div>
+        <div class="acciones">
+          <a class="btn btn--claro" href="https://feithapps.gumroad.com/l/whnyfm"><span lang="es">Comprar Pro en Gumroad</span><span lang="pt">Assinar o Pro no Gumroad</span><span lang="en">Get Pro on Gumroad</span></a>
+          <a class="btn btn--borde" href="https://feithapps.gumroad.com/l/vkuec"><span lang="es">Versión gratis</span><span lang="pt">Versão grátis</span><span lang="en">Free version</span></a>
+        </div>
+        <p class="fl-nota">
+          <span lang="es">Cómo funciona: en Gumroad recibes un enlace para hacer tu propia copia de la hoja (Google Sheets, sin instalar nada ni conceder permisos). Las funciones gratis funcionan ya; con Pro, Gumroad te envía una clave que pegas en la pestaña "Settings · Configuración" de tu copia.</span>
+          <span lang="pt">Como funciona: no Gumroad você recebe um link para fazer sua própria cópia da planilha (Google Sheets, sem instalar nada nem conceder permissões). As funções grátis já funcionam; com o Pro, o Gumroad envia uma chave que você cola na aba "Settings · Configuración" da sua cópia.</span>
+          <span lang="en">How it works: Gumroad gives you a link to make your own copy of the spreadsheet (Google Sheets, nothing to install, no permissions to grant). The free functions work right away; with Pro, Gumroad emails you a key that you paste in the "Settings · Configuración" tab of your copy.</span>
+        </p>
+        <p class="fl-nota">
+          <span lang="es">Las compras las procesa Gumroad, que actúa como vendedor y comerciante registrado (Merchant of Record), cobra los impuestos que correspondan y te envía el recibo y la clave de licencia por correo. Los precios pueden incluir impuestos según tu país.</span>
+          <span lang="pt">As compras são processadas pelo Gumroad, que atua como vendedor e Merchant of Record, cobra os impostos aplicáveis e envia o recibo e a chave de licença por e-mail. Os preços podem incluir impostos conforme o seu país.</span>
+          <span lang="en">Purchases are processed by Gumroad, acting as seller and Merchant of Record; Gumroad charges any applicable tax and emails you the receipt and your licence key. Prices may include taxes depending on your country.</span>
+        </p>
+      </div>
+    </section>
+
+    <section class="fl-seccion fl-faq" id="preguntas" aria-labelledby="faq-h">
+      <div class="container">
+        <h2 id="faq-h"><span lang="es">Preguntas</span><span lang="pt">Perguntas</span><span lang="en">FAQ</span></h2>
+        <details>
+          <summary><span lang="es">¿Qué permisos pide?</span><span lang="pt">Quais permissões pede?</span><span lang="en">What permissions does it ask for?</span></summary>
+          <p><span lang="es">Ninguno. Haces una copia de la hoja en tu Drive y las fórmulas son funciones personalizadas de Google Sheets, que no piden autorización. No acceden a tus otros archivos ni a tu correo.</span><span lang="pt">Nenhuma. Você faz uma cópia da planilha no seu Drive e as fórmulas são funções personalizadas do Google Sheets, que não pedem autorização. Não acessam seus outros arquivos nem seu e-mail.</span><span lang="en">None. You make a copy of the spreadsheet in your Drive, and the formulas are Google Sheets custom functions, which never ask for authorization. They cannot access your other files or your email.</span></p>
+        </details>
+        <details>
+          <summary><span lang="es">¿De dónde salen los tipos de cambio?</span><span lang="pt">De onde vêm as cotações?</span><span lang="en">Where do the rates come from?</span></summary>
+          <p><span lang="es">De las fuentes públicas de cada banco central (Banxico, Superfinanciera, BCRA, Banco Central de Chile, BCRP, Banco Central do Brasil, BCU, BCE y otros). Si la fecha es fin de semana o feriado, devolvemos el último dato publicado. Fórmulas LatAm no está afiliado a ninguno de ellos.</span><span lang="pt">Das fontes públicas de cada banco central (Banco Central do Brasil, Banxico, BCRA, BCE e outros). Em fins de semana e feriados, usamos a última cotação publicada. O Fórmulas LatAm não é afiliado a nenhum deles.</span><span lang="en">From each central bank's public sources (Banxico, Superfinanciera, BCRA, Banco Central de Chile, BCRP, Banco Central do Brasil, BCU, ECB and others). Weekends and holidays return the last published rate. Fórmulas LatAm is not affiliated with any of them.</span></p>
+        </details>
+        <details>
+          <summary><span lang="es">¿Cómo activo Pro?</span><span lang="pt">Como ativo o Pro?</span><span lang="en">How do I activate Pro?</span></summary>
+          <p><span lang="es">Tras la compra, Gumroad te envía la clave de licencia por correo. Pégala en la pestaña "Settings · Configuración" de tu copia (celda LICENSE_KEY) y recarga la página.</span><span lang="pt">Depois da compra, o Gumroad envia a chave de licença por e-mail. Cole-a na aba "Settings · Configuración" da sua cópia (célula LICENSE_KEY) e recarregue a página.</span><span lang="en">After buying, Gumroad emails you a licence key. Paste it in the "Settings · Configuración" tab of your copy (cell LICENSE_KEY) and reload the page.</span></p>
+        </details>
+        <details>
+          <summary><span lang="es">¿Puedo cancelar?</span><span lang="pt">Posso cancelar?</span><span lang="en">Can I cancel?</span></summary>
+          <p><span lang="es">Sí, cuando quieras, desde el enlace de gestión de la suscripción en tu correo de Gumroad. Tienes 14 días para pedir el reembolso de tu primer pago.</span><span lang="pt">Sim, quando quiser, pelo link de gerenciamento da assinatura no e-mail do Gumroad. Você tem 14 dias para pedir o reembolso do primeiro pagamento.</span><span lang="en">Yes, any time, from the manage-membership link in your Gumroad email. You can ask for a refund of your first payment within 14 days.</span></p>
+        </details>
+      </div>
+    </section>
+
+    <section class="fl-seccion" id="soporte" aria-labelledby="sop-h">
+      <div class="container">
+        <h2 id="sop-h"><span lang="es">Soporte</span><span lang="pt">Suporte</span><span lang="en">Support</span></h2>
+        <!-- TODO(user): replace with the dedicated support Gmail. Never add a postal address or phone. -->
+        <p class="lead"><span lang="es">Escríbenos a</span><span lang="pt">Escreva para</span><span lang="en">Email us at</span> <a href="mailto:feith.apps@outlook.com">feith.apps@outlook.com</a></p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="pie">
+    <div class="container">
+      <p class="pie-marca" aria-hidden="true">Fórmulas LatAm</p>
+      <div class="pie-fila">
+        <p><span class="num">© 2027</span> Feith Apps</p>
+        <a href="privacy/"><span lang="es">Privacidad</span><span lang="pt">Privacidade</span><span lang="en">Privacy</span></a>
+        <a href="terms/"><span lang="es">Términos</span><span lang="pt">Termos</span><span lang="en">Terms</span></a>
+        <a href="../">Feith Apps</a>
+        <p class="pie-colofon"><span lang="es">Google Sheets es una marca de Google LLC.</span><span lang="pt">Google Sheets é uma marca da Google LLC.</span><span lang="en">Google Sheets is a trademark of Google LLC.</span></p>
+      </div>
+    </div>
+  </footer>
+  <script src="addon.js"></script>
+</body>
+</html>
