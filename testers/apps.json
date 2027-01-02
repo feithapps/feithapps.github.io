@@ -8,7 +8,7 @@
    "icon": "../images/apps/cueby-icon.webp",
    "es": "Teleprompter limpio para video: desplazamiento suave, modo espejo y control remoto.",
    "en": "Clean teleprompter for video: smooth scroll, mirror mode, remote keys. No account.",
-   "testers": 6,
+   "testers": 8,
    "needed": 12
   },
   {
@@ -28,7 +28,7 @@
    "icon": "../images/apps/clasely-icon.webp",
    "es": "Horario de clases, tareas, exámenes y notas. Sin internet, sin cuenta, sin tope.",
    "en": "Class schedule, homework, exams & grades. Offline, no account, no item limits.",
-   "testers": 8,
+   "testers": 9,
    "needed": 12
   },
   {
